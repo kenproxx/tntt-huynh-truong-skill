@@ -1,106 +1,107 @@
 # ST-1_so-tay-huan-luyen-huynh-truong-cap-1_lan-7
 
-> Bản text OCR tự động bằng tesseract tiếng Việt từ PDF quét ảnh cùng tên, chưa hiệu đính toàn văn. Khi trích quy định quan trọng, đối chiếu lại PDF gốc. Mốc trang dưới đây là trang PDF.
+> Bản text OCR tự động bằng tesseract tiếng Việt từ PDF quét ảnh cùng tên, cấu hình 300 dpi, psm 3, ngôn ngữ vie, chưa hiệu đính toàn văn. Khi trích quy định quan trọng, đối chiếu lại PDF gốc. Mốc trang dưới đây là trang PDF.
 
 <!-- Trang PDF 1 -->
 
--~ LẠ b4 è
-THIẾU NHI THANH THẺ VIỆT NAM
-s¿ ^” ^
-SO TAY HUAN LUYEN
+THIẾU NHI THÁNH THỂ VIỆT NAM
+
+SỐ TAY HUẤN LUYỆN
 HUYNH TRƯỞNG
-~“
-CẠP 1
+CẤP 1
+
 (LẦN 7, CÓ SỬA CHỮA VÀ BỔ SUNG)
-- PI _jJ” 7z. Í Z7.
-bi mi T `2 =” _ÒÈỎ sš NA -- Ế Í
-ị ¬. x. í `...
-==. = 1 . ` ì).....
-Ì M ¬94W4(:00((0v:: ii: rịố. S li
-| Z2, : RÓ — | Ì
-sp `. INE-.——- II gG ;: —
-bọ. 2M 0Ô Đi _, ws đi lv Sa
-b..2 su. BƠ - lP .- LỆ VN
-—X⁄ a2 =Ở\', §: :lbc J.()..--
-` Xở fN g MAI . ÝZ <I -`}-_ W_ CN v=
-“=0 ý. 06 \ bì! \, VY VeAc.
-1N ằGv‹Š- xà e{ p Ư ANGH rổ >.
-“NT \ SÀ xế Ác) ở Q DA )37- K
-KH” &\ b w/ à bì lẻ “4 â L P
-——= ` E š $ l: đc: \\ z:; ` #ˆ .
-KHI  À. ” 7g
-“an =. h vn s k ¬"..
+
+- = ` M.
+
+lận xÍ
+
+Wrtyrrren HIẾU NHI THÁNH THỂ ViệT NAM
+GIUSE NGUYÊN DUY KHANG - GIÁO PHẬN THÁI BÌNH
+
+S9Ä MẠC HUẦN LUYỆN HUYNH TRUỦNG- PS?
+s...
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 2 -->
 
+MƯỜI ĐIỀU LUẬT TNTT
+
 Là Thiếu Nhi Thánh Thể, em luôn ghi
 nhớ và thực hiện 10 điều luật của Phong
-"Trào. Mười điều luật này cũng chính là
+Trào. Mười điều luật này cũng chính là
 lời khuyên Phúc Âm mà mỗi Kitô hữu
 phải xem là luật sống của mình:
-1- Thiếu nhi mỗi sáng DÂNG NGÀY,
-Làm cho đời sống, hoá nên lời cầu.
-2- Thiếu nhỉ tôn sùng THÁNH THỂ,
-\ Siêng năng chịu lễ, viếng Chúa hằng ngày.
-\ 3- Thiếu nhi HY SINH chịu khó,
-\ Luôn nhìn Thánh Giá, gặp khổ vẫn vui.
-\ 4- Thiếu nhi nhờ Mẹ cố gắng, ‹
-| Quyết làm gương sáng, xứng danh TÔNG ĐỒ.
+I- Thiếu nhi mỗi sáng DÂNG NGÀY,
+Lầm cho đời sống, hoá nên lời cầu.
+2- Thiếu nhi tôn sùng THÁNH THỂ ñ
+Siêng năng chịu lễ, viếng Chúa hằng ngày.
+
+3- Thiếu nhi HY SINH chịu khó,
+Luôn nhìn Thánh Giá, gặp khổ vẫn vui.
+4- Thiếu nhi nhờ Mẹ cố gắng, ‹
+Quyết làm gương sáng, xứng danh TÔNG ĐÔ.
 5- Thiếu nhi VÂNG LỜI cha mẹ,
+
 Và hết những vị chỉ huy của mình.
-6- Thiếu nhi NẾT NA đầm thắm,
+6- Thiếu nhi VẾT NA đằm thắm,
+
 Giữ mình trong trắng, trong cách nói làm.
-7- Thiếu nhỉ tận tình BÁC ÁI,
-| Tim luôn quảng đại, mới mong giúp người.
-Ị 8- Thiếu nhi giữ lòng THÀNH THỰC,
-| Nói làm đúng mực, không dối không ngoa.
-| | 9- Thiếu nhi CHU TOÀN BỔN PHẬN,
-| Việc làm đúng đắn, không bỏ nửa chừng.
-BỘ 10- Thiếu nh THỰC HIỆN HÓA THIÊNG,
-LỊ Chân thành với Chúa, hồi tâm mỗi nị ï
-LỊ Đc/ BPP -i(-(5I›|I2)I\5|20eXÊIISIEIISIEIIBIPC2/,.-
-: W kẽ...
+7- Thiếu nhi tận tình BÁC ÁI,
+
+Tim luôn quảng đại, mới mong giúp người.
+8- Thiếu nhi giữ lòng THÀNH THỰC,
+
+Nói làm đúng mực, không dối không ngoa.
+9- Thiếu nhi CHU TOÀN BỔN PHẬN,
+
+Việc làm đúng đắn, không bỏ nửa chừng.
+10- Thiếu nhi THỰC HIỆN HOA THIÊNG,
+
+Chân thành với Chúa, hồi tâm mỗi n
 
 <!-- Trang PDF 3 -->
 
-¿ Ko” ®—————————— — ————————a @® ®
-, NỘI DUNG \
-N 01. Mười điều luật Thiếu Nhi Thánh Thể.............................. 2 h
-02. Lịch sử và bước tiến của Phong trào TNTT ................... 04
-03. Bản chất, mục đích, tôn chỉ Phong trào TNTT................ 13
-04. Phương pháp Thiếu nhi Thánh thể.................................. 1Z
-05. Luật sống và lời hứa Thiếu nhi Thánh Thể..................... 23
-06. Những đúc tính cần thiết của Huynh Trưởng TNTT.............. 26
-07. Ơn gọi và sứ mạng của người Huynh Trưởng................ 3⁄2
+đo Vy e>— ~e c2 se
+á NỘI DUNG à
+„ 01 Mười điều luật Thiếu Nhi Thánh Thể.............................. Ú2 @
+[02. Lịch sử và bước tiến của Phong trào TNTT................... 04 |
+03. Bản chất, mục đích, tôn chỉ Phong trào TNTTT................ 13
+04. Phương pháp Thiếu nhi Thánh thể.................................-- 17
+05. Luật sống và lời hứa Thiếu nhi Thánh Thể..................... 2)
+06. Những đức tính cần thiết của Huynh Trưởng TNTT............. 26
+07. Ơn gọi và sứ mạng của người Huynh Trưởng............... 32
 08. Đời sống đạo của người Huynh Trưởng......................... 35
-09. Cách soạn và dạy bài khóa cho đoàn sinh....................... 3Ö
-10. Chương trình Thăng Tiến TNTT....................................-.. #Í
-11. Khung cảnh Thánh Kinh...................................------------.---- đ5
-12. Phương pháp Hàng đội......................................-.--..-----.--.. #Ø
-13. Hành chánh đội, Chi đoàn...............................------------------- 2Í
-14. Họp đội, họp Chi đoàn.................................----5-cc<cccc..c..... Đ
-15. Tổng quát về tâm lý thiếu nhi .............................----------- ZZ
-16. Những bài ca chính thức của Phong trào........................ Ó2
-17. Lửa thiêng Thánh Thể.........................-..-------2-55¿c<+55<+c----« Óđ
-18. Nghiêm tập ..............................---- ¿55-55 Scseseeererrreerere...... ÔỔ
-19. Cứu thương, băng bó, tải thương .................................... 82
-8n ma... 4...
+09. Cách soạn và dạy bài khóa cho đoàn sinh...................... 38
+10. Chương trình Thăng Tiến TÌNTT................................-----«5+ 41
+11. Khung cảnh Thánh Kinh.............................---- 5-5 552525252 <<+<+s 45
+12. Phương pháp Hàng đội..............................-.----------- 5-5555 5555 49
+13. Hành chánh đội, Chi đoàn.................................- ----5- 555 55<5<s+sssss m1
+14. Họp đội, họp Chi đoàn.................................---- 5-5-2 2525252 <s£+x+x+z 54
+15. Tổng quát về tâm lý thiếu nhi...........................------ 55555552 57
+16. Những bài ca chính thức của Phong trào........................ 62
+17. Lửa thiêng Thánh Thhể............................-- -- 5+ 5+5++s+x+x+xexererxs
+18. Nghiêm tập.............................-.-.-- ---- 55252 S2<2222rrrrrrrrrres
+19. Cứu thương, băng bó, tải thương..................................--
+2UL.1IUHUEI CC.h...................
+Ì 21. Mật thư:.....................................- -- -Ặ- Ăn HH HH n rưy
+e 22. Vào sa mạc...................................... --- -G- SH. Hư
+23. Lãnh nhận Lời Chúa.................................---- 5-55 <+*+<++xs++
 
-21. Mật thư-...................... sec, TÚI
-e 22. Vào sa mạc ...................................-ĂsĂSccceceeeerreee. TÚ @
-23. Lãnh nhận Lời Chúa ..............................--------------<-----.<--- 113
-ỹ 24. Các bài ca chính thức của Phong trào............................. 115 Ờ
-s _—_ “>——— ———— ~€ 22 ˆ
+24. Các bài ca chính thức của Phong trào
 
-“m.......ố.
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 4 -->
 
-Bòi 1
+Bòi]
+
 LỊCH SỬ VÀ BƯỚC TIẾN CỦA PHONG TRÀO
 THIẾU NHI THÁNH THỂ VIỆT NAM
+
 I- NGUỒN GỐC
-TIưởng ứng lời kêu mời của Đức Giáo Hoàng Pio IX mời gọi
+Hưởng ứng lời kêu mời của Đức Giáo Hoàng Pio IX mời gọi
 các tín hữu tham gia việc truyền giáo, năm 1865 hai linh mục
 Léonard Cross và Henri Ramière qui tụ thiếu nhi và thanh thiếu
 niên xin cho các em tham gia việc truyền giáo qua việc thực hành
@@ -108,7 +109,7 @@ cầu nguyện, tĩnh tâm, hy sinh, rước lễ. Từ đó Hội Tông đồ C
 nguyện cũng được Đức Giáo Hoàng gọi là Hội Nghĩa binh Giáo
 hoàng ra đời.
 Năm 1910, Qua Sắc lệnh Quam Singulari, Đức Giáo hoàng
-Pio X khích lệ và cho phép các thiếu nhỉ được rước lễ sớm, và
+Pio X khích lệ và cho phép các thiếu nhi được rước lễ sớm, và
 mong các em chăm chỉ cầu nguyện. Năm 1917, cha Bèssière, S.].
 chính thức thành lập hội Nghĩa Binh Thánh Thể với mục đích
 bảo vệ tâm hồn các em khỏi bị cuốn theo phong trào tục hoá
@@ -121,10 +122,11 @@ và thành lập đoàn đầu tiên tại Hà Nội. Sau đó:
 - Năm 1931 tại Huế, Sài Gòn
 - Năm 1932 tại Phát Diệm và Thanh Hóa
 - Năm 1935 tại Vinh và Vĩnh Long
-- Năm 1936 tại Quy Nhơn
-- Năm 1937 tại Thái Bình, Bùi Chu
+- Năm 1956 tại Quy Nhơn
+- Năm 1957 tại Thái Bình, Bùi Chu
 - Năm 1951 tại vùng Mỹ Tho, Xuân Lộc, Phú Cường
-|. s05nốcennsenooaeễeUi
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 5 -->
 
@@ -168,7 +170,7 @@ và Thánh Thể làm nền tảng và chất liệu để giáo dục thiếu n
 Năm 1972, đánh dấu mức trưởng thành của phong trào, Đại
 hội Thiếu Nhi Thánh Thể toàn quốc VỀ ĐẤT HỨA I được tổ chức
 
-y y
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 6 -->
 
@@ -189,7 +191,7 @@ dưới hình thức các lớp giáo lý.
 
 Năm 1990, sau 15 năm làm quen với xã hội mới, Thiếu Nhi
 Thánh Thể ở nhiều nơi mới bắt đầu nhen nhúm, hoạt động âm
-thầm nhưng không kém hiệu quả.
+thâm nhưng không kém hiệu quả.
 
 HI- THIẾU NHI THÁNH THỂ VIỆT NAM TẠI TỔNG GIÁO
 PHẬN SÀI GÒN
@@ -198,7 +200,7 @@ PHẬN SÀI GÒN
 gòn, đoàn Nghĩa Binh Thánh Thể đầu tiên được thành lập ở
 trường nữ của các dì phước dòng thánh Phaolô.
 
-Hội Nghĩa Binh Thánh Thể dần dần chỉnh phục được sự
+Hội Nghĩa Binh Thánh Thể dần dần chinh phục được sự
 tín nhiệm của Giáo hội địa phương và thấm vào các họ đạo để
 qui tụ các Thiếu nhi vào việc cầu nguyện, đặc biệt là sùng kính
 Thánh Thể Chúa. Đức khâm sứ Dreyer thường nhắc đến lợi ích
@@ -207,11 +209,12 @@ Nghĩa Binh Thánh Thể trong giáo phận mình. Công đồng Đông
 Dương tiên khởi tại Hà Nội năm 1934 đã hết lòng khen ngợi:
 “Riêng đối với trẻ con nam nữ, chúng tôi giới thiệu hội Nghĩa
 Binh Thánh Thể vì không có gì có sức hơn để đốt nóng lên trong
-tâm hồn các thiếu niên tỉnh thần và lòng mộ mến việc tông đồ”.
+tâm hồn các thiếu niên tinh thần và lòng mộ mến việc tông đồ”.
 
 + Đầu năm 1935, Đức cha Dumortier Đượm (1925-1940)
 ra thư chung về các hoạt động Công giáo tiến hành: thúc giục
-VWETVTUSLTUUUƯƯIỨÏ
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 7 -->
 
@@ -219,7 +222,7 @@ các linh mục thành lập hội Nghĩa Binh Thánh Thể cho trẻ và
 hội Tông Đồ Cầu Nguyện cho người lớn. Từ đó các đoàn được
 thành lập: Chợ Đũi, Gia Định, Xóm Chiếu, Mỹ Tho, Xuân Hiệp,
 Cái Mơn,... Năm 1938 giáo phận Vĩnh Long được tách khỏi Gp.
-Sàigòn. Biến cố năm 1954, cùng với đoàn người đi cư từ Bắc vào
+Sàigòn. Biến cố năm 1954, cùng với đoàn người di cư từ Bắc vào
 Nam, nhiều giáo xứ được hình thành, Nghĩa Binh Thánh Thể
 phát triển mạnh ở miền Nam: từ Sàigòn lan ra vùng Mỹ Tho,
 Phú Cường, Xuân Lộc...
@@ -229,29 +232,29 @@ hành phụ trách.
 
 Năm 1956, với sự hướng dẫn của cha Tuyên úy Phanxico
 Xavie Nguyễn Hữu Tấn (1956-1961), phương tiện liên lạc và tài
-liệu huấn luyện lúc này có báo “Thanh Trúc”. Những giờ chầu
+liệu huấn luyện lúc này có báo “Thanh Trúc”. Những giò châu
 Thánh Thể thứ Năm hàng tuần được phát động tại khắp các xứ
 đạo, nhất là xứ đạo có Nghĩa Binh Thánh Thể. Cuốn “Nửa giờ
 chầu Chúa” do Đức cha Hồ Ngọc Cẩn biên soạn riêng cho Nghĩa
 Binh Thánh Thể trở thành thủ bản về chầu Thánh Thể khắp nơi.
 
 Các khóa huấn luyện huynh trưởng đầu tiên được mở ra gọi
-là “Quản hội“ mang tên Mathêu Gẫm 1,2,3,... dành cho nam và
+là “Quản hội” mang tên Mathêu Gẫm 1,2,3,... dành cho nam và
 Têrêsa 1,2,... dành cho nữ. Hè năm 1959, Nghĩa Binh Thánh Thể
 Sàigòn đã tổ chức các khóa huấn luyện tông đồ đội trưởng: Toma
 Thiện (tại giáo xứ Lạng Sơn, Xóm Mới, GV); Philipphê Minh (tại
 Gx. Phước Lễ, Bà Rịa); Giuse Lựu (tại nhà tĩnh tâm Dòng Chúa
 Cứu Thế Sàigòn); Phêrô Tự (tại Gx. Thượng Phúc, Biên Hòa);
-Vinh Sơn Liêm (tại Gx. Kẻ Sặt, Hố Nai); ...
+Vinh Sơn Liêm (tại Gx. Kẻ Sặt, Hố Nai);...
 
 + Ngày 24.11.1960 Đức thánh Giáo hoàng Gioan XXIII đã
 thiết lập hàng giáo phẩm Việt Nam với 3 giáo tỉnh Hà Nội,
 Huế, Sàigòn, đồng thời cũng thiết lập 2 giáo phận Đà Lạt và
 Mỹ Tho tách từ giáo phận Sàigòn. Năm 1965 Đức thánh Giáo
-hoàng Phaolo VI thành lập giáo phận Xuân Lộc tách từ giáo
+hoàng Phaolo VỊ thành lập giáo phận Xuân Lộc tách từ giáo
 phận Sàigòn. Đức tổng giám mục Phaolô Nguyễn Văn Bình đã
 
-Vị
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 8 -->
 
@@ -286,13 +289,13 @@ làm việc rất tích cực:
 của Hướng Đạo, Hùng Tâm Dũng Chí, Thanh Sinh Công rồi chọn
 lựa, tổng hợp thành các sinh hoạt của Phong trào.
 
-+ Nhóm “Hừng Đông”: nỗ lực xây dựng hệ thống bài học
++ Nhóm “Hừng Đông: nỗ lực xây dựng hệ thống bài học
 theo lứa tuổi cho 3 ngành Ấu, Thiếu, Nghĩa.
 
 Tháng 12/1973, trại họp bạn cho 100 Huynh Trưởng tại
 Chủng viện Thánh Giuse.
 
-Ằ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 9 -->
 
@@ -303,12 +306,12 @@ Don Bosco Gò Vấp cho 500 em.
 các đoàn thể Công giáo tiến hành và mọi sinh hoạt phải ngưng
 hết, chỉ còn các lớp giáo lý thiếu nhi. Một vài nơi cố gắng duy trì
 Thiếu Nhi Thánh Thể với một ít thay đổi và thích nghi. Chính
-những nơi này như “số sót” nuôi dưỡng tinh thần Thiếu Nhi
+những nơi này như “số sót” nuôi dưỡng tỉnh thần Thiếu Nhi
 Thánh Thể để khi phong trào tái lập đã cung cấp nhiều huynh
 trưởng và huấn luyện viên đầy năng lực và nhiệt tâm.
 
 Tháng 4.1999, Đức tổng giám mục GB. Phạm Minh Mẫn
-chính thức lập Ban mục vụ thiếu nhỉ và bổ nhiệm cha Giuse Phạm
+chính thức lập Ban mục vụ thiếu nhi và bổ nhiệm cha Giuse Phạm
 Đức Tuấn làm trưởng ban cùng với 4 cha cố vấn và 15 cha đặc
 trách của các giáo hạt. Ban mục vụ thiếu nhi có nhiệm vụ tham
 vấn cho đức Tổng giám mục và giáo phận về mục vụ cho Thiếu
@@ -327,11 +330,11 @@ chung cho Giáo lý viên và huynh trưởng nhiệm kỳ 2004-2006.
 Ngày 24.5.2005, đức Hồng y Gioan B. Phạm Minh Mẫn ban hành
 Bản chỉ dẫn các sinh hoạt của giới thiếu nhi công giáo. Theo đó:
 
-Nhằm đạt hiệu quả tối đa trong việc giáo dục thiếu nhi, hai
+Nhằm đạt hiệu quả tối đa trong việc giáo dục thiếu nhị, hai
 phương pháp được áp dụng là phương pháp tự nhiên và phương
 pháp siêu nhiên của phong trào Thiếu Nhi Thánh Thể (điều 3).
 
-Vị
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 10 -->
 
@@ -340,13 +343,13 @@ hạt, giáo phận trong việc huấn luyện Giáo lý viên và huynh
 trưởng Thiếu Nhi Thánh Thể (điều 5).
 
 Các sa mạc Tuyên úy: 3-4/2/2004; 11/2005; 1/2006; 29-
-30/1/2007; ... 9-10/2/2023; 9-10/3/2023; 11-12/5/2023.
+30/1/2007;... 9-10/2/2023; 9-10/3/2023; 11-12/5/2023.
 
 Các sa mạc trợ úy cho các Đại chủng sinh, các tu sĩ nam nữ
 trong và ngoài giáo phận.
 
 Các khóa huấn luyện giáo lý viên cấp 1,2,3 và tiếp nối là các
-sa mạc cấp 1,2,3 đúng theo tỉnh thần: “Muốn là huynh trưởng
+sa mạc cấp 1,2,3 đúng theo tinh thần: “Muốn là huynh trưởng
 bạn phải là giáo lý viên”. Cho đến năm 2022, giáo phận Sài Gòn
 đã có 86 sa mạc cấp 1; 27 sa mạc cấp 2; 17 sa mạc cấp 3 và 9 sa
 mạc Huấn luyện viên.
@@ -355,7 +358,7 @@ Ngày 20-8-2015 Đức tổng giám mục Phaolô Bùi văn Đọc và
 Đức giám mục Giuse Nguyễn Tấn Tước (Gp. Phú Cường) ghé
 thăm, chúc lành và công nhận “Đất Hứa” là tài sản của Tổng
 giáo phận Sàigòn: Trung tâm tĩnh tâm và sinh hoạt của Thiếu
-nhỉ tại xã Bình Mỹ huyện Củ Chi. Ngày 1.5.2022 cha Tổng Đại
+nhi tại xã Bình Mỹ huyện Củ Chi. Ngày 1.5.2022 cha Tổng Đại
 điện Inhatio Hồ Văn Xuân đã dâng lễ tạ ơn thánh hóa ngôi nhà
 nguyện và nhà điều hành trung tâm.
 
@@ -373,13 +376,13 @@ toàn giáo phận.
 Năm 2023 là dịp kỷ niệm 20 năm tái lập Thiếu Nhi Thánh
 Thể tại tổng giáo phận Sàigòn. Hạt giống được âm thầm gieo
 vãi, trải qua nhiều gian khó nay “thành cây lớn khiến chim trời
-đến náu nương nơi cành của nớ”
+đến náu nương nơi cành của nó”
 
-Ằ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 11 -->
 
-IV- THIẾU NHI THÁNH THỂ VIỆT NAMTẠI CÁC GIÁO PHẬN
+IV- THIẾU NHITHÁNH THỂ VIỆT NAM TẠI CÁC GIÁO PHẬN
 
 Từ năm 2000, phong trào Thiếu nhi Thánh Thể cũng được
 hồi sinh và phát triển tại các giáo phận Hà Nội, Huế, Xuân Lộc,
@@ -394,19 +397,19 @@ Thiếu Nhi Thánh Thể của các giáo phận, thống nhất đường lối
 giáo dục thiếu nhi theo tinh thần nội qui Thiếu Nhi Thánh Thể,
 bầu Tổng Tuyên Úy và Tuyên Úy giáo tỉnh. Năm 2017, đức cha
 Phêrô Nguyễn Văn Viên được bổ nhiệm phụ trách ủy ban giới
-trẻ và thiếu nhị, ngài liên kết Thiếu Nhi Thánh Thể với mạng lưới
+trẻ và thiếu nhi, ngài liên kết Thiếu Nhi Thánh Thể với mạng lưới
 cầu nguyện toàn cầu và Thiếu Nhi Thánh Thể thế giới, Tổ chức
 mừng kỷ niệm 100 năm Thiếu Nhi Thánh Thể tại các giáo tỉnh
 và toàn quốc tại La Vang (22-23.8.2018). Ngày 21.4.2019, ngài đã
 chính thức công bố nội qui và qui chế huấn luyện cho phù hợp
-với hoàn cảnh mới: chia thiếu nhi làm 5 ngành: - Chiên con: 4-6
-tuổi, - Ấu Nhi: 7-9 tuổi, - Thiếu Nhi: 10-12 tuổi, - Nghĩa sĩ: 13-15
+với hoàn cảnh mới: chia thiếu nhi làm 5 ngành: - Chiên con: 4-ó
+tuổi; - Ấu Nhi: 7-9 tuổi, - Thiếu Nhỉ: 10-12 tuổi; - Nghĩa sT: 13-15
 tuổi, - Hiệp sĩ: 16-18 tuổi. Nhất trí việc Huynh Trưởng phải là
 Giáo lý viên. Ra mắt ban điều hành các Giáo tỉnh và Ban điều
 hành toàn quốc. Hiện nay tại hầu hết các Giáo phận đều có Phong
 trào Thiếu Nhi Thánh Thể trong các giáo xứ.
 
-V- THIẾU NHI THÁNH THỂ VIỆT NAM Ở HẢI NGOẠI
+V- THIẾU NHI THÁNH THỂ VIỆT NAM ỞHẢI NGOẠI
 
 Năm 1975, lịch sử Việt Nam sang một trang mới, theo chân
 những người di tản. Hàng trăm ngàn người Công giáo Việt Nam
@@ -414,22 +417,22 @@ có mặt khắp nơi trên thế giới, trong đó có các Huynh Trưởng
 Thiếu nhi Thánh Thể Việt Nam. Họ cũng đã gầy dựng Phong
 Trào Thiếu Nhi Thánh Thể tại các trại ty nạn và đang phát triển
 mạnh mẽ tại các quốc gia như Mỹ, Úc, Anh, Canada, Pháp v.v...
-và vẫn giữ danh xưng Thiếu nhỉ Thánh Thể Việt Nam tại.........
+và vẫn giữ danh xưng Thiếu nhi Thánh Thể Việt Nam tại..........
 
-Vị
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 12 -->
 
-Từ ngày 1 đến ngày ø@ 2 TT)
-tháng 7 năm 2004 Đại hội l
-huynh trưởng Thiếu Nhi 1© “4 .ị
-Thánh Thể Việt Nam tại PO 0Ađ Nợ”?
-Hoa Kỳ lần IV với chủ đề: Nó \ “ID ¿ P ầ
-“Thánh Thể là hy vọng và E ý mmÍ=é.
-là sức sống chongànnăm ; 'Ị |
-mới”, được tổ chức tại Đại LÍ II
-học Chapman, quận Cam, _ 2Ï Ì
-tiểu bang California, Hoa .
+Từ ngày 1 đến ngày 4
+tháng 7 năm 2004 Đại hội
+huynh trưởng Thiếu Nhi
+Thánh Thể Việt Nam tại
+Hoa Kỳ lần IV với chủ đề:
+“Thánh Thể là hy vọng và
+là sức sống cho ngàn năm
+mới”, được tổ chức tại Đại
+học Chapman, quận Cam,
+tiểu bang California, Hoa
 Kỳ. Đại Hội mừng kỷ niệm 75 năm (1929-2004) thành lập PHONG
 TRÀO THIẾU NHI THÁNH THỂ VIỆT NAM, hơn 1000 tuyên
 úy và huynh trưởng từ khắp nơi trên thế giới qui tụ về Hoa Kỳ.
@@ -438,31 +441,28 @@ giáo phận Sài Gòn và 5 Huynh trưởng (4 của giáo phận Sài Gòn,
 1 của giáo phận Đà Lạt). Trong dịp này, đại hội cũng vui mừng
 chào đón Đức Tân Giám mục Hoa Kỳ là người Việt Nam, Đức
 cha Giuse Mai Thanh Lương.
+
 Năm 2010 Đại hội Về Đất Hứa lần V cũng tại Đại học
 Chapman, California, mừng 80 năm Thiếu Nhi Thánh Thể.
+
 Năm 2016, Đại hội lần thứ VI với chủ đề “Chúa sống trong tôi”
-tổ chức tại Lake Wiliamson Christian Center, Carlinville, IL, USA.
-“đò Ai
-"ÔN. ẹ
-J86Ẻ ` + á h
-m Ì ` ỗ ị `
-“ se: “8 Ì ƒ = \
-ca 2 | j sổ
+tổ chức tại Lake Wiliamson Christian Center, Carlinville, IL„ USA.
+
+PA \ SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 13 -->
 
 Bòi 2
-? x Lá ^ ?
+BẢN CHẤT — MỤC ĐÍCH - TỒN CHỈ F
+PHONG TRÀO THIẾU NHI THÁNH THỂ
 
-BẢN CHẤT — MỤC ĐÍCH - TÔN CHỈ „
-PHONG TRAO THIEU NHI THANH THE
 I- BẢN CHẤT
 
 Phong trào Thiếu nhi Thánh Thể là một đoàn thể tông đồ
 giáo dân (Công giáo tiến hành) giúp thăng tiến và thực hành
 sống đạo cho các em thiếu nhi.
 
-Phong trào lấy tỉnh thần Đạo binh Thánh Giá thời Trung cổ:
+Phong trào lấy tỉnh thân Đạo binh Thánh Giá thời Trung cổ:
 thay vì bảo vệ thánh địa vật chất, phong trào bảo vệ và tô điểm
 đền thờ thiêng liêng là tâm hồn các em thiếu nhi với vũ khí là cầu
 nguyện, rước lễ, hy sinh và làm tông đồ. Phong Trào bắt nguồn
@@ -486,12 +486,14 @@ từng giai đoạn và hoàn cảnh nhưng bản chất: phong trào vẫn là
 một đoàn thể Tông đồ giáo dân, là trường giáo dục thiếu nhi về
 đức tin và hướng dẫn các em sống đạo và làm tông đồ như số
 
-Am... ..x Ấ
+“
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 14 -->
 
 12 Sắc lệnh Tông đồ giáo dân, của Công đồng Vaticano II dạy:
-“Người trẻ phải trở nên tông đồ đầu tiên và trực tiếp cho giới trẻ”.
+“Người trẻ phải trở nên tông đồ đầu tiên và trực tiếp cho giới trể‹.
 
 Như vậy, Thiếu nhi Thánh Thể là môi trường thích hợp để
 giáo dục thiếu nhi, tạo cho các em một bầu khí mới, lành mạnh,
@@ -510,7 +512,7 @@ sống Kitô hữu, nên tông đồ nhiệt tình.
 thành những con người kiện toàn về thể chất, tinh thần và nhân
 cách với những đức tính căn bản của con người: trong gia đình,
 nơi trường học, trong khu xóm, ngoài xã hội. Qua đó, các em
-có khả năng, có tỉnh thần tự nguyện và có ý thức góp phần xây
+có khả năng, có tinh thần tự nguyện và có ý thức góp phần xây
 dựng xã hội.
 
 - Về phương diện siêu nhiên: các em được giáo dục để trở
@@ -526,17 +528,17 @@ thần Tin Mừng.
 - Qui tụ và sắp xếp các em theo một kiểu thức giúp cho việc
 giáo dục được dễ dàng và đạt hiệu quả.
 
-_ „
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 15 -->
 
 - Một Kitô hữu hoàn hảo sẽ là người làm tông đồ tốt. Một
 công dân tốt sẵn sàng tham gia xây dựng xã hội. Người Kitô hữu
-hoàn hảo siêng năng việc tông đồ, cũng hăng hái, tự nguyện dấn
+hoàn hảo siêng năng việc tông đồ, cũng hăng hái, tự nguyện dẫn
 thân trong việc xây dựng và canh tân xã hội trần thế theo tinh
 thần của Phúc Âm như Thánh Công đồng Vatican II đã dạy: đem
-tỉnh thần Phúc Âm thấm nhuần và hoàn thiện hoá những thực
-tại trần thế (TĐCD, 5).
+tỉnh thần Phúc Âm thấm nhưần và hoàn thiện hoá những thực
+tại trần thế (TĐGD, 5).
 
 Một người không thể làm tông đồ tốt nếu người đó không
 được trang bị hoàn hảo về đời sống nhân bản cũng như đời sống
@@ -547,7 +549,7 @@ Như vậy, hai mục đích này quyện lấy nhau, đòi hỏi lẫn nhau,
 bổ sung cho nhau, không thể thiếu một trong hai. Tóm lại:
 
 -- Mục đích đào tạo con người là yếu tố “cần” để đạt
-được mục đích “đú/ là làm tông đồ và góp phần xây
+được mục đích “đ¿“ là làm tông đồ và góp phần xây
 dựng xã hội.
 
 -. Mục đích sống đạo - truyền giáo là hệ quả tất yếu của
@@ -562,11 +564,11 @@ mục đích. Hướng đi đó gọi là Tôn chỉ.
 Điều 4 Nội quy nêu rõ: “Tôn chỉ của Thiếu nhi Thánh Thể là
 sống Lời Chúa và kết hợp với Chúa Giêsu Thánh Thể trong sự
 cầu nguyện, rước lễ, hy sinh và làm tông đồ. Nhất là làm tông
-đồ cho giới trẻ như Thánh Công Đồng Vatican II đạy trong sắc
+đồ cho giới trẻ như Thánh Công Đồng Vatican II dạy trong sắc
 lệnh Tông đồ giáo dân số 12: “Người trẻ phải làm tông đồ trước
 tiên và trực tiếp cho giới trẻ”. Như vậy:
 
-A=m......7 Ấ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 16 -->
 
@@ -582,7 +584,7 @@ c. Noi gương các thánh nhất là các anh hùng tử đạo Việt
 Nam, theo gương các ngài đón nhận Chúa và đem
 Chúa vào đời.
 
-đ. Sống gắn bó với Giáo Hội, làm việc tông đồ với lòng
+d. Sống gắn bó với Giáo Hội, làm việc tông đồ với lòng
 yêu mến và vâng phục Đức Thánh Cha, vị đại diện
 Chúa Kitô là thủ lãnh của phong trào.
 
@@ -591,40 +593,49 @@ sống tôn chỉ của mình để có thể trở nên công cụ hữu hiệu
 truyền tình yêu và sự sống của Chúa cho các em và cho mọi
 người xung quanh.
 
-”
-1x `
-} ¬¡, VNI
-DO sốnvnvovivnoremooaoếi
-
 <!-- Trang PDF 17 -->
 
 Bòi 3
 PHƯƠNG PHÁP THIẾU NHI THÁNH THỂ
+
 Làm việc phải có phương pháp mới đạt tới mục tiêu. Trong
 việc giáo dục thiếu nhi, Thiếu Nhi Thánh Thể Việt Nam dùng
 hai phương pháp: phương pháp tự nhiên và phương pháp siêu
 nhiên, nói lên hai chiều kích sống đạo của Thiếu nhi là tương
 quan với Chúa và tương quan với tha nhân.
+
 I. PHƯƠNG PHÁP TỰ NHIÊN:
+
 Phương pháp tự nhiên nhằm giáo dục thiếu nhi về đời sống
 nhân bản, dưới hai khía cạnh:
+
 - _ Tỉnh thần như tinh thần trách nhiệm, tính ngay thẳng,
 lòng hiếu thảo, tính quảng đại, óc phán đoán;
+
 -_ và thể chất như khéo tay, vệ sinh, bảo vệ sức khoẻ...
 Phong Trào Thiếu Nhi Thánh Thể dùng năm phương
 pháp tự nhiên:
+
 1. Phương pháp hàng đội
-- Huấn luyện tinh thần đồng đội, tỉnh thần trách nhiệm tự
+
+- Huấn luyện tinh thần đồng đội, tinh thần trách nhiệm tự
 quản để các em biết quan tâm săn sóc nhau.
+
 - Giúp các em có cơ hội tự đào luyện bản thân và giúp nhau
 thăng tiến.
+
 - Giúp việc tổ chức và giáo dục đạt hiệu quả cao.
+
 - Giúp từng em được quan tâm và giáo dục.
+
 - Giúp các em biết sống với nhau và cho nhau.
+
 2. Hội họp
+
 Đây Là sinh hoạt không thể thiếu của Thiếu Nhi Thánh Thể.
+
 Thông qua hội họp, các em được:
-TU ănooemmrmrocr gIẾ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1 tá
 
 <!-- Trang PDF 18 -->
 
@@ -635,12 +646,12 @@ năng chuyên môn, chuẩn bị cho đời sống trưởng thành mai sau.
 3. Sinh hoạt vui
 Sinh hoạt vui là điều kiện cần trong việc giáo dục thiếu nhi.
 Sinh hoạt vui như “chất dẫn, chất xúc tác”:
-- Giúp các em đễ dàng hấp thụ nội dung học tập.
+- Giúp các em dễ dàng hấp thụ nội dung học tập.
 - Giúp giáo dục các em ngay trong sinh hoạt, về lòng ngay
 thẳng, thành thật, sự hăng hái, tình đồng đội...
 - Giúp củng cố và ghi sâu các bài học.
 Các sinh hoạt vui Thiếu Nhi Thánh Thể thường sử dụng là:
-- Ca, múa, tiếng reo, kể chuyện, kịch nghệ, ...
+- Ca, múa, tiếng reo, kể chuyện, kịch nghệ,...
 - Trò chơi lớn, nhỏ, cắm trại, thi đua, nút dây, thủ công trại..
 4. Chương trình thăng tiến
 Chương trình thăng tiến là hệ thống giáo dục đoàn sinh, lý
@@ -653,15 +664,17 @@ a) Giáo lý (Tín lý, Thánh Kinh, Bí tích-Phụng vụ, Luân
 lý, Cầu nguyện).
 b) Giáo dục nhân bản, đời sống đạo.
 c) Hiểu biết về phong trào Thiếu nhi Thánh Thể.
+
 d) Các kỹ năng chuyên môn.
-DO sốnvnoovivnoremooaoễi
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 19 -->
 
 5. Vào sa mạc
 
-Vào sa mạc là cách giáo dục thiếu nhỉ theo tỉnh thần Thánh
-Kinh, trong môi trường thiên nhiên. Giữa thiên nhiên các em dễ:
+Vào sa mạc là cách giáo dục thiếu nhi theo tinh thần Thánh
+Kinh, trong môi trường thiên nhiên. Giữa thiên nhiên các em đê:
 
 - Hướng tâm hồn lên, gặp gỡ Chúa trong tĩnh lặng, ca tụng
 Chúa khi ngắm nhìn thiên nhiên.
@@ -674,14 +687,15 @@ chung nên hiểu nhau hơn, biết đón nhận nhau để có thể cộng
 tác với nhau. Giao lưu, học hỏi kinh nghiệm.
 
 - Có cơ hội học tập những điều mới và thực hành những
+
 điều đã học.
 
 II. PHƯƠNG PHÁP SIÊU NHIÊN
 
-Phương pháp siêu nhiên nhằm giáo đục các em về đời sống
+Phương pháp siêu nhiên nhằm giáo dục các em về đời sống
 tâm linh; giúp các em khai mở, thăng tiến ý thức và sống mối
 tương quan với Chúa. Phương pháp Siêu nhiên xây dựng trên
-2 nên tảng chính là Thánh Thể và Thánh Kinh. Giúp các em kết
+2 nền tảng chính là Thánh Thể và Thánh Kinh. Giúp các em kết
 hợp mật thiết với Chúa qua Bí tích Thánh Thể, yêu mến học hỏi
 và sống Lời Chúa. Phương pháp Siêu nhiên gồm:
 
@@ -693,10 +707,13 @@ khi thức giấc đến lúc nghỉ đêm, qua việc:
 
 - Tham dự Thánh lễ và rước lễ.
 
-- Dâng ngày, vui vẻ mau mắn chu toàn bổn phận; hy sinh,
+- Dâng ngày, vui vẻ mau măn chu toàn bổn phận; hy sinh,
+
+@»
+
 làm việc bác ái và tông đồ.
 
-Am... h
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 20 -->
 
@@ -705,13 +722,13 @@ Am... h
 - Đọc lời Chúa, lần chuỗi, cầu nguyện tìm ý Chúa mỗi khi có
 biến cố, vui buồn, xảy đến với mình, hoặc với người xung quanh.
 
-- Hồi tâm xét mình khi đêm về. Xin Chúa tha thứ lỗi lầm
+- Hồi tâm xét mình khi đêm về. Xin Chúa tha thứ lỗi lâm
 và giúp em mỗi ngày nên tốt hơn... không những chỉ xét tội mà
 còn xét và ghi lại các việc tốt đã làm kết thành những bó hoa
 thiêng dâng lên Chúa, giúp các em gia tăng điều tốt, sống tích
 cực, tránh điều xấu.
 
-Nhò sống Ngày Thánh Thể, các em đần dần đi vào mối tương
+Nhờ sống Ngày Thánh Thể, các em đần dần đi vào mối tương
 quan biệt vị với Chúa trong từng giây phút của đời sống; ở mọi
 nơi và trong mọi hoàn cảnh.
 
@@ -720,10 +737,10 @@ tập thể (chi đoàn, đoàn) trong sa mạc hay các dịp thường huấn.
 
 2. Giờ Thánh Thể
 
-- Giờ Thánh Thể à cao điểm của việc sống Ngày Thánh Thể.
+- Giờ Thánh Thể là cao điểm của việc sống Ngày Thánh Thể.
 
 - Giờ phút tâm tình, thờ lạy Chúa trước Thánh Thể, không
-kể thời gian đài hay ngắn, nhưng cần thường xuyên, với tâm tình
+kể thời gian dài hay ngắn, nhưng cần thường xuyên, với tâm tình
 và lòng yêu mến Chúa.
 
 - Biểu lộ tình hiệp thông với nhau khi quây quần quanh Chúa
@@ -731,17 +748,18 @@ Thánh Thể. Từ đó, đoàn sinh gia tăng lòng mến Chúa (chiều dọc)
 và nảy sinh tình bác ái (chiêu ngang).
 
 Các em cần được học để biết tâm sự với Chúa, rước lễ thiêng
-liêng, viếng Chúa khi có thể, chiêm ngắm và đọn lòng rước Chúa,
-tham dự giờ Thánh Thể thật sốt sắng, nhờ đó mỗi ngày hâm nóng
+liêng, viếng Chúa khi có thể, chiêm ngắm và dọn lòng rước Chúa,
+tham dự giò Thánh Thể thật sốt sắng, nhờ đó mỗi ngày hâm nóng
+
 thêm mãi lòng mến Chúa và tình yêu tha nhân.
 
-DO sông bioeenoermooneễii
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 21 -->
 
 3. Học hỏi và sống Lời Chúa
 
-Thánh Phêrô đã tuyên xưng: “Bỏ Thầy con biết theo ai, vì
+Thánh Phêrô đã tuyên xưng: “Bỏ Thây con biết theo ai, vì
 Thầy mới có Lời ban sự sống đời đời”. Trong các buổi họp, phong
 trào huấn luyện các em cách đọc, suy niệm và sống lời Chúa.
 Việc học hỏi và sống Lời Chúa giúp các em nhìn đời, suy nghĩ,
@@ -758,12 +776,12 @@ lối, phương pháp, tôn chỉ đều bén rễ trong Lời Chúa.
 thiêng cần đưa các em vào khung cảnh và bầu khí Thánh Kinh.
 Thiếu Nhi Thánh Thể ưu tiên sử dụng các trò chơi, bài hát, băng
 reo có nội dung Thánh Kinh và giáo lý nhằm giúp thiếu nhi thấm
-nhuần và thực hành lời Chúa.
+nhưuần và thực hành lời Chúa.
 
 Khi dạy các em về giáo lý, lịch sử cứu độ, cuộc đời Chúa
-Giêsu tùy theo lứa tuổi, phong trào cố gắng xây đựng một khung
+Giêsu tùy theo lứa tuổi, phong trào cố gắng xây dựng một khung
 cảnh sinh động, nơi đó Con Thiên Chúa đã sống, đã gặp gỡ, đã
-cầu nguyện... hình ảnh này sẽ giúp các em đễ hiểu và nhớ lâu.
+cầu nguyện... hình ảnh này sẽ giúp các em dễ hiểu và nhớ lâu.
 
 5. Bầu Khí Thánh Kinh
 
@@ -771,49 +789,43 @@ Mục đích giáo dục không chỉ là hiểu và nhớ lâu, nhưng
 còn giúp các em có được tâm tình, thái độ và hành động đáp
 trả tức là SỐNG. Khung cảnh Thánh Kinh được tổ chức thành
 công khi giúp các em “lạc” được vào “cõi” Thánh Kinh với
-những lời nguyện, bài ca, trò chơi, tiếng reo, vũ khúc đượm mầu
+những lời nguyện, bài ca, trò chơi, tiếng reo, vũ khúc đượm mâu
 Thánh Kinh tạo nên bầu khí Thánh Kinh, trong đó các em hít
 thở, vui đùa và SỐNG.
 
-TT -. ẤT
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 22 -->
 
 Sống các việc đạo đức theo mùa (Vọng, Giáng sinh, Chay,
-Thục sinh, Thường niên), theo tháng của Giáo hội (18-25 tháng
+Phục sinh, Thường niên), theo tháng của Giáo hội (18-25 tháng
 Giêng cầu cho hiệp nhất các Kitô hữu, tháng 3: kính Thánh Giuse,
-tháng 5: tháng hoa kính Đức Mẹ, tháng 6: Kính Thánh Tâm Chúa
+tháng 5: tháng hoa kính Đúc Mẹ, tháng 6: Kính Thánh Tâm Chúa
 Giêsu, Tháng 10: Tháng Mân Côi, tháng 11: cầu cho các linh hồn),
 theo ý cầu nguyện của Đức Giáo Hoàng.
 
 Hai phương pháp siêu nhiên và tự nhiên nếu được coi trọng
 và phối hợp hài hòa sẽ giúp làm hoàn hảo việc giáo dục thiếu
-nhỉ, giúp các em phát triển toàn diện — tâm linh và thể chất~ như
+nhỉ, giúp các em phát triển toàn diện - tâm linh và thể chất—- như
 mục đích của phong trào Thiếu Nhi Thánh Thể nhắm tới.
 
-GP
-vết
-đặn” c-_- LIÊN ĐOÀN NỮ VƯƠNG HÒA BÌNH - SYDNEY “ 5
-~ đc. m MÙNG KỈNH MÌNH HÁU THÁNH CHÚA KIô “7
-`. BỔN MẠNG PHONG ïRÀO Ti/!ẾU Mi THÁNH THỂ VIỆT NAM &
-" ` 1x”... Ly
-9Š _ VÉ tý 4i 1v ên vệ Tố, N. `
-Mà ` / -ẻ: NT, =
-g6 & TẢ c đi b ) li jvÌ JÌM À lá VÉ Xó, XY MP ợ ý nh | aễ
-\/AdA,. HÀ ĐÀ) "hoạt 010 Mi) Noi
-hy Yêu Hiện) ni/ #276217 7100 2-51
-` bị Phê Y: 9 À072* 00/4/0004 làn
-Ñ tà S‹< ý v/v: cô .(405559 40029 XÃ óc cc(Ù %
-+ thN: sáo Lấi JJ¬®' Y4 Ngr. | \: vế...
-K. AvC rà/2.).- e
+LIÊN ĐOAN NU VƯƠ JNG ïiO/ À BÌNH - SYDNEY
+
+MÙNG KÌNH MÌNH! M JÁU THÁNH CHÚA KITô
+
+NH TH4È VIỆT NAM
+
 Liên Đoàn Thiếu Nhi Thánh Thể
 Nữ Vương Hòa Bình TGP Sydney
+
+CÀ SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 23 -->
 
 Bòi 4
+
 LUẠT SÓNG VÀ LƠI HƯA
-THIÊEU NHI THANH THE
+THIEU NHI THANH THE
 I- LUẬT SỐNG, CŨNG GỌI LÀ TÂM NIỆM CỦA THIẾU
 NHI THANH THE
 Nhằm đào luyện thiếu nhi thành những người kiện toàn và
@@ -824,30 +836,30 @@ theo thời gian sẽ thấm sâu vào đời sống, làm nền tảng đạo �
 cho các em trở thành Kitô hữu trưởng thành. Mười điều đó là:
 1. Thiếu nhi mỗi sáng DÂNG NGÀY,
 làm cho đời sống hóa nên lời cầu.
-2. Thiếu nhi TỒN SÙNG THÁNH THỂ,
+2.. Thiếu nhi TÔN SÙNG THÁNH THỂ,
 siêng năng chịu lễ, viếng Chúa hằng ngày.
 3. Thiếu nhi HY SINH chịu khó,
 luôn nhìn Thánh Giá, gặp khổ vẫn vui.
 4. Thiếu nhi nhờ Mẹ cố gắng;
-quyết làm gương sáng, xứng danh TÔNG ĐỒ.
-5.. Thiếu nhi VÂNG LỜI cha mẹ;
+quyết làm gương sáng, xứng danh TÔNG ĐÔ.
+5. Thiếu nhi VÂNG LỜI cha mẹ;
 và hết những vị chỉ huy của mình.
 6. Thiếu nhi NẾT NA đằm thắm;
 giữ mình trong trắng trong cách nói, làm.
 7. Thiếu nhi tận tình BÁC ÁTI,
 Tim luôn quảng đại mới mong giúp người.
-' 5mưimhurbumrmarmisimaco:. đIẾ
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 24 -->
 
-8. Thiếu nhỉ giữ lòng THÀNH THỰC;
-
+8. Thiếu nhỉ giữ lòng THÀNH THỰC,
 Nói, làm đúng mực, không dối, không ngoa.
+
 9. Thiếu nhi CHU TOÀN BỔN PHẬN;
-
 Việc làm đúng đắn, không bỏ nửa chừng.
-10. Thiếu nhi THỰC HIỆN HOA THIÊNG;
 
+10. Thiếu nhi THỰC HIỆN HOA THIÊNG;
 Chân thành với Chúa, hồi tâm mỗi ngày.
 
 Điều 1, 2, 3, 4 nhắc nhở các em rèn luyện đời sống thiêng
@@ -866,69 +878,69 @@ kiểm điểm đời sống hàng ngày, phương thức này không những
 giúp các em ý thức những thiếu sót cần sửa chữa, xin lỗi Chúa
 và anh chị em, mà còn
 hướng các em nhìn vào
-những việc tốt lành `
-đã làm được để tạ ơn z# ` ¬S
-Chúa, và nỗ lực tiến ` cà xé) < /Sà
-thêm nữa. Việc thực : 3N TẦU
-hiện hoa thiêng đừng c32,.43 J0... (
-bao giờ nhắm mục đích S CC to Í
-“báo cáo thành tích thi `. : *
-đua việc lành”. ¬— #8) cu ` 2Ð
-2 WETGTTOTTaOa..Ẹ.R
+những việc tốt lành
+đã làm được để tạ ơn
+Chúa, và nỗ lực tiến
+thêm nữa. Việc thực
+hiện hoa thiêng đừng
+bao giờ nhắm mục đích
+“báo cáo thành tích thi
+đua việc lành”.
 
 <!-- Trang PDF 25 -->
 
 II - LỜI HỨA THIẾU NHI THÁNH THỂ
 Tuy gọi là luật, nhưng các em được giáo dục để đón nhận
+
 mười điều ấy như là tâm niệm, là việc nỗ lực tự nguyện. Các em
+
 sẽ long trọng nói lên quyết tâm thực thi mười luật sống này trong
+
 ngày em được chính thức nhận vào Đoàn Thiếu Nhi Thánh Thể.
-Trong Nghĩ thức Tuyên hứa, các em hứa: siêng năng cầu nguyện,
+
+Trong Nghi thức Tuyên hứa, các em hứa: siêng năng cầu nguyện,
+
 rước lễ, sẵn sàng hy sinh và hăng hái làm tông đồ.
 Mỗi khi chào, các em được nhắc nhớ: bốn
-ngón tay khép lại tượng trưng cho bốn tôn NT
-chỉ của Thiếu nhỉ là CÂU NGUYỆN - RƯỚC ++k
-LỄ - HY SINH - và LÀM TÔNG ĐÔ; ngón lị+
-cái khép chặt vào lòng bàn tay nói lên quyết | : |
-tâm thực hiện lời cam kết của các em. L %4: X
-Ÿ/
-Nụ
-sử _ DỚIBEĐ +») t6 ẽ.j[ ^:
-'JJỶ“=ẽỶẽ. ai. .i!
-THỊ non nh in mã mac 'sâ R
-,g=. ơn..." =
-Ì Ỉ % Ỉ
-tả lá“. C' + |
-l2 œÔ# l£@F a- s£€ € xổ. Ý4, hiỆt và Ê:
-NXưƯG/ ` Mỹ )Ậu ^ # : KP ỳ ị
-NA) 2 Lành cân: 0199 2Á 485«/7
-w Và) XÃ TU 4S ” T1 bố Đi Qố, ị
-J7. sẽ. c vì
-TSSSTS==see=—.——.=..-ốẽ-.--‹⁄‹4
+
+ngón tay khép lại tượng trưng cho bốn tôn
+
+chỉ của Thiếu nhi là CẦU NGUYỆN - RƯỚC
+
+LỄ - HY SINH - và LÀM TÔNG ĐỒ; ngón
+
+cái khép chặt vào lòng bàn tay nói lên quyết
+
+tâm thực hiện lời cam kết của các em.
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 26 -->
 
 Bòi 5
-NHỮNG ĐỨC TĨNH CÂN THIẾT
-? ` tá
-CUA NGƯỜI HUYNH TRƯƠNG
-THIẾU NHI THANH THE
+
+NHỮNG ĐỨC TÍNH CẦN THIẾT
+CỦA NGƯỜI HUYNH TRƯỞNG
+THIẾU NHI THÁNH THỂ
+
 Một cộng đồng dù lớn hay nhỏ muốn tồn tại, nhất định phải
-có người dẫn đầu. Người đó có thể được chỉ định, hoặc đo các
+có người dẫn đầu. Người đó có thể được chỉ định, hoặc do các
 thành viên chọn lựa, bầu lên theo quy ước hay luật lệ nào đó.
 Dù được bầu hay chọn cách nào đó thì người "được chọn" phải
 có những yếu tố để người trên tín nhiệm, đồng sự yêu mến, cấp
 dưới tuân phục và trao “số phận” cả nhóm cho. Bên cạnh những
-khả năng, người dân đầu cần có những đức tính tốt, cần thiết.
+khả năng, người dẫn đầu cần có những đức tính tốt, cần thiết.
 Huynh trưởng phải là người có tài năng và đức độ. Tài năng và
 đức độ này không chỉ do trời phú ban mà phải học và phải tập.
 Trong bài này, chúng ta sẽ bàn về những đức tính cần thiết của
 người huynh trưởng.
+
 1. QUẢNG ĐẠI.
+
 Người làm lớn phải có quả tim lớn, có tấm lòng bao dung.
 
 - Quảng đại để dễ chấp nhận tha nhân (các em, các
-trưởng bạn, .v.v...) vì “Nhân vô thập toàn”, thiếu nhi
+trưởng bạn,.v.v...) vì “Nhân vô thập toàn”, thiếu nhi
 còn nhiều dại dột.
 
 -_ Quảng đại để đón nhận những khác biệt nơi anh chị
@@ -940,7 +952,7 @@ việc chung.
 những khuyết điểm quan trọng hơn những nỗ lực và
 thiện chí của anh chị em.
 
-- WNGGGTGXSTXXKHTSam
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 27 -->
 
@@ -960,16 +972,16 @@ phải thuyết phục các em. Không chỉ lượng giá đúng
 về mình, về người và về công việc, Huynh Trưởng còn
 phải xác tín về điều lành điều tốt mà mình dạy các em.
 
--__ Tin vào mục đích tốt mình đang nhắm tới; con đường
+- _ Tin vào mục đích tốt mình đang nhắm tới; con đường
 mình đang đi; phương pháp mình áp dụng. (“Trẻ
-em không thích những người chỉ huy hèn yếu) (cha
-Lacordaïre). Tìn rằng rnình có khả năng thực hiện
+em không thích những người chỉ huy hèn yếu”) (cha
+Lacordaire). Tin rằng mình có khả năng thực hiện
 công việc đã suy nghĩ và chọn lựa. Người tự tin luôn
 lạc quan, vui vẻ, khiêm tốn.
 
--_ Tự tin giúp người trưởng bình tĩnh, quyết đoán, sáng
+- Tự tin giúp người trưởng bình tĩnh, quyết đoán, sáng
 suốt trong công việc. Do đó dẫn đến hiệu quả cao.
-Người tự tin thường quả quyết, không đểễ đểcho người
+Người tự tin thường quả quyết, không dễ để cho người
 khác hoặc nghịch cảnh thay đổi ý định của mình.
 (Nhưng quả quyết không phải là cố chấp, độc đoán;
 mà còn là biết lắng nghe, quan sát để chỉnh sửa công
@@ -978,24 +990,26 @@ chùn bước.)
 
 - Lòng tự tin của trưởng hay lây, thể hiện qua cách
 hướng dẫn, nó động viên những người đồng sự khiến
+
+t.
+
 họ nhiệt tâm và hăng hái làm việc.
 
-TT 5m mưimuurbuimurrimaco:. RỂ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 28 -->
 
 3. KỶ LUẬT.
-
 Người không có kỷ luật bản thân, không tôn trọng kỷ luật
 chung thì không thể điều khiển, lãnh đạo người khác.
 
--_ Kỷ luật là đòi hỏi của bất cứ tổ chức nào. Kỷ luật là sức
+- Kỷ luật là đòi hỏi của bất cứ tổ chức nào. Kỷ luật là sức
 mạnh. Đoàn thể nào thiếu kỷ luật chắc chắn sẽ tan rã.
 
-- _ Tĩnh thần kỷ luật là ý thức, chấp nhận và tuân thủ các
+- _ Tỉnh thần kỷ luật là ý thức, chấp nhận và tuân thủ các
 quy ước một cách tự nguyện.
 
--_ Huynh trưởng là người đầu tiên có bổn phận duy trì
+- Huynh trưởng là người đầu tiên có bổn phận duy trì
 kỷ cương phép tắc trong đoàn. Do đó, huynh trưởng
 phải xây dựng ý thức và chấp hành kỷ luật trước khi
 yêu cầu các em giữ kỷ luật (soạn bài, đúng giò, đồng
@@ -1020,10 +1034,10 @@ phạm người khác.
 -- Người có tinh thần trách nhiệm để hết tâm lực hoàn
 thành tốt nhiệm vụ được giao; và sẵn sàng gánh chịu
 hậu quả nếu có, không né tránh, không đổ lỗi cho
-người khác. Tĩnh thần trách nhiệm là biểu hiệu con
+người khác. Tinh thần trách nhiệm là biểu hiệu con
 người trưởng thành, có giáo dục và văn minh.
 
-DO sốnynvioivnorarndosoễcei
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 29 -->
 
@@ -1037,11 +1051,11 @@ lực, hoàn cảnh để ấn định mức khen thưởng. Khen
 quá mức, người được khen coi thường; Khen không
 tới mức, người được khen phân bì, bất mãn...
 
--- Khi phê bình hoặc trách phạt, cần cân nhắc lời phê
+-_ Khi phê bình hoặc trách phạt, cần cân nhắc lời phê
 bình hoặc chọn hình thức kỷ luật mang tính giáo
 dục. Mục đích phê bình không để hạ nhục, làm mất
-thể điện nhưng tôn trọng, nhằm giúp ai đó cải thiện,
-tiến bộ, chứ không nói cho bỗ ghét, thỏa mãn bực tức.
+thể diện nhưng tôn trọng, nhằm giúp ai đó cải thiện,
+tiến bộ, chứ không nói cho bố ghét, thỏa mãn bực tức.
 Người được phê bình đúng sẽ cám ơn ta và cố gắng
 sửa chữa. Ngược lại người bị kỷ luật oan sẽ bất phục,
 bất mãn, tiêu cực, chống đối...
@@ -1054,13 +1068,15 @@ nguyên nhân của sự chia rẽ, bất mãn.
 
 6. VÂNG PHỤC
 Chúa Giêsu làm gương cho ta: “Lương thực của Thầy là làm
-theo ý Đấng đã sai Thầy”
+theo ý Đấng đã sai Thây”
 
 - Vâng phục không phải là “vâng lời tối mặt” nhưng là
 thái độ mau mắn hành động theo ý bề trên một cách
-ý thức và tự do.
 
-- TSấnmmmumenmraomaeteofo:.. đHIẾ
+ý thức và tự do.
+“»
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 30 -->
 
@@ -1069,50 +1085,51 @@ những cấp trên mà huynh trưởng có bổn phận phải
 vâng phục, đừng chiều theo thị hiếu, vui lòng cá nhân
 mà bỏ qua những hướng dẫn của phong trào.
 
--_ Huynh trưởng vâng phục trong tỉnh thần đối thoại là
+- Huynh trưởng vâng phục trong tỉnh thần đối thoại là
 gương mẫu cho các em vâng phục mình.
 
--- Huynh Trưởng vui vẻ thi hành nhiệm vụ đã được
+- Huynh Trưởng vui vẻ thi hành nhiệm vụ đã được
 trao phó.
 
 Nếu thắc mắc thì yêu cầu giải thích hoặc đối thoại với cấp
 trên cách tích cực và khiêm tốn. Khi cần thiết, cứ thi hành trước
 khiếu nại sau.
 
-7. KHIÊM TỐN
-“Thiên Chúa chống lại kẻ kiêu cắng”
-“Người triệt hạ kẻ kiêu căng và cứu thoát người khiêm tốn”
-(G 22,29)
+7. KHIÊM TỔN
+“Thiên Chúa chống lại kẻ kiêu căng”
+“Người triệt hạ kẻ kiêu căng và cứu thoát người khiêm tốn“
+(G2229)
 
 -- Người Huynh trưởng khiêm tốn luôn ý thức và biết
 mình: không quá đề cao, cũng không hạ thấp bản thân.
 
--_ Người khiêm tốn không vênh vang khi thành công,
+-- Người khiêm tốn không vênh vang khi thành công,
 hay được khen tặng; cũng không buồn, ghen tị khi
 thấy người khác hơn mình; nhưng khiêm tốn và sẵn
 sàng học tập.
 
--_ Huynh Trưởng đừng kể lể công lao nhưng vui khi
+- Huynh Trưởng đừng kể lể công lao nhưng vui khi
 được đóng góp phần mình cho việc chung.
 
-- Đừng lấy lý do khiêm tốn để từ chối đảm nhận công
+-_ Đừng lấy lý do khiêm tốn để từ chối đảm nhận công
 việc mà mình có thể làm vì ích chung. Lòng khiêm
+
 tốn có sức thuyết phục và lôi cuốn.
 
-DO xôn cooesnarmooneễei
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 31 -->
 
 8. YÊU TRẺ
 “Tình yêu có sức hoán cải hơn lòng nhiệt thành và tài
-hùng biện“
+hùng biện
 
 (P. Faber).
 - Lạnh nhạt, trẻ xa tránh; khinh để, trẻ đóng chặt cửa
 lòng; độc ác, trẻ nổi loạn. Muốn thành công trong giáo
 dục hãy yêu trẻ thành thật và vô vị lợi, thấu hiểu nhu
 cầu, sở thích của trẻ để đáp ứng, Người Huynh trưởng
-phải có tâm hồn trẻ, yêu trẻ tấtsẽ tìm ra những phương
+phải có tâm hồn trẻ, yêu trẻ tất sẽ tìm ra những phương
 cách, tạo bầu khí vui tươi, sinh động, hấp dẫn trẻ. Đây
 là chìa khóa thành công trong việc giáo dục thiếu nhi.
 - Quan tâm đến đời sống tình cảm, vật chất, sức khỏe
@@ -1127,27 +1144,30 @@ người phục vụ thiếu nhi hôm nay, vừa giúp ích cho
 thiếu nhi vừa là cơ hội để rèn luyện Huynh Trưởng
 như lời Chúa Giêsu: “Vì chúng, Con xin thánh hiến
 
-chính mình Con”. (Ga 17,19).
-"mỒ... .ẻẽ. ẨÄ
+chính mình Con“. (Ga 17,19).
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 32 -->
 
 Bòi ó
-ƠN GỌI VÀ SƯ MẠNG
+
+_ ƠNGỌI VÀ SỨMẠNG.
 CỦA NGƯỜI HUYNH TRƯỞNG
-I.ƠN GỌI LÀ GÌ?
+
+I. ƠN GỌI LÀ GÌ?
 
 Ơn gọi là lời Thiên Chúa ngỏ với người Ngài muốn chọn
 và uỷ thác cho họ một sứ mệnh đặc biệt trong ý định cứu rỗi
 của Ngài. Trong lịch sử cứu rỗi, Thiên Chúa đã mời gọi nhiều
 người. Thời Cựu ước, Thiên Chúa gọi Abraham (St 12,1), Môsen
 (Xh 3,10-16) rồi đến các Tiên Tri Isaia (1s 6,9), Giêrêmia (Gr 1,7),
-Edêkiel (Ed 31.4)...
+Edêkiel (Ed 3.1.4)...
 
 Bắt đầu công cuộc rao giảng, Chúa Giêsu đã gọi Phêrô, Anrê,
-Gioan, Giacôbê (Mt 5,18-22); Mathêu (Lc 5,27-28)... và các tông
+Gioan, Giacôbê (Mi 5,18-22); Mathêu (Lc 5,27-28)... và các tông
 đồ khác. Vào thời sơ khai của Giáo Hội, Chúa đã gọi Phaolô khi
-ông đang trên đường bách hại Giáo hội (Cv 9,1-ó).
+ông đang trên đường bách hại Giáo hội (Cv 9,1-6).
 
 Như vậy, một khi ai đó được Chúa gọi, là để được Ngài trao
 cho một sứ mệnh, yêu cầu người đó tự do đáp trả tùy theo hoàn
@@ -1158,7 +1178,7 @@ của Thầy đủ cho anh” (2 Cr 12,9).
 II. ƠN GỌI CỦA KITÔ HỮU
 
 Thánh Phaolô, trong thư Rôma (8,16) đã nói: “Chính Thần
-Khí chứng thục cho thần trí chúng ta rằng chúng ta là con cái
+Khí chúng thực cho thần trí chúng ta rằng chúng ta là con cái
 Thiên Chúa”. Thế có nghĩa là ngay từ buổi sơ khai, Hội Thánh đã
 ý thức rằng đời sống Kitô hữu là một ơn gọi - Ơn gọi nên Thánh.
 
@@ -1167,7 +1187,8 @@ Và số 2, Sắc lệnh Tông đồ giáo dân của Công đồng Vatican II
 làm tông đồ” nghĩa là: “... hết mọi tín hữu đều có bổn phận rất
 cao cả là hoạt động để mọi người trên khắp hoàn cầu nhận biết
 và đón nhận Phúc Âm cứu độ của Chúa.” (TĐGD, số 3).
-DU snynớvenoeenuoaeoễeUi
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 33 -->
 
@@ -1175,7 +1196,7 @@ Trong Nhiệm thể Chúa Kitô có nhiều ân huệ, nhiều tác
 vụ, nhiều công việc khác nhau trong cùng một sứ mệnh: làm
 cho Nước Chúa rộng mở trên khắp hoàn cầu, hầu làm vinh
 danh Thiên Chúa Cha. Tức là làm cho mọi người tham dự vào
-việc cứu rồi...
+việc cứu rôi...
 
 Huynh trưởng hay giáo lý Viên cũng là những Kitô hữu,
 qua Bí tích Thánh Tẩy chúng ta được tham dự vào chức vụ tư
@@ -1195,7 +1216,7 @@ việc giúp con người nên thánh. Người Huynh Trưởng tìm kiếm
 Nước Thiên Chúa qua sự chăm sóc, giáo dục các em thiếu nhi
 được trao phó cho mình.
 
-Phục vụ cho thiếu nhỉ là gieo mầm Lời Chúa bằng chính
+Phục vụ cho thiếu nhi là gieo mầm Lời Chúa bằng chính
 chứng tá sống động và gương mẫu của người Huynh Trưởng.
 Điều đó, sẽ tác động mạnh mẽ đến đời sống và suy nghĩ của các
 em. “Ngày nay người ta tin vào những chứng nhân hơn là những
@@ -1207,7 +1228,7 @@ sống đạo tích cực.
 là được góp phần xây dựng tương lai cho xã hội và Giáo Hội,
 bằng cách giúp định hướng đời sống cho các em, nhưng cũng
 
-—  mnwerngenonetumerS... KẾ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 34 -->
 
@@ -1216,10 +1237,10 @@ nhiều kiên nhẫn. Chỉ vận dụng tài năng, kiến thức và lòng nhi
 thành bản thân thì chưa đủ, huynh trưởng cần có ơn Chúa, cần
 một tấm lòng, một đời sống nội tâm sâu sắc, vững vàng qua việc
 cầu nguyện liên lỷ, năng kết hiệp với Chúa Giêsu Thánh Thể vị
-tướng và lý tưởng của phong trào: “Hãy học với Ta vì Ta dịu hiên
-và khiêm nhượng thật trong lòng”.
+tướng và lý tưởng của phong trào: “Hãy học với Tà vì Ta dịu hiền
+và khiêm nhượng thật trong lòng.
 
-Lòng nhiệt thành tông đồ thường bị cám đỗ, ngăn trở, bị cạn
+Lòng nhiệt thành tông đồ thường bị cám dỗ, ngăn trở, bị cạn
 kiệt bởi sự nhàm chán trong công việc: những vướng bận của
 đời thường như học hành, công ăn việc làm (có khi là giả tạo),
 những thất bại trong việc tông đồ, sự bất đồng giữa anh chị em
@@ -1232,27 +1253,20 @@ sống Lời Chúa và kết hợp với Chúa Giêsu Thánh Thể trong sự
 cầu nguyện, rước lễ, hy sinh và làm tông đồ. Như Chúa Giêsu:
 “Khi còn ở với họ, con đã gìn giữ họ trong Danh Cha mà Cha
 đã ban cho Con. Con đã canh giữ và không một ai trong họ phải
-hư mất” (Ga 17,12).
-
-s.. BÁU À2) Xu: A0074 Sẻ: Tiến Xổ vi Ơ cà
-BAN Bo... N. LAN, củ
-_— Jbs _ x đ, Củ đi bi, đu ni =. xe he BỘ
-lộ DGG th Đin to hì~ THa bu c,
-No 2-24 2144Áo.
-=W.... .yy QUả/P
-=“-....__ +
-TỶ BTATTSTTT..—SA
+hư mất/ (Ga 17,12).
 
 <!-- Trang PDF 35 -->
 
 Bòi 7
-ĐỜI SÔNG ĐẠO
+
+__ ĐỜISỐNGĐẠO _
 CỦA NGƯỜI HUYNH TRƯỞNG
+
 I.HUYNH TRƯỞNG PHẢI ĐẠO ĐỨC
 
 - Huynh trưởng Thiếu Nhi Thánh Thể là anh chị, là người
 hướng dẫn thiếu nhi, đương nhiên phải là mẫu mực cho các em
-nơi theo về đời sống đức tin cũng như về đời sống nhân bản.
+noi theo về đời sống đức tin cũng như về đời sống nhân bản.
 Gương phải sáng; mẫu mực phải hoàn chỉnh.
 
 - Huynh trưởng góp phần dẫn các em đến với Chúa, và dắt
@@ -1261,7 +1275,7 @@ Huynh Trưởng có được kinh nghiệm để hướng dẫn các em mến
 Chúa. Huynh Trưởng phải gắn bó với Chúa mới có thể dắt các
 em đúng đường đến với Chúa.
 
-II. THẾ NÀO LÀ HUYNH TRƯỞNG ĐẠO ĐỨC?
+II. THỂ NÀO LÀ HUYNH TRƯỞNG ĐẠO ĐỨC?
 
 Huynh trưởng sống tốt đẹp mối tương quan với Chúa và với
 tha nhân. Đời sống toát lên đức tin sống động, đời cầu nguyện
@@ -1281,7 +1295,7 @@ thần tượng, là lẽ sống của huynh trưởng.
 
 + Huynh Trưởng gặp gỡ Chúa Giêsu qua Lời Chúa:
 
-A=.—.- Ẩ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 36 -->
 
@@ -1295,9 +1309,9 @@ Thật vậy Thánh Thể chính là nguồn sinh lực, là
 sống trọn vẹn ngày Thánh Thể và siêng năng tham
 dự Thánh lễ.
 
-- Sáng thức dậy, cám ơn Chúa đã cho qua đêm bình an; dâng
+- Sáng thức dậy, cảm ơn Chúa đã cho qua đêm bình an; dâng
 các việc sẽ làm trong ngày, xin Chúa luôn soi sáng, hướng dẫn
-ta trong suy nghĩ, lời nói, việc làm sao cho đúng ý Chúa, hợp
+ta trong suy nghị, lời nói, việc làm sao cho đúng ý Chúa, hợp
 đường lối Chúa.
 
 - Trong cuộc sống, biết tạ ơn Chúa vì những việc vừa ý hay
@@ -1314,7 +1328,7 @@ của ngày mai.
 
 2. Về mặt tự nhiên:
 
-- Ăn mặc giản đị, sạch sẽ, gọn gàng, lịch sự.
+- Ăn mặc giản dị, sạch sẽ, gọn gàng, lịch sự.
 
 - Nói năng lễ độ, thân thiện, hòa nhã với mọi người.
 
@@ -1322,7 +1336,7 @@ của ngày mai.
 đỡ ta. Khiêm tốn, mừng cho người may mắn thành công, thông
 cảm với người kém may mắn hơn.
 
-DU -snnuioievnoaenooaeễeUi
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 37 -->
 
@@ -1333,33 +1347,25 @@ tác với những người làm việc tốt.
 thòi hay bị đe dọa, luôn có thái độ tích cực chống lại và loại
 trừ việc xấu.
 
-- Nỗ lực trau đồi chuyên môn.
+- Nỗ lực trau dồi chuyên môn.
 
-II. KẾT LUẬN
+HI. KẾT LUẬN
 
 Để có đời sống đạo đức và duy trì đời sống này là cuộc thao
 dượt cả đời. Do đó không chờ đến lúc “đủ đạo đức” mới làm
 huynh trưởng. Ngay khi “hành nghề” huynh trưởng, ta sẽ có lý
-do và động lực để rèn luyện đạo đức. Càng đạo đức, lầm Huynh
+do và động lực để rèn luyện đạo đức. Càng đạo đức, làm Huynh
 Trưởng càng hiệu quả; càng tích cực làm Huynh Trưởng, càng
-thuận lợi trong việc rèn luyện đạo đức.
 
-=
-Ạ Ệ
-P ác » ẢN ” T r1 r1
-', M Ỉ ) \ \ \ £ IMH
-Wj. j I =
-" ... 7 @
-ĩ ".=: _“= TT
-À
-`
-TT 55mmướmubummnuruimocfo:.
+thuận lợi trong việc rèn luyện đạo đức.
 
 <!-- Trang PDF 38 -->
 
 Bòi 8
+
 CÁCH SOẠN VÀ DẠY BÀI KHOÁ
 CHO ĐOÀN SINH
+
 A. ĐIỀU KIỆN CẦN VÀ ĐỦ.
 
 Để soạn và dạy bài cho đoàn sinh, Huynh Trưởng cần đáp
@@ -1370,9 +1376,9 @@ A. ĐIỀU KIỆN CẦN VÀ ĐỦ.
 2. Ý chính: Người dạy có nắm vững bài không? có mấy ý
 chính, ý phụ?
 
-3. Ý chính phải được nhấn mạnh, ngắn gọn, đễ hiểu, đễ nhớ.
+3. Ý chính phải được nhấn mạnh, ngắn gọn, dễ hiểu, dễ nhớ.
 Thí dụ: Chuyện Chúa gọi Abraham, cần nhấn mạnh đến lòng tin
-của ông. (không để các chỉ tiết hấp dân làm mờ ý chính)
+của ông. (không để các chi tiết hấp dân làm mờ ý chính)
 
 4. Đối tượng nghe là ai? tuổi nào? để chọn phương pháp
 trình bày thích hợp.
@@ -1385,16 +1391,19 @@ B. SOẠN BÀI KHÓA
 1. Soạn bài là bước đầu tiên và bắt buộc đối với người dạy.
 Nếu không soạn bài sẽ không biết bắt đầu từ đâu, chấm dứt chỗ
 nào, điều gì cần nói trước, điều gì phải nói sau. “Chưa soạn bài,
-không nên dạy”.
+không nên dạy“.
 
-2. Soạn bài là sắp xếp kiến thức của người đạy để đễ dàng
-thông truyền cho người nghe, theo nhu cầu và phù hợp với trình
+2. Soạn bài là sắp xếp kiến thức của người dạy để dễ dàng
+thông truyền cho người nghe, theo nhu câu và phù hợp với trình
 độ tiếp nhận của người nghe.
 
 3. Tham khảo tài liệu để bài khóa được phong phú, chỉ chọn
 những chỉ tiết cần thiết để đưa vào bài khóa. Sách giáo khoa là
 chính yếu, ngoài ra cũng cần những sách tham khảo khác nữa.
-DU xôn cooeennermooneễei
+
+SẠ)
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 39 -->
 
@@ -1402,7 +1411,7 @@ DU xôn cooeennermooneễei
 soạn một dàn bài chỉ tiết, hoặc viết thành cả bài học đầy đủ.
 
 5. Khi trình bày bài khóa phải có phần dành cho các em tham
-gia. Như vậy cần có một hệ thống câu hỏi từ dê đến khó kể cả có
+gia. Như vậy cần có một hệ thống câu hỏi từ dễ đến khó kể cả có
 tranh minh họa nhằm mục đích:
 
 - Củng cố kiến thức của các em.
@@ -1413,7 +1422,7 @@ tranh minh họa nhằm mục đích:
 
 - Giúp các em giải quyết tình huống, chọn thái độ và cách
 sống... dựa theo nội dung của bài. Hệ thống câu hỏi này nhiều
-hay ít, dê hay khó tùy lứa tuổi và trình độ của các em.
+hay ít, đễ hay khó tùy lứa tuổi và trình độ của các em.
 
 C. CÁCH DẠY.
 
@@ -1422,12 +1431,12 @@ C. CÁCH DẠY.
 Giới thiệu bài học. Thường có hai cách khởi đầu:
 
 - Trực khởi: Đi ngay vào vấn đề. Thí dụ, câu chuyện ông
-Giuse bị bán sang Ai Cập: “Giuse là con thứ 11 của ông Giacob””..
+Giuse bị bán sang Ai Cập: “Giuse là con thứ 11 của ông Giacob””...
 Cách này thường được dùng để khởi đầu bài cho các em lớn như
 Nghĩa sĩ chẳng hạn.
 
 - Lung khởi: Vào đề từ từ. Thí dụ, như câu chuyện trên: Các
-em có biết ông Giacob có mấy người con không? Kểra... Cho đến
+em có biết ông Giacob có mấy người con không? Kể Ta... Cho đến
 khi ta giúp các em kể tới Giuse, ta mới nói riêng về ông... Cách
 này thích hợp cho tuổi nhỏ hơn.
 
@@ -1438,15 +1447,15 @@ này thích hợp cho tuổi nhỏ hơn.
 chút hài hước.
 
 - Các phần của nội dung cần được nối tiếp bằng những câu
-“bản lề” thích hợp.
+“bản lề“ thích hợp.
 
-J=.—...-. Ẩ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 40 -->
 
 - Khi nhận thấy các em lơ là, lo ra, nên thay đổi cách nói hoặc
 hỏi một vài em để tạo lại sự chú ý cần thiết nơi các em. Đây là
-sự tỉnh tế trong giảng dạy.
+sự tinh tế trong giảng dạy.
 
 - Dùng ngôn từ của lứa tuổi hay tiếng địa phương của các
 em, tạo sự thân thiện, gần gũi.
@@ -1468,9 +1477,9 @@ và tạo ấn tượng sâu nơi các em.
 
 - Phần ghi chép, dài ngắn tùy theo cấp, tùy theo tuổi. Ở tuổi
 lớn, có thể cho các em tổng hợp bài trong sách và tóm bài giảng
-thành bài của chính các em, với sự hiệu đính của trưởng đạy bài.
+thành bài của chính các em, với sự hiệu đính của trưởng dạy bài.
 
-- Sau mỗi bài, trưởng phải tự đánh giá, ghi nhận những chỉ
+- Sau mỗi bài, trưởng phải tự đánh giá, ghi nhận những chi
 tiết thuận lợi, khó khăn, những thiếu sót phân tích nguyên nhân;
 rút kinh nghiệm cho bài sau.
 
@@ -1482,27 +1491,29 @@ rút kinh nghiệm cho bài sau.
 của bài vừa học. Bài học không có kết luận là đường đi không
 điểm đến.
 
-- WZnnnnnmvnmm
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 41 -->
 
 Bòi 9
-CHƯƠNG TRÌNH THĂNG TIỀN
-THIẾU NHI THÁNH THÊ
+
+CHƯƠNG TRÌNH THĂNG TIẾN
+THIẾU NHI THÁNH THỂ
+
 I. CHƯƠNG TRÌNH THĂNG TIẾN LÀ GÌ?
 
 Chương trình thăng tiến Thiếu Nhi Thánh Thể là hệ thống
 các bài học (lý thuyết và thực hành), chương trình hội họp và
 sinh hoạt chính thức, nhằm giúp thiếu nhi ngày càng lớn lên và
 trưởng thành về đời sống tâm linh (siêu nhiên) và đời sống nhân
-bản (fự nhiên). Chương trình thăng tiến thực sự là cẩm nang của
+bản (tự nhiên). Chương trình thăng tiến thực sự là cẩm nang của
 cả đoàn sinh và của huynh trưởng.
 
 Chương trình thăng tiến được biên soạn theo phương pháp
 tiệm tiến, từ dễ đến khó, từ thấp lên cao, phù hợp với tâm lý của
 từng lứa tuổi, nhằm giáo dục toàn diện cho Thiếu nhi, tương ứng
-với từng ngành: Chiên con (4-6 tuổi); Âu (7-9 tuổi); Thiếu (10-12
-tuổi); Nghĩa (13-15 tuổi); Hiệp sĩ (16-18 tuổi) và được phân phối
+với từng ngành: Chiên con (4-6 tuổi); Ấu (7-9 tuổi); Thiếu (10-12
+tuổi); Nghĩa (13-15 tuổi); Hiệp sĩ (16-18 tuổï) và được phân phối
 phù hợp với các buổi họp trong năm.
 
 II. NỘI DUNG CHƯƠNG TRÌNH THĂNG TIẾN
@@ -1521,9 +1532,12 @@ trình thăng tiến của mỗi ngành đều gồm bốn phần căn bản:
 + Luân lý (Sống đức tin trong Đức Kitô...).
 
 + Đời sống cầu nguyện, Kinh nguyện Kitô giáo, Các kinh
+
+4»
+
 căn bản...
 
-Am... ñ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 42 -->
 
@@ -1551,7 +1565,7 @@ trí, cứu thương, thể dục, thể thao, nhạc, họa, vi tính, game, tr
 
 + Tạo cơ hội áp dụng các kỹ năng trong sinh hoạt. Nhất là
 trong đời sống thường ngày, giúp các em tập phán đoán, chọn
-lựa và thích nghỉ trong đời thường.
+lựa và thích nghi trong đời thường.
 
 II. THỰC HIỆN CHƯƠNG TRÌNH THĂNG TIẾN
 
@@ -1561,13 +1575,16 @@ họp đội hoặc chi đoàn hàng tuần.
 2. Chương Trình Thăng Tiến được phân bố vừa đủ cho các
 cấp, các ngành trong 3 năm (có dự trù những tuần lễ nghỉ, nghỉ
 hè. Do đó 52 tuần của năm, mỗi cấp chỉ còn khoảng 20 bài cho
-ngành Nghĩa và Hiệp sĩ, 30 bài cho ngành Ấu và Thiếu nhi).
+ngành Nghĩa và Hiệp sĩ, 30 bài cho ngành Ấu và Thiếu nhỉ).
 IV. CHƯƠNG TRÌNH THĂNG TIẾN HIỆN NAY
 
 Sau năm 1975, xã hội có nhiều thay đổi. Một số Giáo phận
 đã hình thành chương trình giáo lý cho Thiếu Nhi. Một số nơi
 áp dụng song song 2 chương trình, vừa dạy Giáo lý vừa dạy
-ĐI — Hô Hưnnritetrarimorfrt
+
+VÀ
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 43 -->
 
@@ -1583,9 +1600,9 @@ trong hoàn cảnh mới.
 
 Chương trình Thăng tiến mới là chương trình Giáo lý Thánh
 Kinh lấy Lời Chúa làm nền tảng soi sáng cho niềm tin, kết hợp
-với phương pháp của Thiếu nhi Thánh thể theo tỉnh thân Công
-đồng Vatican II, nhằm giáo dục toàn diện cho thiếu nhi và thiếu
-niên, giúp các em “vui mà học, học mà vui”. Chương trình gồm
+với phương pháp của Thiếu nhi Thánh thể theo tinh thần Công
+đồng Vatican II, nhằm giáo dục toàn điện cho thiếu nhi và thiếu
+niên, giúp các em “vui mà học, học mà vui“. Chương trình gồm
 12 lớp Giáo lý song song với 12 năm học ở trường phổ thông,
 vừa củng cố kiến thức Giáo lý vừa phát triển tinh thần tông đồ,
 theo tiến trình phát triển về tâm sinh lý của các em từ 6 đến 18
@@ -1607,7 +1624,7 @@ thống). Gồm lớp:
 
 - Bao đồng 3 (Lịch sử Cứu độ)
 
-A=—.. Ẩ“
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 44 -->
 
@@ -1633,20 +1650,12 @@ bày các chân lý nền tảng của đức tin cách có hệ thống trong s
 tôn trọng bậc thang các chân lý và là điểm qui chiếu truyền cảm
 hứng cho việc dạy giáo lý”.
 
-ø =0 `... Ị
-
-KP 1m...
-
-„LAN SẼ 1
-
-(II JV vợt mN
-I | Ì Ihi, Đ d 4 rÄ ' L
-'§—nñ.= } )
-ˆ _ ẤT Ã
+44 SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 45 -->
 
 Bòi 10
+
 KHUNG CANH THANH KINH
 
 Khung cảnh là môi trường, không gian với những con người
@@ -1657,7 +1666,7 @@ bè, kinh sách sớm tối.
 
 Khung cảnh giúp hình thành nhân cách con người (nếp
 suy nghĩ, tính tình), giúp tạo ra những giá trị nhân bản (Bầu khí
-đạo đúc). Tục ngữ Việt nam có câu: “Gần mực thì đen, gần đèn
+đạo đúc). Tục ngữ Việt nam có câu: “Gần mực thì đen, gân đèn
 thì sáng”.
 
 Khung cảnh Thánh Kinh đích thực là khoảng không gian và
@@ -1674,14 +1683,14 @@ Thánh Kinh. Trong lãnh vực tôn giáo, khung cảnh linh thiêng
 phải được diễn ra liên tục để nuôi dưỡng đức tin.
 
 I. TẠI SAO GIÁO DỤC THIẾU NHI BẰNG KHUNG CẢNH
-THÁNH KINH?
+THANH KINH?
 
 Khung cảnh là hình ảnh, là sự kiện diễn ra trước mắt khiến
-người chứng kiến đễ cảm nhận, đễ nhớ và nhớ lâu: các cuộc du
+người chứng kiến dễ cảm nhận, dễ nhớ và nhớ lâu: các cuộc du
 khảo, đi thực nghiệm nhằm giúp học sinh, sinh viên thấy tận
 mắt những điều bài học đã trình bày.
 
-' mưimhurbumrmarmmsimaco: ẤT
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 46 -->
 
@@ -1694,11 +1703,11 @@ người đã sinh ra, lớn lên và hoàn thành sứ vụ cứu chuộc. Nh�
 Để thiếu nhi được nuôi dưỡng bởi bầu khí đạo đức, thánh
 thiêng, cần đưa các em vào khung cảnh và bầu khí Thánh Kinh,
 Thiếu Nhi Thánh Thể ưu tiên sử dụng bài hát, trò chơi, băng
-reo... có nội dung Thánh Kinh và giáo lý nhằm giúp thiếu nhỉ
+reo... có nội dung Thánh Kinh và giáo lý nhằm giúp thiếu nhi
 thấm nhuần và thực hành lời Chúa.
 
 II. ÁP DỤNG KHUNG CẢNH THÁNH KINH CHO ĐOÀN
-SINH THE NAO ?
+SINH THE NAO 2?
 
 Tất cả lịch sử cứu độ qui hướng về Con Người duy nhất:
 ĐỨC GIÊSU CỨU THẾ và về một sự kiện duy nhất: ĐỨC GIÊSU
@@ -1717,11 +1726,14 @@ linh thiêng đạo đức.
 Khung cảnh Thánh Kinh áp dụng cho sinh hoạt phong trào
 Thiếu Nhi Thánh Thể và cho việc giáo dục đoàn sinh từng lứa
 tuổi chính là cuộc đời Chúa Giêsu.
-¬ VN. ng Q.00
+
+`
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 47 -->
 
-+ Chúa Giêsu thời ấu thơ: biến cố Truyền tin; Hang
+° Chúa Giêsu thời ấu thơ: biến cố Truyền tin; Hang
 Bêlem, các mục đồng viếng thăm; cuộc di tản, ty nạn
 sang Ai Cập; cuộc sống ngoan hiền; siêng năng cần
 mẫn, cảnh gia đình đầm ấm, yêu thương là khung
@@ -1729,13 +1741,13 @@ cảnh thích hợp cho các em Chiên con và Ấu Nhi.
 Châm ngôn sống của các em là HIỀN LÀNH VÀ
 KHÔN NGOAN.
 
-+. Chúa Giêsu thời niên thiếu: cuộc sống hy sinh, vâng
-phục, chăm chỉ; được cha mẹ đạy đỗ, yêu thương; phụ
+°_ Chúa Giêsu thời niên thiếu: cuộc sống hy sinh, vâng
+phục, chăm chỉ; được cha mẹ dạy dõ, yêu thương; phụ
 giúp cha mẹ... là khung cảnh thích hợp cho tuổi thiếu
 nhi. Châm ngôn sống của các em là HY SINH.
 
-° Chúa Giêsu thời rao giảng: bước đường ngang dọc
-loan báo Tìn Mừng; hăng hái thực thi ý Cha; chỉnh
+°« Chúa Giêsu thời rao giảng: bước đường ngang dọc
+loan báo Tin Mừng; hăng hái thực thi ý Cha; chỉnh
 phục, cứu độ muôn dân của Chúa Giêsu rao giảng là
 lý tưởng giáo dục tuổi Nghĩa Sĩ, những người trẻ tràn
 sức sống sẵn sàng tham gia, nối tiếp bước đường rao
@@ -1749,13 +1761,14 @@ cái chết và cuộc Phục sinh vinh hiển, giúp các bạn hiểu
 rõ những đòi hỏi của Tin Mừng để cùng với phong trào
 DẤN THÂN là khung cảnh phù hợp với tuổi Hiệp sĩ
 sống niềm tin của mình trong gia đình, trong giáo xứ,
+
 đến với các bạn bè, nơi khu xóm và nơi trường học.
 
-NEGGTUUOTUTTUUUOSNEI -
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 48 -->
 
-II. TẠO KHUNG CẢNH THÁNH KINH THẾ NÀO?
+III. TẠO KHUNG CẢNH THÁNH KINH THẾ NÀO?
 
 Bắt nguồn từ nhận thức rằng con người dù trẻ em hay người
 lớn đều rất dễ bị ảnh hưởng bởi môi trường sống (“Gần mực thì
@@ -1767,10 +1780,11 @@ Thánh Kinh - bằng các sinh hoạt được khơi nguồn từ Thánh
 Kinh như bài hát (bài ca ý lực), trò chơi, băng reo, vào sa mạc,
 lửa thiêng Thánh Thể bên cạnh các sinh hoạt đạo đức như học,
 suy niệm, cầu nguyện, chia sẻ Lời Chúa. Những sinh hoạt khơi
-ngưồn từ Thánh Kinh, từ cuộc đời các thánh này sẽ đần đần
+nguồn từ Thánh Kinh, từ cuộc đời các thánh này sẽ đần dần
 thấm sâu vào tâm hồn và trở thành dinh dưỡng, chất sống cho
 các em trong suy nghĩ, cách nhìn, cách phản ứng trước các biến
 cố, cách cư xử và sống đời thường. Tất cả đều phản ánh lời dạy
+
 của Chúa. Tóm lại: không chỉ dạy về Chúa Giêsu, mà còn tập
 cho các em sống với Chúa Giêsu.
 
@@ -1778,17 +1792,11 @@ Khung cảnh Thánh Kinh được dùng để tạo nền cho các sa
 mạc huấn luyện lửa thiêng thánh thể, hành trình sa mạc và cho
 mọi sinh hoạt của Thiếu Nhi Thánh Thể.
 
-à 4Q
-` 68NF :y -
-DI PB.
-BN: 9 .c... : `. ,AU
-NI (CÁC CỐ 2
-- WNGUUUUUơnm
-
 <!-- Trang PDF 49 -->
 
-Bòi 11
-PHƯƠNG PHẬP HÀNG ĐỌI
+Bòi 1]
+
+PHƯƠNG PHÁP HÀNG ĐỘI
 I. PHƯƠNG PHÁP HÀNG ĐỘI LÀ GÌ?
 
 Phương pháp hàng đội là cách tổ chức lấy Đội làm đơn vị
@@ -1809,7 +1817,7 @@ cá nhân và liên đới với nhau qua công việc chung của đội mà
 các em cùng đảm trách.
 
 - Phương pháp hàng đội tập cho các em biết đoàn kết, yêu
-thương sẵn sóc nhau vì cùng chia sẻ niềm vui nôi buồn khi sinh
+thương săn sóc nhau vì cùng chia sẻ niềm vui nỗi buồn khi sinh
 hoạt với nhau (biết sử dụng tự đo).
 
 - Phương pháp hàng đội giúp các em phát triển khả năng
@@ -1828,7 +1836,7 @@ lớn việc lớn, người nhỏ việc nhỏ.
 tham gia tích cực. Mọi người được phân chia công việc hợp lý
 (vừa súc hợp khả năng)
 
-— TSấnmuiuweomrarmaeteofe:. đẾ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 50 -->
 
@@ -1847,12 +1855,12 @@ thức trang trọng nhưng không rườm rà. Từ đây, em là đội trư�
 của đội.
 
 3. Các trưởng thường xuyên quan sát, theo dõi để giúp đội
-trưởng (không vô cớ can thiệp vào việc nội bộ của đội).
+trưởng (không vô có can thiệp vào việc nội bộ của đội).
 
 IV. NHỮNG CHỈ ĐỊNH CẦN THIẾT
 
 1. Khi trao đội hoặc công tác cho đội trưởng, huynh trưởng
-phải tin tưởng. Cần theo đối, nhưng không phải để bắt lỗi, mà
+phải tin tưởng. Cần theo dõi, nhưng không phải để bắt lỗi, mà
 là để hỗ trợ và hướng dẫn.
 
 2. Nên để cho các đội trưởng được tham gia, và chia sẻ những
@@ -1873,55 +1881,46 @@ V. KẾT LUẬN
 
 Phương pháp hàng đội là cách giáo dục theo lối tự quản.
 Phương pháp cần có sự phối hợp nhịp nhàng nhạy bén giữa
-người thụ huấn và người hướng dân mới mong đạt kết quả.
-DO synuoienoaenooaoễeUi
+người thụ huấn và người hướng dẫn mới mong đạt kết quả.
+
+2V
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 51 -->
 
 Bòi 12
+
 HÀNH CHÁNH ĐỘI — CHI ĐOÀN
-I.HÀNH CHÁNH ĐỘI
+I. HÀNH CHÁNH ĐỘI
 
 Đội hoàn chỉnh gồm các những sổ sách sau:
 
-1. Số Đội (sổ nhân danh)
+1. Sổ Đội (sổ nhân danh)
 
 Chỉ chỉ tiết cá nhân, hình ảnh, do Thư Ký Đội giữ và cập
-
 nhật từng quý.
 
 - Mỗi đội viên một trang
 
 - Chi tiết cá nhân:
 
-s Tên (thánh, họ, gọi)..................................---------5cScsccsecscererxerrees
+* CHã điên TIÁHH; Hộ, BHUI seeeeseeiesiioiiniosuodosioaoidgiSougi4020310636808
+EIRTHE Ti lEEE TÏ seeseeseneerseossctserooissetesececrcXEEEE Ổ 7 Enosemsorercsroroik
+=> TE [GB HN EHHẤI, (NỤ, EIDlassssgdilEsesittubrgbotoosgiAN3i8882182g00g60009101898038100800008
+5 81310111................
+° Đang học lớp.................. Trường...............................----c«cc<cc+
+2016.105........
+s Số điện thoại....................................----+ 5-5 s+s+2SEsEssrrererrsesrsrrre
 
-s Sinh ngày ........... tháng ............. năm ........... Tại...................
+# TH Cán) TỰ KÀ C 5000xusnnaoonaonnnasidarinioaei
+* SỞ trươ0n=..-........................-
 
-+ Cha (iên Thánh, họ, gOÌ seccessiiiiaseoberaiatisiSrddanoiekiisbsessbse
+® Môn học trổi VƯỢT........................... ¿+ +2 2+2 +2 £+x++£+E+exeeeesrerreseers
 
-TỊphomipHIGD Son nnnnnsel
+° Phần ghi thêm (nết có).............................----- + +5++++c+c+c+rvzvexexee
 
-» Mẹ (tên Thánh, họ, gọi)...........................-------------+-<+<+5c+cs+c+csc+
-
-Nghề nghiệp..........................-. S2. rreree
-
-* Đang học lớp .................. TƯỜNg, .........................--.----------+ce+
-
-mo." ............
-
-s Số điện thoại ..............................----- + St+rs2erterersrrrrsrrrrrrrrrrrrrke
-
-C 11laTE16XE CC (G) INESE sxeseezcsszceszeesxofCO.7
-
-» Cấp....................... Ngành ...................... che
-
-* SỞ TT ƯỜN DU Cô... 2... ....1000 2 0 0esseseeeeverseeseeerrrnses
-
-* Môn học trổi VƯỢT ........................-- ¿+2 5252 S2+2+£+£zx+Eeserezrersrrx
-
-s Phần ghi thêm (nếu có)...........................----- 5-22 55+ccscxesrerrxerre
-A=m...... Ấ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 52 -->
 
@@ -1933,13 +1932,13 @@ Do thư ký đội giữ.
 - Mỗi trang sử dụng cho 1 tháng (theo mẫu)
 
 3. Sổ Quỹ đội. Do thủ quỹ đội giữ: ghi quỹ có sẵn, nhập, xuất,
-còn. Cập nhật hàng tháng. (mẫu) áp dụng cho ngành thiếu trở lên.
+còn. Cập nhật hàng tháng. (mẩu) áp dụng cho ngành thiếu trở lên.
 
 4. Sổ Tài Sản đội (dụng cụ, sách vở, tài liệu): Do thủ quỹ
-hoặc giao cho một em chuyên trách. Ghi có sẵn, thêm bớt, mất...
-(mẫu) áp dụng cho ngành Thiếu trở lên.
+hoặc giao cho một em chuyên trách. Ghi có sẵn, thêm bót, mất...
+(mẫu) áp dụng cho ngành Thiếu trỏ lên.
 
-5. Sổ Hoa thiêng: Do thủ quỹ thực hiện và giữ để tổng kết
+5. Số Hoa thiêng: Do thủ quỹ thực hiện và giữ để tổng kết
 theo đợt dài, ngắn tùy chương trình.
 
 6. Sổ Sinh hoạt đội (Biên bản). Ghi chép biên bản các buổi
@@ -1955,7 +1954,7 @@ là đủ. Nên có bìa cứng để giữ được lâu.
 
 II. HÀNH CHÁNH CHI ĐOÀN
 
-Chỉ Đoàn hoàn chỉnh có những sổ sách sau: (Có mẫu riêng)
+Chi Đoàn hoàn chỉnh có những sổ sách sau: (Có mẫu riêng)
 
 1. Sổ Nhân danh Chỉ đoàn (ghi theo đội): Ghi đầy đủ chỉ
 tiết cá nhân, hình ảnh theo từng đội. Thư ký lập, giữ và cập nhật
@@ -1964,63 +1963,57 @@ theo quý hoặc theo năm.
 2. Sổ Điểm danh Chi đoàn (ghi theo đội): Ghi họ tên là đủ.
 Thư ký lập, giữ và điểm danh mỗi buổi họp.
 
-- WNGCUUGUUCGGGG
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 53 -->
 
-3. Sổ Quỹ Chỉ đoàn (ghi theo đội): Ghi tình hình quỹ có sẵn,
+3. Sổ Quỹ Chi đoàn (ghi theo đội): Ghi tình hình quỹ có sẵn,
 xuất, nhập, lý do, còn. Thủ quỹ lập, giữ và cập nhật hàng tháng.
+
 4. Sổ Tài sản Chi đoàn (dụng cụ, sách vỏ, tài liệu): Thủ quỹ
 hoặc một trưởng đặc trách giữ, và cập nhật hàng quý.
-5. Sổ Hoa thiêng: Thủ quỹ hoặc thư ký giữ. Cộng hàng tháng.
-6. Sổ Sinh hoạt Chỉ đoàn (Biên bản): Ghi lại điễn tiến và kết
+
+5. Số Hoa thiêng: Thủ quỹ hoặc thư ký giữ. Cộng hàng tháng.
+
+6. Sổ Sinh hoạt Chỉ đoàn (Biên bản): Ghi lại diễn tiến và kết
 luận các buổi họp. Thư ký giữ, ghi chép biên bản mỗi buổi họp.
+
 7. Sổ Lịch sử chi đoàn (sổ Phả Chi đoàn): Ghi lại lịch sử
 chi đoàn, hình ảnh minh họa hoặc kỷ niệm, thư ký giữ. Cập
 nhật thường xuyên. Nếu hình ảnh nhiều, nên có một album lưu
 giữ hình ảnh.
+
 Mỗi sổ là một cuốn tương đương cuốn tập 100 trang. Nên
 có bìa cứng để giữ được lâu.
-219
-Q 893 ve bị $
-e .ý 7 #2„5 : S=
-§q 4C (` 3/0 /o ý 9
-“¬Y TT TY đ.
-LẶP \ saa\)0djf liêu. “đây
-Nà li CÔ 5
-, 3H >>. -; "
-`... *ẽẮ<ẽ.
-ẩš Ø A\ 3¬ ` ~‹< - .". F[HI ˆ _
-_ ‹®:Ý@ TY VÉ»; KZ HP
-_ nKYÖyg xé:
-— ` _. ÿ f—
-8
+
+SỔ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1 U £Ê
 
 <!-- Trang PDF 54 -->
 
 Bòi 13
+
 HỌP ĐỘI — HỌP CHI ĐOÀN
 
 Họp là một sinh hoạt quan trọng của Thiếu Nhi Thánh Thể,
 chính qua buổi họp mà các em được đào luyện và phát triển đơn
-vị (đội, chỉ đoàn,...))
+vị (đội, chi đoàn,...)
 
 Dù là đội hay Chi đoàn, họp được chia ra:
 
 - Họp thường kỳ: Diễn ra hàng tuần để:
 
-» Học hỏi theo chương trình thăng tiến.
+s Học hỏi theo chương trình thăng tiến.
 
-s Củng cố và phát triển tinh thần đồng đội.
+se Củng cố và phát triển tinh thần đồng đội.
 s Kiểm điểm, đúc kết công tác tuần qua.
 
 s Vạch chương trình công tác tuần tới.
 
-- Họp bất thường: Được triệu tập theo nhu cầu để thông báo
+- Họp bất thường: Được triệu tập theo nhu cầu đểthông báo
 chương trình, kế hoạch hoặc triển khai công tác ngoài lịch họp
 thường kỳ, không phải để học hỏi. Những buổi họp bất thường
 của Chi Đoàn thường chỉ bao gồm các trưởng trong Ban Điều
-Hành Chi Đoàn và các Đội Truởng của chỉ đoàn.
+Hành Chi Đoàn và các Đội Trưởng của chi đoàn.
 
 Kết quả của buổi họp, nếu cần, sẽ được thông báo cho đoàn
 sinh ở các phiên họp thường kỳ của đội hoặc Chi đoàn.
@@ -2035,18 +2028,20 @@ I. HỌP ĐỘI
 
 - Một em được chỉ định trước (hoặc quản ca) bắt bài ca đội.
 
-- Đội trưởng mỏ đầu bằng cách giới thiệu nội dung họp.
+- Đội trưởng mở đầu bằng cách giới thiệu nội dung họp.
 
 - Đội trưởng ôn bài cũ, dạy bài mới (nội dung theo chương
 trình thăng tiến).
 
-- Sinh hoạt xen kẽ.
+- Binh hoạt xen kẽ.
 
-DO snnuioievnoaenuoaeoễeUi
+z\
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 55 -->
 
-- Các hoạt động của đội (thu quý, báo cáo quỹ, giải quyết
+- Các hoạt động của đội (thu quỹ, báo cáo quỹ, giải quyết
 những vấn đề phát sinh trong tuần...).
 
 - Dặn dò, phân chia công tác tuần tới.
@@ -2061,14 +2056,14 @@ nên quá 90 phút).
 - Không khí buổi họp phải nhẹ nhàng, vui tươi, thân tình
 nhưng không suồng sã.
 
-- Chương trình họp phải đứt khoát, gọn, hợp lý.
+- Chương trình họp phải dứt khoát, gọn, hợp lý.
 
 - Kết luận rõ ràng, dẫn đến công tác khả thi.
 
-"¬ Khi vì lý do khách quan nào đó, không khí buổi họp căng
-thăng, tẻ nhạt, tốt nhất là nên chấm dứt sớm. Để tránh trường
+- Khi vì lý do khách quan nào đó, không khí buổi họp căng
+thẳng, tẻ nhạt, tốt nhất là nên chấm dứt sớm. Để tránh trường
 hợp này, Đội trưởng và Đội phó cần bàn bạc kỹ trước khi họp.
-II. HỌP CHI ĐOÀN
+IH. HỌP CHI ĐOÀN
 
 Họp Chỉ đoàn là buổi họp của các đội trong Chi đoàn, gồm
 tất cả các đoàn sinh.
@@ -2083,7 +2078,7 @@ Mục đích họp Chi Đoàn là:
 
 1. Chương trình và phân công.
 
-- Thông thường buổi họp chỉ đoàn điễn ra sau buổi họp giữa
+- Thông thường buổi họp chỉ đoàn diễn ra sau buổi họp giữa
 Ban Điều hành Chi đoàn với các đội trưởng trong Chi đoàn, để
 các đội trưởng biết rõ và nắm trước nội dung buổi họp.
 
@@ -2091,9 +2086,9 @@ các đội trưởng biết rõ và nắm trước nội dung buổi họp.
 
 - Thư ký điểm danh.
 
-- Tập họp vòng tròn, Chỉ đoàn phó mời Chi đoàn trưởng vào.
+- Tập họp vòng tròn, Chi đoàn phó mời Chi đoàn trưởng vào.
 
-hm ..... h
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 56 -->
 
@@ -2129,23 +2124,23 @@ phải được tập và báo trước).
 - Trong sinh hoạt, nếu có thi đua, nên dùng đội làm đơn
 vị thi đua.
 
-LƯU Ý: Khi họp đội hoặc chỉ đoàn, đội trưởng hay chỉ đoàn
-trưởng không nên “độc điễn”. Cần phân công hài hòa, hợp lý để
+LƯU Ý: Khi họp đội hoặc chi đoàn, đội trưởng hay chỉ đoàn
+trưởng không nên “độc diễn”. Cần phân công hài hòa, hợp lý để
 mọi người cùng làm việc. Có thể linh động các chỉ tiết phụ cho
 phù hợp hoàn cảnh. Không nên cứng nhắc.
 
-- WNGCUUGUUTCGGG
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 57 -->
 
 Bòi 14
-TONG QUAT VE TAM LY THIẾU NHI
+TỔNG QUÁT VỀ TÂM LÝ THIẾU NHI
 
 Tìm hiểu sự phát triển tâm lý và phân tích đặc tính tâm lý
 trong từng giai đoạn phát triển của thiếu nhi là một vấn đề rộng
 lớn, phức tạp và khó khăn; đưa ra những phương cách, nội dung
 giáo dục thích ứng với đặc tính của từng thời kỳ phát triển tâm
-lý thiếu nhỉ đời hỏi phải nỗ lực rất nhiều, nhưng lại là yếu tố
+lý thiếu nhi đòi hỏi phải nỗ lực rất nhiều, nhưng lại là yếu tố
 then chốt của vấn đề giáo dục thiếu nhi. Đây là trách nhiệm của
 nhiều giới: phụ huynh, nhà giáo, nhà xã hội học, linh mục, tu sĩ,
 giáo lý viên và huynh trưởng Thiếu Nhi Thánh Thể.
@@ -2176,9 +2171,11 @@ tượng cha mẹ nay đã dần dần không còn là độc tôn nữa mà
 (đội trưởng) ngay trong nhóm các em.
 
 - Giúp các em tự quản nhóm. Chuẩn bị cho hàng đội tự trị
-sau này. Huynh trưởng, giáo lý viên phải là mâu mực cho các em.
+sau này. Huynh trưởng, giáo lý viên phải là mẫu mực cho các em.
 
-m.....7 Ấ
+@”
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 58 -->
 
@@ -2190,7 +2187,7 @@ B. TỪ 10 ĐẾN 12 TUỔI
 đoàn, lớp giáo lý: đang hình thành cái tôi.
 
 - Đi học, đi lễ một mình. không bám áo mẹ như mấy năm
-trước nữa; thích có tiền riêng, chô học riêng, xe đạp riêng: khuynh
+trước nữa; thích có tiền riêng, chỗ học riêng, xe đạp riêng: khuynh
 hướng độc lập, tư hữu.
 
 - Hay thắc mắc về việc làm của người lớn có liên quan tới
@@ -2223,18 +2220,19 @@ mẹ và bị kiểm soát như trước đây: khuynh hướng tự lập phát
 triển mạnh.
 
 - Sức sống thể lý đồi dào, chân tay thừa thãi, cử chỉ
-vụng về. Tính dục phát triển mạnh. Ý tứ đối với bạn “phe kia”:
-DO sống cioesnnermooneễei
+vụng về. Tính dục phát triển mạnh. Ý tứ đối với bạn “phe kia“:
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 59 -->
 
 thể lý “qua mặt” tâm lý, thời kỳ “quá độ” trước khi bước vào
-glai đoạn trưởng thành.
+giai đoạn trưởng thành.
 
 -Phản kháng những việc không vừa lòng: óc suy luận, phán
 đoán phát triển, mặc dù chưa chín chắn.
 
-- Sẵn sàng can thiệp những chuyện bất bình: tỉnh thần
+- Sẵn sàng can thiệp những chuyện bất bình: tính thần
 nghĩa hiệp, vô vị lợi.
 
 2. Giải pháp cho lứa tuổi này.
@@ -2255,27 +2253,29 @@ trao việc, trao trách nhiệm cho các em.
 
 - Giúp các em sáng kiến hoạt động từ thiện, bác ái, công tác
 công cộng, giúp các em tập phán đoán và nhậy bén trước các vấn
-đề lương tâm. Đồng thời phát huy tỉnh thần nghĩa hiệp.
+đề lương tâm. Đồng thời phát huy tinh thần nghĩa hiệp.
 
 Các giai đoạn của tuổi tâm lý không có ranh giới rõ ràng như
 ranh giới vật chất. Các biến chuyển tâm lý tuy được xếp theo lứa
 tuổi, nhưng chỉ là chung chung và tương đối. Biến chuyển tâm
 lý nơi mỗi em khác nhau còn tùy thuộc vào:
 
-s Nền tảng giáo dục gia đình từ lúc sinh ra đến ó tuổi.
-
+e Nền tảng giáo dục gia đình từ lúc sinh ra đến 6 tuổi.
 s Môi trường xã hội các em đã và đang sống (khu lao
 động khác với làng đại học; thành phố khác với vùng
+
+@»
+
 sâu, vùng xa...)
 
-— TSấnmmdmuweonmraomaeteofe:. RỂ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 60 -->
 
 s Những giải pháp giáo dục không phải là giải pháp
 đồng loạt, không phải là đũa thần giải quyết được mọi
 tình huống tâm lý. Nhưng căn cứ vào nguyên tắc chung
-kết hợp với quan sát, theo đõi biến chuyển tâm lý của
+kết hợp với quan sát, theo dõi biến chuyển tâm lý của
 từng em để có kết luận cụ thể. Trong giải pháp ứng xử
 cho cả tập thể, phải có giải pháp cho từng em. Nhất là
 những em cá biệt. Giáo dục không thuần túy là việc
@@ -2295,7 +2295,7 @@ D. TỪ 16 ĐẾN 18 TUỔI
 nếu thấy nó có liên quan đến mình, đáp ứng lo âu hay ước vọng
 của mình. Điều mình ước mơ thì quan trọng hơn thực tế. Sự thật
 không phải là cái đã xảy ra nhưng là cái lý tưởng đòi hỏi. Dễ cảm
-phục, say mê những gì cao đẹp. Tuổi này cân được khuyến khích.
+phục, say mê những gì cao đẹp. Tuổi này cần được khuyến khích.
 
 + Thích lý sự và tranh luận, hay thắc mắc đặt lại vấn đề. Điều
 này chứng tỏ các em thành thực nhưng âu lo và hay thay đổi.
@@ -2306,15 +2306,15 @@ người và tạo nên văn hóa (Nghệ thuật, luân lý, tôn giáo,...) v�
 cũng đần dần thấy rõ khả năng trí tuệ con người có thể chi phối
 được mọi sự, vạn vật,...
 
-° NH gẽ cô ..
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 61 -->
 
 2. Giải pháp cho lứa tuổi này.
 
 + Thiếu niên quảng đại và say mê lý tưởng, thường hành
-động mà không nghĩ xa, không cân nhắc hậu quả có thểxảy đến,
-chúng dễ mắc khuyết điểm là quá tự tin, cần biết khiêm tốn cậy
+động mà không nghĩ xa, không cân nhắc hậu quả có thể xảy đến,
+chúng đễ mắc khuyết điểm là quá tự tin, cần biết khiêm tốn cậy
 trông vào Chúa.
 
 + Trẻ bước vào giai đoạn vui thích hoạt động, say mê lý
@@ -2328,34 +2328,30 @@ về tinh thần tông đồ.
 bình an và có tình người. Nhóm nhỏ giúp các em sống kỷ luật,
 mực thước, hòa mình và biết cộng tác làm việc chung.
 
-_ Kế I = n 1
-"`. .... @ „" ñ
-Ị bề Ñ tì đ ` h 3dệt:
-Ỳ PB À j* 13 Sà2»2, ki) l6) đi? L2 \ lẤN |
-đệ CÀ TU) Vi lÁ02)/9424 797184.
-4pr.^: U40 ⁄/XÃ NA” 2 Ý 4Ý LÀ)A ảo, |
-(4941⁄1{) 30W S4Ñ6QXI$73
-| : Fan ).áy X65 46 Jàk Và Gà |
-` -
-Am... Ã
+(0 D0MIN”,
+
+418) š yy; v v4/f (ý ào, @ KáY k¿ A2: Lý X
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 62 -->
 
 Bòi 15
+
 BÀI CA CHÍNH THỨC
 CỦA PHONG TRÀO
 
 Bài Ca Chính Thức của Phong Trào Thiếu Nhi Thánh Thể
 Việt Nam được dùng trong các nghi thức của Phong Trào gồm:
 
-- THIẾU NHI TÂN HÀNH Ca: Dùng trong nghỉ thức Chào
-cò từ cấp Đoàn trở lên.
+- THIẾU NHI TÂN HÀNH CA: Dùng trong nghỉ thức Chào
+cờ từ cấp Đoàn trở lên.
 
 - ANDRE PHÚ YÊN (LIÊN ĐOÀN TNTT GP SÀI GÒN):
 Dùng trong nghi thức Chào cờ từ cấp Đoàn trở lên sau khi hát
 Tân Hành Ca.
 
-- CHIÊN CON (TUỔI THƠ CA): Hát trong các buổi tập
+- CHIẾN CON (TUỔI THƠ CA): Hát trong các buổi tập
 họp Chiên con.
 
 - ẤU NHI CA: Hát trong các buổi tập họp Ấu nhỉ.
@@ -2375,18 +2371,18 @@ trưởng các ngành.
 - LỜI HỨA THIẾU NHI: Dùng chung cho đoàn sinh các
 ngành, tùy trường họp.
 
-- GỌI LỬA: Dùng trong Nghỉ thúc Lửa thiêng Thánh Thể
+- GỌI LỬA: Dùng trong Nghỉ thức Lửa thiêng Thánh Thể
 
-- CHÀO LỬA: Dùng trong Nghỉ thức Lửa thiêng Thánh Thể.
+- CHÀO LỬA: Dàng trong Nghỉ thức Lửa thiêng Thánh Thể
 
-- MANG LỬA VỀ TIM: Dùng trong Nghi thức Lửa thiêng
+- MANG LỬA VỀ TIM: Dùng trong Nghỉ thức Lửa thiêng
 Thánh Thể.
 
-QC s6nvnớaioivnoumdonocbi
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 63 -->
 
-- DẦNG NGÀY: Hát trong các sinh hoạt tập thể như: Sa
+- DÂNG NGÀY: Hát trong các sinh hoạt tập thể như: Sa
 mạc Huấn luyện, Họp Bạn... (Ngày nay con dâng cho Chúa. Xin
 Chúa thương nhậm lòng trí chúng con. Mọi cơn gian nan nguy
 khó. Chúng con dâng cầu theo ý Đức Giáo Hoàng sớm hôm.)
@@ -2396,7 +2392,7 @@ tập thể (Lạy Chúa là mạch sống. Xin ban cho con hằng bữa ấm
 no. Nguyện chúc lành muôn phúc, xuống trên chúng con và
 thực phẩm này).
 
-- CÁM ƠN SAU BỮA ĂN: Hát trong các bữa ăn tập thể
+- CÁM ƠN SAU BỮA ĂN: Hát trong các bữa ăn tập thể.
 (Đoàn con đã được đầy no. Đội ơn Chúa đã rộng ban. Con xin
 cám mến Chúa nhân từ. Nguyện chăm lo sốt sắng việc hồn.)
 
@@ -2404,22 +2400,15 @@ cám mến Chúa nhân từ. Nguyện chăm lo sốt sắng việc hồn.)
 xế chiều...)
 
 Và một số bài thông dụng: Lý tưởng của tôi, Vị tướng Thiếu
-nhĩ, Lời húa thiếu nhi, 4 khẩu hiệu, Đồng dao ba ngành, Vào Sa
-mạc Lưu đày sa mạc, Vượt biển đỏ, Về đất hứa, Mana cho em,
-1n mừng Cứu độ, Ca khúc từ ly...
+nhị, Lời hứa thiếu nhị, 4 khẩu hiệu, Đồng dao ba ngành, Vào Sa
+mạc, Lưu đày sa mạc, Vượt biên đỏ, Về đất hứa, Mana cho em,
 
-°Ð /IINNE NỀN
-
-6S / W {
-¬_ z*K. 0N vny Ỷ dpU JTH Nộ lộ Vào |
-=? ì : jử: \ c; sã II ƒ TÌ 7P ộ = |
-
-h sa Zz~=rz* - hy Ị b Ề \
-NEGLUODUUUUNE -
+1ĩn mừng Cứu độ, Ca khúc từ ly...
 
 <!-- Trang PDF 64 -->
 
 Bòi 1ó
+
 LỬA THIÊNG THÁNH THỂ
 
 Đối với Phong Trào Thiếu Nhi Thánh Thể, lửa thiêng
@@ -2434,7 +2423,7 @@ trong sa mạc huấn luyện của phong trào.
 I. Ý NGHĨA CỦA LỬA THIÊNG THÁNH THỂ
 
 - Lửa vẫn có trong thiên nhiên. Nhưng con người chỉ mới tìm
-ra lửa một cách tình cờ cách đây không lâu. Khi trời lạnh, người
+ra lửa một cách tình cò cách đây không lâu. Khi trời lạnh, người
 ta đốt lửa để sưởi ấm; lúc trời tối, đốt lửa lên để tìm ánh sáng;
 Sau một ngày săn bắn, tìm kiếm lương thực người ta quây quần
 bên đống lửa, nhảy múa vui chơi và chia sẻ thức ăn săn được
@@ -2443,18 +2432,18 @@ hoặc phân chia chiến lợi phẩm sau một ngày chiến đấu gian lao.
 - Trong lịch sử cứu độ, lửa có vai trò và ý nghĩa đặc biệt đối
 với dân Israel. Lửa nói lên sự hiện diện và can thiệp của Thiên
 Chúa (bụi gai cháy, lửa thiêu đốt lễ vật, lửa soi sáng ban đêm cho
-]srael trong hành trình sa mạc, lửa quét sạch tội lỗi,...)
+lsrael trong hành trình sa mạc, lửa quét sạch tội lỗi,...)
 
 - Để hoàn tất chương trình cứu độ của Thiên Chúa, Đức
 Giêsu đã đến thế gian xua đi bóng tối của sự chết bằng Ánh Sáng
 Phục Sinh của Người.
 
-- Đểsoi sáng, thánh hóa, bầu chữa cho nhân loại, Thánh Thần
+- Để soi sáng, thánh hóa, bầu chữa cho nhân loại, Thánh Thần
 Chúa đã đến trên các tông đồ và Hội Thánh dưới hình lưỡi lửa
 trong ngày lễ Ngũ Tuần để đưa nhân loại vào một kỷ nguyên
 mới: sự sống và ánh sáng.
 
-DO số nynoivnorandonoễei
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 65 -->
 
@@ -2467,7 +2456,7 @@ II. TỔ CHỨC LỬA THIÊNG THÁNH THỂ
 
 1. Nhân sự.
 
--_ Ban tổ chức: Có nhiệm vụ từ A tới Z.
+- Ban tổ chức: Có nhiệm vụ từ A tới Z.
 
 -_ Quản trò: Phụ trách điều phối các tiết mục, linh hoạt
 trong suốt buổi Lửa thiêng Thánh Thể.
@@ -2475,8 +2464,8 @@ trong suốt buổi Lửa thiêng Thánh Thể.
 -_ Quản ca: Phụ trách phần ca vũ. Phối hợp nhịp nhàng
 với quản trò.
 
--_ Quản lửa: Phụ trách củi lửa, vật dụng lửa (củi, đuốc,
-mồi, dầu, nưóc, muối, gậy...)
+- Quản lửa: Phụ trách củi lửa, vật dụng lửa (củi, đuốc,
+môi, dầu, nước, muối, gậy...)
 
 2. Tổ Chức:
 
@@ -2489,20 +2478,22 @@ giá trị giáo dục.
 - Phân công tiết mục cho các đội theo chủ đề. Các đội phụ
 trách tiết mục phải hoàn thành việc tập dợt trước giờ khai mạc.
 Các tiết mục phải nộp kịch bản cho ban tổ chức để được kiểm
-duyệt và xếp thứ tự trước khi diễn xuất. Quản trò nắm vững các
+duyệt và xếp thứ tự trước khi điễn xuất. Quản trò nắm vững các
 tiết mục để lên chương trình điều phối.
 
 - Quản trò và quản ca phải nắm vững chương trình linh hoạt
 xen kẽ và ứng phó với những trở ngại bất thường về diễn xuất.
 
-m—...ử Ẩ
+t
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 66 -->
 
 - Chọn địa điểm an toàn phòng ngừa hỏa hoạn và mặt bằng
 thích hợp với số người tham dự.
 
-- Củi đủ khô để đễ cháy. Khối lượng tương đối đủ cho thời
+- Củi đủ khô để dễ cháy. Khối lượng tương đối đủ cho thời
 gian sinh hoạt.
 
 - Sẵn sàng dụng cụ mồi lửa, tăng, giảm, dập lửa và châm lửa
@@ -2510,45 +2501,43 @@ gian sinh hoạt.
 
 - Nên xếp quan khách phía đầu gió để tránh khói và nóng.
 
-| xHwếÝ <<
-Si "¬— "mm
-: : mn” w
-XÃ ð22445:le hs 5 .ẽ
-ki Z? sổi “
+
+\. o¿¿
+*U(J ú)
 
 3. Nghi thức khai mạc Lửa thiêng Thánh Thể
 
-- 8a mạc sinh quây quần quanh đống lửa.
+- Sa mạc sinh quây quần quanh đống lửa.
 
-- Trưởng đại điện mời quan khách (nếu có), chào và bắt đầu
+- Trưởng đại diện mời quan khách (nếu có), chào và bắt đầu
 nghi thức.
 
 - Trong bóng tối, một người nói chút ý nghĩa của lửa. Nói
 đến sự khống chế của tội lỗi, của sự chết khi chưa nhận được ánh
 sáng Chúa Kitô. Khi Chúa Kitô đến thì mọi sự đổi thay... (Không
 nên dùng hình ảnh thần này thần khác. Qua cuộc thanh luyện
-trong sa mạc dân Chúa đã được Thiên Chúa giáo dục một tôn
+trong sa mạc, dân Chúa đã được Thiên Chúa giáo dục một tôn
 giáo độc thần, chỉ tin thờ một Thiên Chúa duy nhất).
 
 - Mọi người gọi lửa mỗi lúc một nhanh và đồn dập như
 mong đợi (hát bài Gọi lửa).
 
-:
+66 SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 67 -->
 
 - Đuốc được đốt lên và trao cho vị cao cấp nhất châm
 vào đống củi.
 
-" Khi lửa bốc cao, mọi người chào lửa (Vũ bài Chào lửa) và
+- Khi lửa bốc cao, mọi người chào lửa (Vũ bài Chào lửa) và
 bắt đầu chương trình.
 
 4. Nghi thức bế mạc (Mang lửa về tim)
 
 - Điều chỉnh lại vòng tròn.
 
-- Mời vị cao cấp nhất nói ý nghĩa “Mang lửa về tim” (Lửa
-tình yêu được môi người đón nhận, ấp ủ trong tim để rồi sẽ
+- Mời vị cao cấp nhất nói ý nghĩa “Mang lửa về tim“ (Lửa
+tình yêu được mỗi người đón nhận, ấp ủ trong tim để rồi sẽ
 truyền đến cho anh chị em) và chủ tọa giờ kinh tối. Truyền lửa
 cho từng người (đốt nến).
 
@@ -2560,17 +2549,12 @@ sa mạc sinh cho đến khi người cuối cùng đi khỏi.
 
 LƯU Ý: Luôn có chương trình dự trù đề phòng trời mưa.
 
-z.ÝẺ g  E„,
-ế hẾ sà% ¿
-vn “2 JMJ
-\ ^-¬ _—",
-ị: » Nà:
-B
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1 67
 
 <!-- Trang PDF 68 -->
 
 Bòi 17
-NGHIÊM TẬP
+NGHIEM TẠP
 
 Nghiêm tập là một trong những bài khóa thực hành quan
 trọng mà phong trào sử dụng phối hợp với phương pháp hàng
@@ -2583,110 +2567,140 @@ CÁC THẾ ĐỨNG.
 s Thế nghỉ: Chân trái đưa sang ngang vừa phải, hai tay sau
 lưng (ngang thắt lưng) bàn tay trái nắm tay phải.
 
-s Nếu cầm cờ: Tay trái để sau lưng, tay phải cầm cờ đưa ra
+° Nếu cầm cờ: Tay trái để sau lưng, tay phải cầm cờ đưa ra
 phía trước, xéo về bên phải một chút (cánh tay duỗi thẳng, bàn tay
-ngang với thắt lưng) cán cò chấm đất ở ngay đầu bàn chân phải.
+ngang với thắt lưng) cán cờ chấm đất ở ngay đầu bàn chân phải.
 
 + Thế nghiêm: Đứng thẳng người, hai gót chân sát vào nhau.
 Hai bàn chân mở ra một góc khoảng 45°. Mắt nhìn thẳng về phía
 trước, hai tay xuôi theo người. Nếu cầm cờ, kéo cờ sát người.
 
-+Ð.4:..h.^4, `
+NỤM TT
+
+@Ẩồ `
 
 ĐỔI THẾ:
-
 Từ nghiêm sang nghỉ hay ngược lại bằng ba cách:
 
 ° Dùng khẩu hiệu: nghỉ (thế nghỉ) Thiếu Nhi: hy sinh
-(thếnghiêm)
+(thế nghiêm)
 
-- W7 99 nnnướớ —
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 69 -->
 
 ° Dùng thủ hiệu: tay phải trưởng giơ
-cao trên đầu, bàn tay nắm lại (nghỉ), tay phải Gi  i
-Trưởng phất mạnh xuống (thế nghiêm). SE Í ®
+cao trên đầu, bàn tay nắm lại (nghỉ), tay phải
+Trưởng phất mạnh xuống (thế nghiêm).
 
-» Dùng còi, tù và: Tiếng dài (-): thế ”“ “
-nghỉ. Tiếng ngắn (.): thế nghiêm. N Ì
+° Dùng còi, tù và: Tiếng dài (-): thế
+nghỉ. Tiếng ngắn (.): thế nghiêm.
 
-TAN HÀNG: (chung cho cả bangành) ` ”—> ~=
+TAN HÀNG: (chung cho cả ba ngành)
 
 Khi muốn giải tán:
 
-s Trưởng nắm hai tay úp chéo trước “ ^
-ngực rồi vung ra hai bên đồng thời hô: `.-5Ö
-“Giải tán”. su " F2
+« Trưởng nắm hai tay úp chéo trước
+ngực rồi vung ra hai bên đồng thời hô:
+“Giải tán”.
 
-s Tất cả đáp “vui” đồng thời vung hai
+s Tất cả đáp “vui đồng thời vung hai
 tay nhảy lên, biểu lộ sự vui vẻ và giải tán.
 
 NGỒI VÀ ĐỨNG:
 
-` -" KH.
+s Về đất: hứa (ngồi xuống)
 
-» Về đất: hứa (ngồi xuống)
+° Hướng tâm: lên (đứng lên)
 
-» Hướng tâm: lên (đứng lên)
+CÁCH CHÀO:
 
-CÁCH CHÀO: @
-
-- Đưa bàn tay mặt lên ngang vai, R n €
-ngón cái ép vào lòng bàn tay, 4 ngón _"1 ~x
+- Đưa bàn tay mặt lên ngang vai,
+ngón cái ép vào lòng bàn tay, 4 ngón
 kia thẳng. Cánh tay trong hợp với thân
 mình một góc khoảng 30° cánh tay ngoài
-song song với thân mình. Ä:
+song song với thân mình.
 
 - Nếu cầm cờ: chuyển cờ sang tay
-trái trước khi chào, chân cờ vẫn giữ nguyên vị trí cũ.
+
+trái trước khi chào, chân cờ vân giữ nguyên vị trí cũ.
 
 Chú ý: Khi chào cấp trên, phải đợi cho cấp trên chào lại xong
-mới hạ tay xuống, và vẫn giữ thếnghiêm cho đến khi có lệnh nghỉ.
 
-PETUUTTTTGUSUNN -
+mới hạ tay xuống, và vẫn giữ thế nghiêm cho đến khi có lệnh nghỉ.
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 70 -->
 
-CÁCH DI HÀNH: =
+CÁCH DI HÀNH:
 
-- Nếu có cờ, kẹp cờ sát nách, tay phải nắm A. NÌ
-cán cờ sát người, để lá cờ năm phía sau lưng, \
-bàn tay phải xuôi theo cán cờ. Ạ NÓ
-CÁC ĐỘI HÌNH ———
+- Nếu có cờ, kẹp cờ sát nách, tay phải nắm A. lẳ
+
+cán cờ sát người, để lá cờ nắm phía sau lưng,
+bàn tay phải xuôi theo cán cờ.
+
+CÁC ĐỘI HÌNH
 
 Trước khi tập họp, trưởng thổi một tiếng còi dài để chuẩn
 bị, sau đó dùng ký hiệu Morse để tập họp. (Xem phần hiệu còi).
 
-Nghe lệnh, các đội thỉnh lặng, mau lẹ chạy đến và thi
+Nghe lệnh, các đội thinh lặng, mau lẹ chạy đến và thi
 hành theo thủ hiệu của trưởng để tập họp thành những hình
+
 thức sau đây:
 
 1. Hàng dọc
 
 - Trưởng đưa tay phải
-thẳng ra trước mặt 90° (đưa ® 5 seeee©
-từ dưới lên ngang vai) bàn s/ Š§ Se6e&s
-tay mở ra, 5 ngón tay khép lại, @) Š
-lòng bàn tay hướng về phía | —
-trái. Tay trái để xuôi theo thân -R Š§ eeeee
+thẳng ra trước mặt 90° (đưa
+từ dưới lên ngang vai) bàn
+tay mở ra, 5 ngón tay khép lại,
+lòng bàn tay hướng về phía
+trái. Tay trái để xuôi theo thân
 mình ở thế nghiêm.
+
+¡
+
+Tì66 666 @
+@) Gì 66 616 @
+
+Đeeeee@]
+
+¬
 
 - Các đội chạy thẳng đến trước mặt Trưởng và đứng vào vị
 trí theo thứ tự đội hình từ trái sang phải, cách Trưởng ba đến
+
 sáu bước.
 
 2. Hình chữ U
 
-- Trưởng đưa tay phải ở Đ
-ngang vai, bàn tay nắm lại, | s ® °
-lòng bàn tay quay vào trong ở ở
-cánh tay gập lại thành một ° | °
+- Trưởng đưa tay phải
+ngang vai, bàn tay nắm lại,
+lòng bàn tay quay vào trong
+cánh tay gập lại thành một
+góc vuông. Các đội theo thứ
+tự chạy vòng quanh Trưởng
 
-© ©°
-góc vuông. Các đội theo thứ b ở bị
-tự chạy vòng quanh Trưởng 1=... 72......
-DO s6nvnớaioivnoumdnocDi
+⁄
+
+c
+
+ở @)
+
+- l2]
+
+
+|
+
+~
+
+°seG® ® SG
+
+~
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 71 -->
 
@@ -2699,71 +2713,78 @@ cho Trưởng chỉ huy đứng giữa đội trưởng 1 và đội phó cuối
 
 3. Hình vòng tròn
 
-- Trưởng giơ hai tay vòng trên đầu, „559%
-các đầu bàn tay chạm nhau, lòng bàn tay s” `
-hướng về phía đỉnh đầu. Các đội theothứ | # ®
-tự chạy vòng quanh Trưởng ngược chiều e2 v
-kim đồng hồ cho đến khi có hiệu lệnh của % °
-trưởng tất cả ngừng lại và tự động quay *ŠĂ26s°
-vào trong.
+- Trưởng giơ hai tay vòng trên đầu, Ề „sô se `
+các đầu bàn tay chạm nhau, lòng bàn tay 3%
+hướng về phía đỉnh đầu. Các đội theo thứ ®
+tự chạy vòng quanh Trưởng ngược chiều œ2 v
+kim đồng hồ cho đến khi có hiệu lệnh của ° `
+trưởng tất cả ngừng lại và tự động quay x) es°
+vào trong. `
+
+©
+Z7
 
 4. Hình bán nguyệt
-
 - Trưởng giơ tay phải cong lại trên đầu, bàn tay duỗi ra, 5
 ngón khép lại, lòng bàn tay úp xuống. Các đội theo thứ tự chạy
-vòng quanh trưởng ngược chiều kim
-đồng hồ. Đội thứ nhất ngừng lại khi ° s3 v©
-tới ngang phía trái của trưởng. Đội | $ Mi :
-cuối cùng sẽ chấm dứt ở ngang phía | * | c
 
-hải của trưởng. =w
-P 5 _
-
-5. Nhiều hàng ngang
-
-- Trưởng đưa tay phải ngang vai,
-bàn tay duỗi ra, 5 ngón tay khép lại, lòng 1h
-bàn tay úp xuống. Các đội theo thứ tự |
-chạy vòng quanh Trưởng ngược chiều @
-kim đồng, rồi từng đội lần lượt đứng |9 ®@®®®®®
-
-z x 2 ®®®ee®ee®eee
-
-ngang trước mặt Trưởng. © 5sesse
-®®®e®e®eee®©e
-NEGLUODUUUƯN -
+vòng quanh trưởng ngược chiều kim - ¬
+đồng hồ. Đội thứ nhất ngừng lại khi | _ { s
+tới ngang phía trái của trưởng. Đội | $: $
+cuối cùng sẽ chấm dứt ở ngang phía | * `. _u
+phải của trưởng. S
+5. Nhiều hàng ngang ` ⁄
+- Trưởng đưa tay phải ngang vai, (ˆ
+bàn tay duôi ra, 5 ngón tay khép lại, lòng 1h
+bàn tay úp xuống. Các đội theo thứ tự
+chạy vòng quanh Trưởng ngược chiều @)
+kim đồng, rồi từng đội lần lượt đứng ° ¬
+lệ v? se Ằ 6/66
+ngang trước mặt Trưởng. sẽ k6
+© ®e®e®ee®®©e
+& z/
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1 71
 
 <!-- Trang PDF 72 -->
 
 Đội sau cách đội trước một cánh tay, đội trên cũng cách
 Trưởng ba bước. Đội trưởng luôn đứng phía tay trái của Trưởng.
+
 6. Một hàng ngang
+
 - Trưởng đưa thẳng tay phải ngang vai, bàn tay nắm lại,
 lòng bàn tay úp xuống đất. Các đội theo thứ tự chạy vòng quanh
 trưởng ngược chiều kim đồng hồ rồi sắp hàng ngang trước mặt
 trưởng (tính từ trái sang phải của trưởng), cách trưởng sáu bước.
 Các đội tự xê dịch sao cho trưởng chỉ huy đứng khoảng giữa
 của hàng.
-ˆ
-'
-8
-©seos cesss€ csosoeG©
+
+@a-2
+
+eeeee6@`eeeeeGˆeeeee@ˆ
+
 7. Hình rẽ quạt
-- Trưởng đưa tay hướng về phía ¬
-trước lòng bàn tay mở quay vào nhau sứ
+
+- Trưởng đưa tay hướng về phía /£ ¬
+trước lòng bàn tay mở quay vào nhau +
 thành hình rẽ quạt. Các đội theo thứ Ì
-tự chạy vòng quanh trưởng ngược vn
-chiều kim đồng hồ, rồi đứng vào vị “...
-trí thành hình rẽ quạt, các đội trưởng Sun '
-làm thành hình bán nguyệt trước mặt g. In
+tự chạy vòng quanh trưởng ngược T=
+chiều kim đồng hồ, rồi đứng vào vị chi k¿ An Su Q
+trí thành hình rẽ quạt, các đội trưởng |° ` ¿ ‡%
+làm thành hình bán nguyệt trước mặt mm...
+
 trưởng cách trưởng ba bước. Đội hình
 đúng khi trưởng không thấy người cuối
-của môi đội.
-Chỉ chú:
+của mỗi đội.
+
+Ghi chú:
+
 - Khi tập họp đội hay đoàn, tất cả phải tuyệt đối: Trật tự, im
 lặng, nhanh nhẹn.
+
 - Trong mọi đội hình: tất cả cùng chào.
-2UWEGTTUGTT
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 73 -->
 
@@ -2783,26 +2804,29 @@ CÁCH SO HÀNG ĐỘI
 
 + Không có cờ: Đội trưởng so hành bằng thủ hiệu như sau:
 đưa tay phải ra trước mặt, làm thành một góc 90° (đưa tay từ
-đưới lên) bàn tay đuỗi ra, 5 ngón khép lại, lòng bàn tay hướng
+đưới lên) bàn tay duỗi ra, 5 ngón khép lại, lòng bàn tay hướng
 về bên trái. Nhớ phải đứng ở thế nghiêm.
 
-+ Khi có cò: dùng cờ để so hàng đội như sau: Đội trưởng
++ Khi có cờ: dùng cờ để so hàng đội như sau: Đội trưởng
 cầm cờ đứng ở thế nghiêm, đưa thẳng cờ ra trước mặt (đưa từ
-đưới lên). Cánh tay hợp với thân mình một góc 90° cán cờ song
+dưới lên). Cánh tay hợp với thân mình một góc 90° cán cờ song
 song với thân mình. Nếu thấy đội chưa thẳng, đội trưởng sẽ
 dùng cờ đưa qua đưa lại để đội viên sửa lại hàng ngũ. Trong
 khi đó, người đội viên đứng trên cùng đưa tay phải lên, bàn tay
 mở ra, lòng bàn tay hướng về phía trái; còn các đội viên khác
 đưa tay phải chạm vai người trước mặt. Khi thấy đội đã thẳng
 và đầy đủ đội viên, đội trưởng sẽ hô, đội viên bỏ tay xuống, đội
-trưởng hô tên đội một lần đồng thời đưa cờ về thế nghiêm, đội
+trưởng hô tên đội một lần đồng thời đưa cò về thế nghiêm, đội
 viên đáp lại khẩu hiệu đội và cũng đứng ở thế nghiêm. (chỉ hô
 1 lần khẩu hiệu đội)
 
 Lưu ý: Khi so hàng đội chỉ dùng tên đội và khẩu hiệu đội
+
+n
+
 mà thôi, không dùng một khẩu lệnh nào khác.
 
-NEGGTUOTGUGGGGNEY -
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 74 -->
 
@@ -2823,7 +2847,7 @@ trái bằng cách:
 + Dùng thủ hiệu: Phất mạnh tay sang phía trái (không dùng
 khẩu lệnh)
 
-Khi các đội đã hàng ngũ chỉnh tề, đội trưởng 1 ra lệnh chào
+Khi các đội đã hàng ngũ chỉnh tê, đội trưởng 1 ra lệnh chào
 trưởng điều khiển.
 
 * Vòng tròn, bán nguyệt: Các đội thứ tự chạy vòng quanh
@@ -2839,7 +2863,10 @@ khác. Khi tất cả đã sẵn sàng, đội trưởng 1 ra lệnh chào trư�
 Khi tập họp đoàn, Chi đoàn trưởng đứng cạnh phía bên
 phải của đội trưởng 1 Chi đoàn mình, các huynh trưởng còn lại
 đứng sau Chi đoàn hay Phân đoàn của mình theo hàng ngang.
-DO s6nvnuiovivnorumdonocDi
+
+¬
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 75 -->
 
@@ -2848,13 +2875,13 @@ CÁCH TRÌNH DIỆN ĐỘI
 
 Được lệnh trình diện đội, đội trưởng báo cho đoàn sinh
 sửa lại y phục, xong hô tên đội..., cả đội đáp lại rồi đội trưởng
-dân đội chạy vòng sau lưng trưởng ngược kim đồng hồ, rồi xếp
+dẫn đội chạy vòng sau lưng trưởng ngược kim đồng hồ, rồi xếp
 hàng ngang trước mặt trưởng, cách trưởng ba bước, liệu sao để
 trưởng ở ngay giữa.
 
 Đội trưởng so hàng: dùng thủ hiệu hay có thể hô:
 
-Phaolô (Têrêsa, Gôretti...) hàng dọc nhìn trước... thẳng!
+Phaolô (Têrêsa, Gôretii...) hàng dọc nhìn trước... thẳng!
 
 Thôi!
 
@@ -2862,26 +2889,27 @@ Nghỉ
 
 Phaolô: anh dũng! (Thế nghiêm)
 
-Bên trái... quay! (hoặc phất mạnh cò sang trái).
+Bên trái... quay! (hoặc phất mạnh cờ sang trái).
 
 Chuẩn bị chào... chào!
 
 - Cả đội chào và chờ Trưởng chào lại xong mới bỏ tay xuống.
-Đội trưởng tiến lên trước mặt Trưởng chào, trình diện (rếu cần).
+Đội trưởng tiến lên trước mặt Trưởng chào, trình diện (nếu cần).
 
 - Trình diện xong cả đội chào Trưởng, rồi mới lui về góc đội.
 
 Trường hợp cả đội trình diện để lãnh cờ danh dự.
 
 - Đội trưởng sẽ tiến đến trước mặt Trưởng, chào rồi hạ cờ
-năm ngang xuống về phía trước, tay phải cầm cán cờ ngang vai,
+nằm ngang xuống về phía trước, tay phải cầm cán cờ ngang vai,
 tay trái đầm góc cán cờ sát nách, lòng bàn tay úp xuống đất.
 
 - Trưởng buộc cờ xong, Đội trưởng chào Trưởng và lui về
 đội, hô cho cả đội chào Trưởng. Sau đó Đội trưởng hô cho đội
+
 quay lại chào cả đoàn rồi mới lui về góc đội.
 
-Am... Ẩm
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 76 -->
 
@@ -2902,48 +2930,35 @@ cờ chạy nhanh tới xếp hàng ngang trước mặt Trưởng, đứng th�
 nghiêm, cách trưởng ba bước, liệu sao để Trưởng ở ngay giữa.
 
 - Đội trưởng 1 hay đội trưởng trực khi thấy các đội trưởng
-đã đầy đủ và hàng ngũ ngay ngăn thì hô chào Trưởng. Sau đó
+đã đầy đủ và hàng ngũ ngay ngắn thì hô chào Trưởng. Sau đó
 đứng thế nghiêm, chờ lệnh hay trình điều gì.
 
 - Trình diện xong, đội trưởng 1 hay đội trưởng trực hô chào
 Trưởng, rồi lui về đội.
 
 HIỆU CÒI:
-
-Chuẩn bị: .: Ấu nhi: —. — (AN)
-
-Thiếu nhỉ: —. (TN) Nghĩasĩ: --ễ. (N9)
-
-Hiệp sĩ: .... (H8) Đoànsinh: -... (DS)
-
-Huynh Trưởng:....- (HT) Đội trưởng: -..- (DT)
-
-Nghỉ: = (Œ) Nghiêm: : (E)
-
-Nhanh lên: .... () — Cấpcứu:  .=—.. (SOB)
+Chuẩn bị: ¬. Ấu nhỉ: —. — (AN)
+Thiếu nhỉ: —. (TN) Nghĩas: -.. (N8)
+Hiệp sĩ..................... (HS) Đoànsïinh: -..... (D5)
+Huynh Trưởng:.... (HT) Đội trưởng: -..- (DT)
+Nghĩ: - (T) Nghiêm:: (E)
+Nhanh lên:............. (V) Cấp cứu:.—.... (QƠĐ)
 KHẨU HIỆU CỦA PHONG TRÀO VÀ CÁC NGÀNH
-
 Thiếu nhi: Hy sinh (chung cả ba ngành).
-
 Chiên con: Hiền lành
-
 Ấu nhỉ: Ngoan
-
 Thiếu nhỉ: Hy sinh
-
 Nghĩa sĩ: Chinh phục
+Hiệp sĩ: Dấn thân
 
-Hiệp sĩ: Dãn thân
-DO s6nvnớaioivnoumdonocDi
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 77 -->
 
 Huynh Trưởng: Phụng sự
 
 Đội trưởng: Gương mẫu
-
 Trợ tá: Phục vụ
-
 Trợ úy: Nhiệt thành
 
 (Mỗi khẩu hiệu chỉ hô 1 lần)
@@ -2951,17 +2966,17 @@ KHẨU LỆNH THƯỜNG DÙNG
 
 - Khi tập họp hàng dọc, Trưởng chỉ cần thổi còi và làm thủ
 hiệu. Nếu muốn dùng khẩu lệnh, Trưởng sẽ vừa làm thủ hiệu
-vừa hô: “Tập họp 1 (hoặc 2, 3, 4...) hàng dọc, nhìn trước thẳng!”
-Các hình khác, Trưởng chỉ hô “Tập họp” kèm theo thủ hiệu của
+vừa hô: “Tập họp 1 (hoặc 2, 3, 4...) hàng dọc, nhìn trước thẳng! p
+Các hình khác, Trưởng chỉ hô “Tập họp“ kèm theo thủ hiệu của
 hình mà Trưởng muốn tập họp.
 
 Muốn so hàng: đội trưởng dùng thủ hiệu hay có thể lần
 lượt hô:
 
-- Phaolo (Têrêsa, Gôretii...) hàng dọc nhìn trước thẳng! (đồng
+- Phaolo (Têrêsa, Gôreti...) hàng dọc nhìn trước thẳng! (đồng
 thời giơ tay hay cờ lên).
 
-- Thôi! (hạ tay hay cờ xuống)
+- Thôi! (hạ tay hay cò xuống)
 
 - Nghỉ
 
@@ -2969,14 +2984,14 @@ thời giơ tay hay cờ lên).
 
 Sau đó Đội trưởng quay về phía trưởng điều khiển.
 
-Muốn cho thành viên quay sang phải, trái, đằng sau,
+Muốn cho thành viên quay sang phải, trái, đẳng sau,
 Trưởng hô:
 
 - Bên phải... quay (Bên trái... quay)
 
-- Đằng sau... quay
+“ Đẳng Sau... quay
 
-Hô chào:
+Hồ chào:
 
 - Chuẩn bị chào... chào. (Chào cờ... chào)
 
@@ -2984,57 +2999,60 @@ Hô chào:
 
 - Đứng lại... đứng.
 
-- Hướng bên phải (hoặc bên trái)... 2 (3,4... bước ) bước!
+- Hướng bên phải (hoặc bên trái)... 2 (3,4... bước) bước!
 
-- TSấnmmuimuwevnnrarmapteofe:.. đIỂ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 78 -->
 
-Khi đang họp, nghe trưởng hô: “Thiếu Nhí” (Ấu nhí - Nghĩa
+Khi đang họp, nghe trưởng hô: “Thiếu Nhỉ” (Ấu nhi - Nghĩa
 sĩ - Hiệp sĩ), tất cả đứng phắt dậy, vừa đáp: “Hy sinh” (Ngoan
-- Chinh phục - Dãn thân) và đứng thế nghiêm.
+- Chinh phục - Dấn thân) và đứng thế nghiêm.
 
 Nếu thấy ồn ào, trưởng muốn cho các em im lặng, thì hô:
-“Thiếu nhỉ im” (Ấu nhi - Nghĩa sĩ - Hiệp sĩ). Tất cả đáp: “A“.
+“Thiếu nhỉ im” (Ấu nhi - Nghĩa sĩ - Hiệp sĩ). Tất cả đáp: ⁄A“.
 (không cần đứng dậy, nhưng phải im lặng ngay).
 
-NGHỊ THỨC CHÀO CỜ VÀ HẠ CỜ:
+NGHI THỨC CHÀO CỜ VÀ HẠ CỜ:
 
 Khi gặp lễ cờ, mọi đoàn sinh trong phong trào Thiếu Nhi
 Thánh Thể phải đứng chào trong thế nghiêm.
 
-1. LỄ NGHỊ CHÀO CỜ: HAI CÁCH
+1. LÊ NGHI CHÀO CỜ: HAI CÁCH
 
-*° Lễ nghi đơn giản: Khi đoàn đã tập họp, một đoàn sinh
+s Lễ nghỉ đơn giản: Khi đoàn đã tập họp, một đoàn sinh
 cầm cờ đã được cuộn sẵn, đứng phía bên trái, đối diện với
 đoàn sinh (nếu chỉ có cờ đoàn). Nếu có quốc kỳ thì cũng cuộn
 như trên nhưng người cầm quốc kỳ đứng bên trái và cờ đoàn
 đứng bên phải.
 
-Khi trưởng hô: “Chào cờ ... chào”, mọi người cùng chào,
-người cầm cờ giơ cán cò xéo trước mặt, ngang vai và xoay cán
+Khi trưởng hô: “Chào cờ... chào”, mọi người cùng chào,
+người cầm cờ giơ cán cờ xéo trước mặt, ngang vai và xoay cán
 cờ để thả cờ ra từ từ.
 
-Khi cờ mở hết, trưởng hô “Thôi”, Sau đó, hát quốc ca (nếu
-có quốc kỳ) và ca phong trào.
+Khi cờ mở hết, trưởng hô “Thôï”, Sau đó, hát quốc ca (nếu
+có quốc kỷ) và ca phong trào.
 
-s Lễ nghỉ trọng thể: (chính thúc) Cò được buộc vào dây cột
+s Lễ nghỉ trọng thể: (chính thúc) Cờ được buộc vào dây cột
 cờ trước lúc tập họp (kiểm tra xem cờ có rối, xoắn chéo không).
 Đoàn tập họp hình chữ U. Trưởng điều khiển kiểm soát hàng
 ngũ và y phục đoàn sinh.
 
-Khi bắt đầu nghi thức, hai đoàn sinh (thường thuộc đội trực)
+Khi bắt đầu nghỉ thức, hai đoàn sinh (thường thuộc đội trực)
 được chỉ định trước, tiến lên phía cột cờ. Tới nơi, dừng lại, chào,
-rồi hai người câm hai dây buộc cờ (nếu có hai dây) hoặc một
-người cầm dây buộc cờ, một người nâng cờ (nếu chỉ có một dây).
-DO - số nvnivioivaovundonoễe
+rồi hai người cầm hai dây buộc cờ (nếu có hai dây) hoặc một
+người cầm dây buộc cờ, một người nâng cờ (nếu chỉ có một đây).
+
+HS,
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 79 -->
 
 Trưởng điều khiển sau khi kiểm tra lần chót về y phục và
 hàng ngũ, cho đoàn sinh ở thế nghỉ rồi đi mời cha Tuyên úy, các
 trưởng và quan khách... Khi các vị trên tới, Trưởng điều khiển sẽ
-đứng ở phía đối diện và hô “Thiếu Nhí” tất cả đáp “Hy sinh” và
+đứng ở phía đối diện và hô “Thiếu Nhi” tất cả đáp “Hy sinh” và
 đứng thế “Nghiêm”. Trưởng hô tiếp: “Chuẩn bị chào... chào”. Tất
 cả chào. Cha Tuyên Úy và các trưởng chào lại đoàn sinh. Trưởng
 điều khiển nói: “Xin mời quí trưởng và quí quan khách (nếu
@@ -3043,41 +3061,41 @@ Tất cả cùng chào cho đến khi cờ được thượng lên tới đỉnh
 hô: “Thôi”, mọi người bỏ tay xuống nhưng vẫn đứng thếnghiêm.
 
 Liền sau đó, trưởng bắt giọng câu cuối cùng của bài ca để
-tất cả hát quốc ca và ca phong trào. Hai người kéo cờ cầm luôn
+tất cả hát quốc ca và ca phong trào. Hai người kéo cờ câm luôn
 dây cờ, cho đến khi hát xong mới buộc dây vào cột cờ, lùi lại hai
 bước, cùng chào và trở về vị trí. Trưởng cho đoàn sinh đứng thế
 “nghỉ” để nghe lời nhắn nhủ (câu chuyện đưới cò) của cấp lãnh
-đạo hay quan khách đặc biệt. (Lưu ý: khi kéo cờ phải kéo đài tay
-và kéo thế nào để cờ lên nhanh và liên tục)
+đạo hay quan khách đặc biệt. (Lưu ý: khi kéo cò phải kéo đài tay
+và kéo thế nào để cò lên nhanh và liên tục)
 
 * Lễ nghỉ rước cờ: (buổi sáng trước khi chào cò)
 
-Đội trực y phục chỉnh †ề đến nơi cất giữ cờ hay tới lãnh cờ
-nơi trưởng trực, rồi rước cò ra vị trí chào cờ. Tới cột cờ, tập họp
-trước cột cò, so hàng đội, cho đội quay sang trái hướng về cột
+Đội trực y phục chỉnh tê đến nơi cất giữ cờ hay tới lãnh cờ
+nơi trưởng trực, rồi rước cờ ra vị trí chào cờ. Tới cột cờ, tập họp
+trước cột cờ, so hàng đội, cho đội quay sang trái hướng về cột
 cờ, 2 em tiến lên cột cờ vào dây. Cột xong lui lại hai bước, chào
 cờ rồi lui về vị trí đội.
 
 2. LỄ NGHI HẠ CỜ
 
--Lễ nghỉ đơn giản: Chỉ một đội dại diện (thường là đội trực)
-tới cột cò, đứng hàng ngang trước cột cờ. Đôi trưởng hô chào,
+- Lễ nghỉ đơn giản: Chỉ một đội dại diện (thường là đội trực)
+tới cột cờ, đứng hàng ngang trước cột cờ. Đôi trưởng hô chào,
 cả đội chào. Hai em tiến lên chào rồi tháo dây, hạ cờ xuống từ
 từ. Khi cờ xuống hết, cả đội mới thôi chào. Hai em gấp cờ lại rồi
-cả đội rước cò về địa điểm cất giữ. Khi rước cờ, đi theo thứ tự:
+cả đội rước cờ về địa điểm cất giữ. Khi rước cờ, đi theo thứ tự:
 
-ïN..... . ẻ. k
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 80 -->
 
-Đội trưởng đi đầu, tới người cầm cờ (hai tay nâng cờ đã gấp),
+Đội trưởng đi đầu, tới người cầm cờ (hai tay nâng cò đã gấp),
 tiếp theo là cả đội.
 
 - Lễ nghỉ trọng thể: Cả đoàn tham dự (Lưu ý: Lúc bắt đầu
 hạ cờ, Trưởng phụ trách hạ cờ thổi một tiếng còi hay tù và dài),
 tất cả mọi người xung quanh ngừng hoạt động và đứng ở thế
 “nghiêm” hướng về phía cờ ngay tại chỗ của mình, cho tới khi
-có tiếng còi thứ hai báo tin đã hạ cờ xong. Khi hạ cờ, không hát.
+có tiếng còi thứ hai báo tin đã hạ cờ xong. Khi hạ cò, không hát.
 
 Cách buộc quốc kỳ và cờ phong trào
 
@@ -3089,16 +3107,17 @@ với đoàn sinh) cờ phong trào bên trái, và khi kéo lên, cờ phong
 trào luôn chậm hơn Quốc kỳ một chút. Nhưng sau cùng, cả hai
 đều phải thượng lên tới đỉnh cột cờ.
 
-NGHI THỨC ĐÓN CHÀO,
-CHA TUYEN UY, QUAN KHACH
+NGHỊ THỨC ĐÓN CHÀO
+
+CHA TUYỂN ÚY, QUAN KHÁCH
 
 - Tập họp các em, kiểm soát khăn quàng y phục.
 
 - Một Trưởng đi mời hay cho biết đoàn đã tập họp xong.
-Trưởng điều khiển hô “Thiếu nhỉ” (hay Ấu nhị, Hiệp sĩ, Nghĩa
-sỹ, tất cả đáp “Hy sinh” (hay ngoan...) thế “nghiêm”. Trưởng
+Trưởng điều khiển hô “Thiếu nhi” (hay Ấu nhĩ, Hiệp sĩ, Nghĩa
+s7, tất cả đáp “Hy sinh“ (hay ngoan...) ò thế “nghiêm”. Trưởng
 hô: “Chuẩn bị chào... chào” tất cả chào Cha Tuyên Úy và quan
-khách. Nếu là đội, thay vì hô “Thiếu nhỉ” (hay Ấu nhĩ, Hiệp
+khách. Nếu là đội, thay vì hô “Thiếu nhi” (hay Ấu nhị, Hiệp
 sỹ Nghĩa sĩ) sẽ hô khẩu hiệu đội. Thí dụ: Phaolô - Anh dũng!
 
 - Hát một bài mừng hay làm một băng reo.
@@ -3110,12 +3129,12 @@ sỹ Nghĩa sĩ) sẽ hô khẩu hiệu đội. Thí dụ: Phaolô - Anh dũng!
 - Đáp từ hay huấn từ của Cha Tuyên Úy, quan khách.
 
 - Chào và đợi quan khách đi khỏi mới giải tán.
-DO - nu oievnoaenooaeễeUi
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 81 -->
 
 NGHI THỨC LỬA THIÊNG
-
 Trời đã tối. Đống củi được xếp trước. Các đơn vị lần lượt
 đến vị trí của mình quanh đống củi theo thứ tự nhỏ trước lớn
 sau. Trưởng và quan khách (nếu có) đến sau cùng.
@@ -3125,18 +3144,18 @@ sau. Trưởng và quan khách (nếu có) đến sau cùng.
 - Người hướng dẫn hay cha Tuyên úy nói vài lời rõ ràng về
 ý nghĩa của lửa hoặc về sự tăm tối và ánh sáng.
 
-° Mọi người đứng im nghe một đoạn lời Chúa về đề tài
+* Mọi người đứng im nghe một đoạn lời Chúa về đề tài
 lửa, ánh sáng hay tăm tối (có thể chia ra nhiều đoạn cho các
 đội cùng đọc môi đội một câu). Chọn một trong các đoạn Kinh
 Thánh sau đây:
 
-* St 11-5
+“St 11-5
 
-“Tv 91-5
+“Tv91-5
 
-*Mc 1249
+- Mc 12,49
 
-; Cv 21-4... nên đọc thuộc lòng.
+- Cv 21-4... nên đọc thuộc lòng.
 
 s Tiếp theo là bài ca “Gọi lửa thiêng” (hát 3 lần, càng lúc
 càng nhanh). Sau đó trưởng hay vị quan khách lớn nhất được mời
@@ -3146,7 +3165,7 @@ châm lửa thiêng và liền đó là vũ chào lửa (bài “Chào lửa thi
 
 2. NGHI THỨC KẾT THÚC
 
-- Lửa tàn đần, cuộc vui chấm đứt, mọi người đứng, một
+- Lửa tàn đần, cuộc vui chấm dứt, mọi người đứng, một
 huynh trưởng có thể nói ít lời cám ơn.
 
 Cha Tuyên úy sẽ nhắn nhủ mấy lời, rồi hát kinh tối và cha
@@ -3154,17 +3173,18 @@ ban phép lành (nếu có cha Tuyên úy cùng tham dự). Sau đó, hát
 bài “Mang lửa về tim”. Mọi người thinh lặng ra về. Tuy ngọn
 lửa bên ngoài đã tắt nhưng vẫn còn cháy mãi trong tâm hồn...
 
-Am... ñ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 82 -->
 
 Bòi 18
+
 CỨU THƯƠNG - BĂNG BÓ - TẢI THƯƠNG
 1. CỨU THƯƠNG
 
 Cứu thương là điều trị tạm thời nhưng rất quan trọng.
 Cứu thương đúng cách sẽ giúp cho việc điều trị của bác sĩ được
-đễ dàng và hiệu quả. Giúp nạn nhân bớt đau đớn và tránh tật
+dễ dàng và hiệu quả. Giúp nạn nhân bớt đau đớn và tránh tật
 nguyền hay tử vong. Nếu cấp cứu không đúng cách có thể làm
 tổn thương thêm cho người bị nạn. Cách sơ cứu tuy đơn giản và
 mau lẹ nhưng an toàn, hợp vệ sinh để khi bác sĩ đến sẽ không
@@ -3173,11 +3193,11 @@ mất nhiều thì giờ sửa lại những sai lỗi y tế căn bản.
 Vậy người cứu thương biết phải làm gì và không làm gì khi
 gặp người bị nạn.
 
-1, Để người bị thương nằm thoải mái, đầu và mình bằng
+1. Để người bị thương nằm thoải mái, đầu và mình bằng
 nhau. Phải khám nghiệm nạn nhân để biết vết thương nặng hay
 nhẹ trước khi giúp họ ngồi dậy hay đứng lên.
 
-2. Tìm xem có xuất huyết, ngừng thở, phỏng, gấy xương, trật
+2. Tìm xem có xuất huyết, ngừng thở, phỏng, gãy xương, trật
 khớp... Phải quan sát kỹ vết thương và điều trị đúng cách. Nếu
 nạn nhân ngừng thở phải hô hấp nhân tạo. Giúp nạn nhân thở
 lại rồi mới tiến hành những việc băng bó và sơ cứu khác.
@@ -3190,20 +3210,20 @@ không thật cần thiết, tránh làm vết thương thành nặng hơn.
 5. Không bao giờ cho người bất tỉnh uống nước hay bất cứ
 chất lỏng nào khác.
 
-6. Làm cho nạn nhân được thông thoáng, tiện nghi bao nhiêu
+6. Làm cho nạn nhân được thông thoáng, tiện nghỉ bao nhiêu
 có thể. Đừng để người xem bu đông quanh nạn nhân.
 
 7. Đừng để nạn nhân thấy vết thương của mình hay biết tình
 trạng vết thương của họ. Biết an ủi, khích lệ, tránh để nạn nhân
 hoảng hốt, lo sợ.
 
-DO côn cioeennernooneễei
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 83 -->
 
 2. HÔ HẤP NHÂN TẠO:
 
-Các tế bào trong con người rất cần dưỡng khí, nếu thiếu
+Các tế bào trong con người rất cân dưỡng khí, nếu thiếu
 dưỡng khí trong vài phút chúng có thể chết. Các tế bào bị tổn
 hại vì thiếu dưỡng khí trong các trường hợp sau:
 
@@ -3214,7 +3234,7 @@ không thoáng gió, những người leo núi quá cao, các phi hành gia.
 như trường hợp thắt cổ, ngộp hơi, chết đuối và một vài trường
 hợp nhiễm khí độc.
 
-- Khi tìm không bơm đủ máu qua huyết quản như trường
+- Khi tim không bơm đủ máu qua huyết quản như trường
 hợp xuất huyết, nghẹt tim.
 
 - Khi động tác thở điều hòa quá ít hay quá yếu do tế bào của
@@ -3233,46 +3253,46 @@ quản và phổi ra. Giữ độ nửa phút, rồi thả nạn nhân xuống �
 đầu nghiêng và gối trên hai bàn tay xấp lại với nhau.
 
 b. Trong khi ấy, nhờ người phụ tháo
-bỏ quần áo bó mình nạn nhân, lấy mền tự
-hay vải phủ lên để họ khỏi bị nhiễm lạnh. \
+bỏ quần áo bó mình nạn nhân, lấy mền
+hay vải phủ lên để họ khỏi bị nhiễm lạnh.
 
-c. Người làm hô hấp nhân tạo quỳ ở `
-phía đầu nạn nhân, đắt hai bàn tay trên Z ứ\ 1)
-lưng họ, hai ngón tay cái đụng nhau, |@› ?) , §
-lòng bàn tay đặt giữa đường chạy hai | 27
+c. Người làm hô hấp nhân tạo quỳ ở
+phía đầu nạn nhân, đặt hai bàn tay trên
+
+lưng họ, hai ngón tay cái đụng nhau,
+lòng bàn tay đặt giữa đường chạy hai
 nách nạn nhân (xem hình).
-
-Am... Ấ
 
 <!-- Trang PDF 84 -->
 
-d. Từ từ nhón về phía trước, cánh :
-tay thẳng, đè trên lưng nạn nhân (đếm vã
-1/2 theo nhịp đồng hồ) động tác này để Ñ S
-tống hơi ra. : SSNN
-e. Từ từ lùi về phía sau, hai tay năm S9) ì
-cùi chỏ nạn nhân kéo về phía mình, đếm <Ƒÿ /
+d. Từ từ nhón về phía trước, cánh
+tay thẳng, đè trên lưng nạn nhân (đếm
+1/2 theo nhịp đồng hồ) động tác này để
+tống hơi ra.
+
+e. Từ từ lùi về phía sau, hai tay nắm
+cùi chỏ nạn nhân kéo về phía mình, đếm
 3. Tiếp tục cho đến khi thấy sức trì kéo
 của vai nạn nhân, đếm 4, 5. Động tác này
 để nạn nhân hít hơi vô.
-f. Buông hai tay xuống, e
-đếm 6. Lầm vậy là trọn một chu NI vẽ
-kỳ. Môi phút ta phải làm 12 chư \; A ẠN,
-kỳ như vậy. Tùy nạn nhân lớn san ) c) =
-hay nhỏ, nam hay nữ mà ấn = sò c=i
-mạnh hay nhẹ trên lưng. về
+
+f. Buông hai tay xuống,
+đếm 6. Làm vậy là trọn một chu
+kỳ. Mỗi phút ta phải làm 12 chu
+kỳ như vậy. Tùy nạn nhân lớn
+
+hay nhỏ, nam hay nữ mà ấn
+mạnh hay nhẹ trên lưng.
+
 B. Phương pháp miệng truyền miệng
+
 Phương pháp này rất hiệu nghiệm nhưng người cứu thương
 có thể thấy khó chịu, buồn nôn vì hơi và vật thực từ bao tử trào
 ra. Có thể dùng khăn tay mỏng phủ lên miệng nạn nhân trước
-khi đặt môi ta lên. Phương pháp này được thực hiện như sau :
+khi đặt môi ta lên. Phương pháp này được thực hiện như sau:
+
 a. Để nạn nhân nằm ngửa, móc sạch mọi vật thể lạ ra khỏi
 miệng nạn nhân.
-#\IDdsy
-`: =
-tản
-k¿ Ầ
-DO sống cioeennermoneễei
 
 <!-- Trang PDF 85 -->
 
@@ -3281,26 +3301,26 @@ b. Để một tay dưới cổ và nâng đầu lên. Dùng tay kia giữ
 
 c. Nâng cằm lên để đầu ngửa ra hoàn toàn.
 
-đ. Kê sát môi ta vào môi nạn nhân, bịt mũi họ lại rồi thổi thật
+d. Kê sát môi ta vào môi nạn nhân, bịt mũi họ lại rồi thổi thật
 mạnh để ngực họ phồng lên.
 
 e. Bỏ ra, lắng nghe hơi thở nạn nhân thoát ra. Nếu không
 thấy hơi thở thoát ra phải kiểm soát lại vị trí đầu và cằm nạn
 nhân, có thể lưỡi họ thụt vào nên bít đường thông hơi của khí
-quản, phải kéo lưỡi ra.
+quản, phải kéo luõi ra.
 
-£. Nên nghiêng nạn nhân qua một bên rồi vỗ mạnh vài cái
+f£. Nên nghiêng nạn nhân qua một bên rồi vô mạnh vài cái
 vào giữa hai vai họ để tống vật lạ ra. Nếu nạn nhân là em bé nên
 ôm ngang bụng, để đầu thòng xuống rồi vỗ mạnh vào vai.
 
-ø. Tiếp tục thổi: cứ 5 giây một lần.
+g. Tiếp tục thổi: cứ 5 giây một lần.
 
 h. Nếu nạn nhân hồi tỉnh, thở đều, không nên cho nạn nhân
 ngồi dậy sớm quá vì sẽ bất tỉnh trở lại rất nguy hiểm.
 
-¡. Cho mời bác sĩ hoặc xe cứu thương.
+1. Cho mời bác sĩ hoặc xe cứu thương.
 
-* Lưu ý:
+#J 170 #:
 
 - Trong mọi trường hợp, đừng ngưng làm hô hấp nhân tạo
 sớm quá. Có nhiều trường hợp, sau hơn 2 hoặc 3 giờ làm hô hấp
@@ -3309,26 +3329,26 @@ như vậy nạn nhân mới tỉnh dậy.
 - Nên kết hợp hai phương pháp: đè ngực (lưng), nhấc cánh
 tay và miệng truyền miệng hiệu quả sẽ cao hơn.
 
-3. BĂNG BÓ
+3. BĂNG BÓ ⁄ ¬
 
-Băng bó nhằm mục đích kiềm (Z2 `
-giữ và che chở một vết thương hay ———
-một phần cơ thể bị thương tích. [”
+Băng bó nhằm mục đích kiềm (Z2 TY
+giữ và che chở một vết thương hay
+một phần cơ thể bị thương tích. l((
 
-Có 2 loại băng chính: ——
+Có 2 loại băng chính:
 
 Băng cuộn: cuốn thành từng
-cuộn dài từ 3 đến 5 mét.
+cuộn dài từ 3 đến 5 mét. $ _)
 
-J=—....-~x Ấ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 86 -->
 
 Băng cuộn còn chia ra 2 thứ khác nhau:
 
-- Băng 'GA': bằng vải xô, mỏng như vải mùng.
+: Băng GA: bằng vải xô, mỏng như vải mùng.
 
-' Băng "NỈ: co dãn được, rất tốt.
+- Băng 'NỈ': co dãn được, rất tốt.
 
 Băng tam giác: bằng khăn vuông gấp đôi, hay khăn quàng...
 chỉ dùng để băng tạm thôi.
@@ -3338,8 +3358,8 @@ A. BĂNG CUỘN
 1) Cách sử dụng:
 
 Trừ trường hợp ngoại lệ, còn ngoài ra bao giờ cũng phải
-cầm cuộn băng bên tay phải và phần cuốn băng bao giờ cũng
-nắm ở phía trên.
+câm cuộn băng bên tay phải và phần cuốn băng bao giờ cũng
+năm ở phía trên.
 
 Khi bắt đầu băng quấn: kết thúc 2 vòng băng chồng lên nhau
 (vòng chết) và lật ngược đầu băng cho nằm giữa vòng băng thứ
@@ -3347,17 +3367,12 @@ nhất và thứ nhì, nhờ vậy băng sẽ không bị tuột.
 
 Khi băng quấn kết thúc: bằng 2 vòng băng chồng lên nhau
 (vòng chết), rồi cột băng lại. Nếu là loại vải thì xé đôi theo chiều
-dọc của cuối đầu băng và buộc nút lại. Nếu là băng nỉ thì gấp cuối
+đọc của cuối đầu băng và buộc nút lại. Nếu là băng nỉ thì gấp cuối
 đầu băng lại vài phân và dùng ghim giữ băng để ghim băng lại.
 
-.Ã k * s -.
-T> _=_-
-/
+"
 
-lẻ. : = Ò
-
-_ Lá - độ
-DO sống cooeenermoneễei
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 87 -->
 
@@ -3367,7 +3382,7 @@ BĂNG NƠI TAY CHÂN
 
 Nguyên tắc chung: băng từ trong
 
-(Vd: băng ở cánh tay thì bắt đầu từ phía bàn tay trở vào vai).
+(Vd: băng ở cánh tay thì bắt đầu từ phía bàn tay trỏ vào vai).
 
 - Băng theo hình trôn ốc nếu dùng băng NỈ.
 - Băng theo hình chữ nhân nếu dùng băng VẢI.
@@ -3382,23 +3397,17 @@ hay ngón chân.
 Băng theo kiểu số 8 vài loạt và kết thúc bằng 2 vòng băng
 (vòng chết) nơi cổ tay hay chân.
 
-<<) >2⁄t.ì) đá =
-`ớ \ Z7 Š ` VÀ Ni
-: ĐS\ ” == MH (
-
 b. Băng cổ chân, băng khớp xương
-hay mắt cá ®%
+hay mắt cá
 
 - Quấn 2 vòng băng (vòng chết) quanh
-gót chân từ trên vòng xuống. F⁄2
+gót chân từ trên vòng xuống.
 
-- Băng theo kiểu số 8 từ bàn chân vào .
-gót và từ gót chân lên cổ chân. b`\
+- Băng theo kiểu số 8 từ bàn chân vào
+gót và từ gót chân lên cổ chân.
 
 Kết thúc bằng 2 (vòng chết) quanh cổ
-chân, đầu gối. —
-
-=.—..... Ấ
+chân, đầu gối.
 
 <!-- Trang PDF 88 -->
 
@@ -3406,7 +3415,7 @@ c. Băng khuỷu tay, đầu gối
 
 Cách 1: Băng theo kiểu số 8, nghĩa là:
 
-Quấn2 vòng băng (vòng chết) tại phần dưới của khớp xương.
+Quấn 2 vòng băng (vòng chết) tại phần dưới của khớp xương.
 
 . Căng cuộn băng để đi qua phần trên của khớp xương.
 
@@ -3427,6 +3436,8 @@ ngay tại nơi đầu khớp xương.
 Cứ tuần tự như vậy và kết thúc bằng 2 vòng băng ở phía
 trên của khớp xương.
 
+k.®#
+
 d. Băng bả vai
 
 - Quấn 2 vòng băng tại bắp tay.
@@ -3434,14 +3445,9 @@ d. Băng bả vai
 - Rồi băng lần lượt cứ 1 vòng quanh thân thì lại 1 vòng
 quanh bắp tay.
 
-° )
-TH W3
-
-DO sốnvn6ooeennermonocei
-
 <!-- Trang PDF 89 -->
 
-BẰNG ĐẦU
+BĂNG ĐẦU
 
 - Quấn 2 vòng chung quanh đầu.
 
@@ -3453,16 +3459,8 @@ BẰNG ĐẦU
 quanh đầu để giữ đường băng đi lên đỉnh đầu. Một cuộn đi lên
 đỉnh đầu, để bao phủ kín đầu.
 
-7772 \b
-“Mà 3) R),) (q
-
-] JBỳ PB). 7
-
-@_ ®`/ % ọ ` ⁄2)
-ø 21 tẾ ` 2)
-
-774 = Gv)
-¿ — `
+Z N
+€G Z.
 B. BĂNG TAM GIÁC
 
 1) Cách sử dụng
@@ -3476,22 +3474,24 @@ thanh trùng, hoặc một mảnh khăn hay áo sạch cũng được. Sau
 Băng tam giác có 3 góc: góc đỉnh sẽ gọi là CHÓP KHĂN.
 Cạnh khăn đối diện với góc đỉnh gọi là TRÉO KHĂN.
 
-` Chóp khăn
+—> Chóp khăn
+
+Thân khăn
+
 Tréo khăn
-Am...” ñ
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 90 -->
 
 2) Thực hành
+a. Băng đầu
+. Trên trán:
 
-a. Băng đầu = \
-
-. Trên trán: „` l
-
-Đặt tréo khăn ngang trên trán. X/: la l
-Chóp khăn phủ từ trán ra sau gáy. = `“
-Kéo 2 góc khăn buộc đè lên chóp khăn | {3-2 k
-phía sau gáy. XS: +
+Đặt tréo khăn ngang trên trán.
+Chóp khăn phủ từ trán ra sau gáy.
+Kéo 2 góc khăn buộc đè lên chóp khăn
+phía sau gáy.
 
 . Sau gáy:
 
@@ -3508,77 +3508,75 @@ Chóp khăn luôn hướng lên trên (hướng về thân thê).
 
 Tréo khăn sẽ nằm ngang ở dưới (trừ trường hợp ở chân).
 
-. VaI:
+. Vai:
 
 Đặt chóp khăn trên vai, dùng
-một sợi dây (cà vạ£) quấn đè lên -= `
-chóp khăn (chóp khăn gấp lại 1 lần g Z7 ^à
-trên dây đai), lòn qua dưới nách bên ⁄
-kia mà cột lại. Z2 ^^
-
-Z2 "2
+một sợi dây (cà vạ£) quấn đè lên
+chóp khăn (chóp khăn gấp lại 1 lần
+trên dây đai), lòn qua dưới nách bên
+kia mà cột lại.
 
 Vòng tréo-góc khăn quanh
 cánh tay và buộc lại.
-
 . Cùi chỏ: (Giống như băng đầu gối)
 
 Đặt chóp khăn lên phần ngoài
-cùi chỏ, hơi co phần khuỷu tay lại. Š
+cùi chỏ, hơi co phần khuỷu tay lại.
 
-Vòng chéo 2 góc khăn quanh ¬ đề ˆí P
+Vòng chéo 2 góc khăn quanh
 khiu tay và buộc một nút ngay bên
-ngoài, xích trên cùi chỏ một chút, <=
-kéo chóp khăn xuống cho luồn |? Ỷ = "
-vào mối buộc. K r
-DO -snnuioienoeendoaeễeei
+ngoài, xích trên cùi chỏ một chút,
+kéo chóp khăn xuống cho luồn
+vào mối buộc.
 
 <!-- Trang PDF 91 -->
 
-. Bàn tay:
+. Bàn tay: 4
 
-Đặt bàn tay lên khăn, chóp ° Lì
-khăn nằm ở cổ tay. Gấp tréo khăn S TU
-lại để phủ kín ngón tay. Vòng tréo `
-2 góc khăn lại, rồi vòng quanh cổ => : z
-tay và buộc lại. =
+Đặt bàn tay lên khăn, chóp `
+khăn nằm ở cổ tay. Gấp tréo khăn x7
+
+lại để phủ kín ngón tay. Vòng tréo
+
+2 góc khăn lại, rồi vòng quanh cổ =>? ° z
+tay và buộc lại.
 
 . Háng:
 
-(Giống như băng vai.) Nhưng dây đai giữ 7 \
+(Giống như băng vai.) Nhưng dây đai giữ
 chóp khăn buộc quanh thân mình nơi eo lưng
-(như dây thắt lưng). Vòng tréo 2 góc khăn .⁄ y
-quanh đùi rồi buộc lại. Z7
+(như dây thắt lưng). Vòng tréo 2 góc khăn
+quanh đùi rồi buộc lại.
 
-Ề " = Ấ
+. Bàn chân:
 
 Có hai cách băng.
 
 Cách 1: Băng kín cả ngón chân.
 
 Đặt bàn chân lên khăn, để chóp ra khỏi các
-đầu ngón chân. Xếp ngược chóp khăn lại để Lư 7 à )U
-phủ kín đầu ngón chân. Tréo khăn kéo vềsau |_ “¿`
-quá gót chân một chút. Vòng tréo 2 góc khăn "
-về trước. Quấn quanh cổ chân rồi buộc lại. $.
+đầu ngón chân. Xếp ngược chóp khăn lại để
+phủ kín đầu ngón chân. Tréo khăn kéo về sau
+quá gót chân một chút. Vòng tréo 2 góc khăn
+về trước. Quấn quanh cổ chân rồi buộc lại.
 
-Cách 2: Không băng kín các ngón $ 2m,
+Cách 2: Không băng kín các ngón
 
-Đặt bàn chân lên khăn. Chóp khăn nằm `.
+Đặt bàn chân lên khăn. Chóp khăn nằm
 về phía sau gót chân. Tréo khăn nằm ngang
 với các ngón chân nhưng không phủ kín các
-ngón chân. Vòng tréo 2 góc khăn, quấn quanh NẮc/
-cổ chân và chóp khăn rồi cột lại. ! "ÃI
+ngón chân. Vòng tréo 2 góc khăn, quấn quanh
+cổ chân và chóp khăn rồi cột lại.
 
-. Băng một phần tay hay chân xế
+. Băng một phần tay hay chân
 
-Băng tam giác, có thể băng được thẳng vào ' Ừ `
-cánh tay, bắp đùi và bắp chân. L__ SN
+Băng tam giác, có thể băng được thẳng vào
+cánh tay, bắp đùi và bắp chân.
 
-. Đặt chóp khăn hướng vô trong thân thể, &J
+. Đặt chóp khăn hướng vô trong thân thể,
 ngay dưới khớp xương.
 
-——_ EERROUUNEEUANMUUEUHỰTHUUD-NHHHEGUCH VNĐ GỐI
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 92 -->
 
@@ -3615,11 +3613,9 @@ thương gẫy xương thêm an toàn.
 + Băng khi chảy máu nhiều: Nhất là khi đứt hoặc bể mao
 quản, dây băng này sẽ ép mạnh để cầm máu các vết thương.
 
-S,
+/ˆ... ¬
 
-g/ 3 I2 ? v2
-v7. Y/ ) suớn
-DO s6nnớooivnoronooseễễi
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 93 -->
 
@@ -3631,29 +3627,29 @@ Có nhiều cách cầm máu, tùy vết thương nặng hay nhẹ.
 
 a. Máu ra ít, nhẹ:
 
-Chẳng hạn như đút tay, trầy da, vết thương nhỏ... Em lấy
+Chẳng hạn như đứt tay, trầy da, vết thương nhỏ... Em lấy
 ngón tay đè thẳng vào vết thương (lưu ý: tay phải sạch), các mạch
-máu nhỏ trong đa sẽ được chặn lại, máu sẽ bớt ra và ngưng chảy.
+máu nhỏ trong da sẽ được chặn lại, máu sẽ bót ra và ngưng chảy.
 
 b. Máu ra nhiều và mạnh:
 
 Nếu nén trực tiếp vào vết
-thương mà không hiệu quả, | @ Œo 6o
-em phải chọn mạch máu chảy \ r =d# IÀ
-đến vết thương dọc theo những LấA Ị Ă“.:
-động mạch, dùng tay ấn mạnh ] \ Si ®
-để chặn máu chảy đến vết đi >vÂV2 lệ A ø Ấ
-thương. Nếu ấn vào động mạch , " :
-không hiệu quả lắm, em phải Qb \@ [
-dùng phương pháp cột garrot. Í | h í
-Cột garrot là trường hợp bất b,IỂ | & ®
-đắc dĩ vì để lâu phần chỉ thể | 9. _ €
-phía dưới sẽ bị chết, vì thế khi yvm s>:
-cột xong phải đem đi bệnh viện - =-
+thương mà không hiệu quả,
+em phải chọn mạch máu chảy
+đến vết thương dọc theo những
+động mạch, dùng tay ấn mạnh
+để chặn máu chảy đến vết
+thương. Nếu ấn vào động mạch
+không hiệu quả lắm, em phải
+dùng phương pháp cột garrot.
+Cột garrot là trường hợp bất
+đắc dĩ vì để lâu phần chi thể
+phía dưới sẽ bị chết, vì thế khi
+cột xong phải đem đi bệnh viện
 ngay. Nếu quãng đường xa, cứ
 15 phút mở garrot 1 lần.
 
-“Những gạch đen ở hình là chỗ có thể cột garrot. Những
+*Những gạch đen ở hình là chỗ có thể cột garrot. Những
 điểm tròn là chỗ dùng tay ấn mạnh.
 
 c. Nếu cầm máu bằng phương pháp nén trực tiếp không
@@ -3662,7 +3658,7 @@ dây thắt mạch là trường hợp bất đắc dĩ, cột xong phải đưa
 nhân đến bệnh viện ngay. Vì nếu để lâu, máu không lưu thông
 được vào phần phía dưới vết thương, do đó phần thân thể này
 
-hm....
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 94 -->
 
@@ -3671,9 +3667,9 @@ làm một thẻ ghi ngày và giờ làm Garrot để bác sĩ biết.
 
 * Chú ý:
 
-- Không bao giò để dây thắt mạch lâu quá 2 giờ.
+- Không bao giò để dây thắt mạch lâu quá 2 giò.
 
-- Cứ 15-20 phút phải nói dây thẮt mạch để máu lưu
+- Cứ 15-20 phút phải nới dây thắt mạch để máu lưu
 thông, nhưng không tháo ra. Nếu máu ngưng chảy
 cứ để dây thắt mạch lỏng như vậy, nếu máu ra, ta lại
 gút chặt dây thắt mạch lại.
@@ -3696,19 +3692,21 @@ e. Thực hiện cột dây thắt mạch bằng cà-vạt:
 
 Quấn băng chung quanh tay, chân một hoặc hai vòng (H1),
 lấy thanh gỗ ngắn và cứng đặt trên nút lỏng (H2) rồi cột một
-nút đẹt (H3), vặn thanh gỗ thật lẹ thắt chặt đây Garrot ép động
+nút dẹt (H3), vặn thanh gỗ thật lẹ thắt chặt dây Garrot ép động
 mạch để cầm máu.
 
-Dùng một băng khác cột ép
-thanh gô với tay để giữ khôn 3X
-cho xổ dây thất mạch ra ' lJ)B® S2 2
+Dùng một băng khác cột ép >
+thanh gỗ với tay để giữ không
+cho xổ dây thắt mạch ra. TS.
+f. Nếu dây thắt mạch bằng ~: #
+đây cao su chỉ cần cuốn quanh
+cánh tay hoặc chân xiết chặt, cột:
 
-£. Nếu dây thắt mạch bằng \ : _2 -
-dây cao su chỉ cần cuốn quanh | 3C b
-cánh tay hoặc chân xiết chặt, cột »Z”
 hai đầu dây cao su bằng nút đẹt.
 
-DO . số nynớoievnoaenuoaeoễeUi
+SÀ
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 95 -->
 
@@ -3725,28 +3723,24 @@ chuyển trong tư thế nằm.
 
 Ngoại trừ những hoàn cảnh đặc biệt, việc di chuyển nạn nhân
 phải được một y sĩ đích thân điều khiển hay hướng dẫn. Khi di
-chuyển nạn nhân không được phép hấp tấp, trước khi đi chuyển
+chuyển nạn nhân không được phép hấp tấp, trước khi di chuyển
 nạn nhân phải có những biện pháp cấp cứu cần thiết (như hô
 hấp nhân tạo, làm Garrot,...) và nới lỏng các quần áo nạn nhân.
 
 Nếu có cáng cứu thương để di tản nạn nhân là tốt nhất.
 Nhưng cũng có thể dùng các vật liệu tại chỗ như: ghế dài, chăn
-(mền), bao bố, áo Sơ mi, khăn quàng, dây lưng .v.v...
+(mền), bao bố, áo Sơ mi, khăn quàng, dây lưng.v.v...
 
 A. LÀM CÁNG
 
-"Jẽs. 3} 311_
+a. Dùng khăn quàng ì 3 ì
 
 b. Dùng bao bố:
 
-, —. Tà) =—- “VƯƠN
-
-Cắt hai góc đáy bao ; D9 j
-và xuyên gậy qua. # nè; -RPNR z
-
-=Ì =.. ¬m. x 5a... ïxĩx>x
-— — ⁄ .. _“Ñ
-Am... ..x Ấ
+, — —hớt #4027 22022047717 /2ĐjNẾN Liừ. _ mem
+Cắt hai góc đáy bao] 3# Ụ
+và xuyên gậy qua. sidHẺ, ss£ d4
+GD s.....
 
 <!-- Trang PDF 96 -->
 
@@ -3755,10 +3749,10 @@ lại. Hai áo Sơ mi phải tương đương nhau, đừng một to một nhỏ
 
 * Chú ý:
 
-Khi làm cáng xong, phải thử lại bằng cách nhờ một người
+Khi làm cáng xong, phải thử lại bằng cách nhò một người
 có sức nặng bằng hay hơn nạn nhân nằm thử để tránh trường
 hợp khi đặt nạn nhân lên, cáng chịu không nổi, gẫy, tuột rách...
-do sức nặng của nạn nhân thì đúng là “đổ nọ!”
+do sức nặng của nạn nhân thì đúng là “đổ nợ!”
 
 B. ĐẶT NẠN NHÂN LÊN CÁNG
 
@@ -3766,30 +3760,32 @@ B. ĐẶT NẠN NHÂN LÊN CÁNG
 khi một người nâng phía vai, người kia nâng phía dưới đầu gối
 nạn nhân một cách nhẹ nhẹ, hai người phụ trách khiêng cáng sẽ
 lùa cáng vào qua giữa hai chân những người khiêng để cho hai
-người khiêng từ từ đặt nạn nhân xuống cảng.
+người khiêng từ từ đặt nạn nhân xuống cáng.
 
 - Luôn luôn để đầu nạn nhân cao hơn chân, trừ trường hợp
-nạn nhân bị gây xương đùi hay bị ngất xỉu. Khi lên đốc, phải giữ
+nạn nhân bị gây xương đùi hay bị ngất xiu. Khi lên dốc, phải giữ
 đầu nạn nhân ngang bằng hay thấp hơn chân một chút.
 
 C. DI CHUYỂN
 
 - Khi khiêng, chân nạn nhân đi trước, người khiêng đàng
-sau là người điều khiển việc di chuyển, không được la lối ầm ĩ
+sau là người điều khiển việc di chuyển, không được la lối ầm 1
 nhưng ra lệnh từ từ và rõ ràng: “Chuẩn bị khiêng... khiêng!”.
 Khi nghe hô “Chuẩn bị khiêng”, hai người nắm lấy tay cáng,
 nghe lệnh “khiêng” từ từ đứng lên. (Không bao giò ngồi xổm khi
 nhấc cáng, người đàng trước chân phải co gối 90 độ, chân trái co
-sát gối; người đàng sau chân phải
-co sát gối, chân trái co gối 90 độ). SE, TẤ ‹..‹
+sát gối; người đàng sau chân phải ~
+co sát gối, chân trái co gối 90 độ).
 
-xà ;
+Các khẩu lệnh như tiến,
+ngừng, hạ... phải được truyền
 
-Các khẩu lệnh như tiến, “II ÀÌ/ 4
-ngừng, hạ... phải được truyền So 4 Ứ ¬ SN
-rõ ràng theo phương thức có dự —T 2< Ÿ Ñ À
-lệnh và động lệnh. c2 -: 4
-DO. snvnuioievnoaenooaeễeUi
+rõ ràng theo phương thức có dự
+lệnh và động lệnh.
+
+.à
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 97 -->
 
@@ -3807,43 +3803,43 @@ D. TẢI THƯƠNG BẰNG CÁC PHƯƠNG TIỆN KHÁC
 
 Việc di chuyển nạn nhân ở trong tình trạng trầm trọng là
 điều khẩn thiết, đôi khi chúng ta không thể tìm được những vật
-liệu cân để tạo một cái cáng tải thương cho
-đàng hoàng. Sau đây là một vài cách di tản €i ¬-
-nạn nhân khi không có cáng tải thương. (⁄Z \
+liệu cần để tạo một cái cáng tải thương cho
+đàng hoàng. Sau đây là một vài cách di tản
+nạn nhân khi không có cáng tải thương.
 
-a. Dùng ghế *by%⁄
+a. Dùng ghế
 
-Nếu nạn nhân không bị gẫy xương trầm ìwì n
-trọng, cho nạn nhân ngồi trên ghế dựa. I\
+Nếu nạn nhân không bị gẫy xương trầm
+trọng, cho nạn nhân ngồi trên ghế dựa.
 
-- Một người giữ lưng ghế. / (0 VÀ,
+- Một người giữ lưng ghế.
 
-- Một người nắm hai chân trước của ghế, `—`“——”
+- Một người năm hai chân trước của ghế,
 sát mặt ghế.
 
-b. Dùng tay + lộ °.
+b. Dùng tay
 
-_ Cách 1: một người bê hai chân nạn nhân | @ N5 My ⁄4 `
+Cách 1: một người bê hai chân nạn nhân
+chỗ đầu gối
 
-chỗ đầu gối XU L2 >)
-._ -Mộtngười lòn dưới nách nạn nhân, 2 tay | \\
-nắm lấy nhau ở trước ngực nạn nhân. A¿4®
+- Một người lòn dưới nách nạn nhân, 2 tay
+nắm lấy nhau ở trước ngực nạn nhân.
 
-Cách 2: hai người khiêng đứng cạnh | -
+Cách 2: hai người khiêng đứng cạnh
 nhau, tay phải người này nắm chặt vai trái
-người kia và ngược lại. Còn hai tay kia thì Đ: `
+người kia và ngược lại. Còn hai tay kia thì
 nắm chặt cườm tay của nhau.
 
 - Nạn nhân sẽ ngồi lọt bàn tọa vào giữa bốn cánh tay, dựa
 lưng vào hai tay người khiêng, hai tay nạn nhân choàng qua vai
 hai người khiêng.
 
-=m—..- Ấ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 98 -->
 
 Bòi 19
-NỨT DÂY
+NUT DAY
 1. KHÁI NIỆM
 
 Trong ngày, có ai mà không làm nút ít một lần. Làm nút đòi
@@ -3875,96 +3871,109 @@ tre... được đánh tơi ra rồi bện lại hoặc đập dập thành từ
 
 . Nhiều tao se lại thành dây thừng.
 
-Thùng to hay nhỏ là tùy ở số sợi se lại. Khi mua thừng, ta tìm
+Thừng to hay nhỏ là tùy ở số sợi se lại. Khi mua thừng, ta tìm
 mua loại thừng có 3, 5, 7... sợi. Đừng mua thừng có số sợi chẵn,
 vì thừng chẵn sẽ có một sợi được dùng làm lõi giữa, không cuốn
 chung với các sợi khác nên lực kéo chịu không tốt bằng thừng có
 số sợi lẻ được bện xoắn lại với nhau sẽ chịu lực tốt hơn.
-DO si nvnuioivnoaenooaeễeUi
+
+sà)
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 99 -->
 
 Sử dụng xong phải phơi cho khô và bảo quản nơi thoáng mát,
-không cất giữ khi đây đang ẩm ướt, vì như thế dây đễ bị mục.
+không cất giữ khi dây đang ẩm ướt, vì như thế dây dễ bị mục.
+
 Dây sử dụng sẽ bị hư hao theo thời gian, do vậy, trước khi
 dùng lại, phải thử lại sức chịu của dây cho an toàn.
 2. THỰC HÀNH
-Ở các cấp dưới, bạn đã được học những nút cơ bản và đễ. Là
+
+Ở các cấp dưới, bạn đã được học những nút cơ bản và dễ. Là
 Huynh trưởng, Giáo lý viên bạn sẽ học những nút khó hơn, là
 những nút ghép cây, nút để thoát hiểm, nút cứu hộ, nút trang trí.
+
 a. Nút ghế đơn.
-Công dụng: đưa người từ dưới
-(giếng...) lên. Nút này cột vòng qua 2 C
+
+Công dụng: đưa người từ dưới (
+(giếng...) lên. Nút này cột vòng qua 2
 nách nạn nhân và kéo lên, hoặc đưa từ
+
 trên cao xuống.
 b. Nút ghế kép:
-Có 2 cách, công dụng như nút ghế : :
+Có 2 cách, công dụng như nút ghế ⁄
+
 đơn nhưng chắc chắn và an toàn hơn.
 Nút ghế kép có 2 vòng: một vòng qua
 nách nạn nhân- một vòng qua mông để
 nạn nhân ngồi.
+
 c. Nút gỗ đơn.
-Công dụng như nút thòng lọng W k LẰG
-nhưng không chắc lắm nên ít dùng, KP
-thường chỉ dùng để cột dây cò,tháo dễ | —
-nhưng dây lúc nào cũng phải căng để N À| SÙY =
-nút khỏi tuột. Lo E.... NHI...
-d. Nút gỗ kép: rất chắc chắn, KhBLAZ
-thường được dùng thay cho nút thòng tp “=
-lọng khi kéo gỗ (gọi là nút kéo gỗ) hay : : ƒ....
-thay cho nút thuyền chài khi ráp cây =
-chữ thập và chữ nhân. ...
-ĐT TTTTTUUGNNX -
+
+Công dụng như nút thòng lọng
+nhưng không chắc lắm nên ít dùng,
+
+thường chỉ dùng để cột dây cò, tháo dễ | —2-
+nhưng dây lúc nào cũng phải căng để lới | Ậ -—
+
+nút khỏi tuột. œ
+d. Nút gỗ kép: rất chắc chắn, /— xsma ¬
+
+thường được dùng thay cho nút thòng `.
+
+lọng khi kéo gỗ (gọi là nút kéo gỗ) hay: -.«
+
+thay cho nút thuyền chài khi ráp cây
+chữ thập và chữ nhân. `... T5
 
 <!-- Trang PDF 100 -->
 
-e. Nút ghế anh:
+e. Nút ghế anh: 4 œ © à
+Công dụng như nút ghế kép. Nút:Q©:
 
-Công dụng như nút ghế kép. Nút Q9 ©œo
-này có thể điều chỉnh 2 vòng tùy theo Kạn -
-khổ người.
+này có thể điều chỉnh 2 vòng tùy theo =“.x
+khổ người. `
+`.
 
-£. Nút ghế thợ sơn: LAN
+f£. Nút ghế thợ sơn:
 
 Công dụng dùng để cứu người bị
-nạn; có thể nới vòng to, nhỏ theo khổ | 4 ˆ °
-người, hoặc cho dễ chịu khi thắt bó ®
-vào người. hự:
+nạn; có thể nới vòng to, nhỏ theo khổ
+người, hoặc cho đễ chịu khi thắt bó
+vào người.
 
 g. Nút vấn:
 
-Công dụng cuốn dây cho gọn, hoặc `
-nối 2 đầu gậy. Vấn xong, kéo đầu dây |: Ề .B „
+Công dụng cuốn dây cho gọn, hoặc
+nối 2 đầu gậy. Vấn xong, kéo đầu dây
+a cho đầu dây b tụt vào trong dây vấn.
+Nhớ để chừa đầu dây b lòi ra để khi gỡ
+dây cho đễ.
 
-a cho đầu dây b tụt vào trong dây vấn. l
-Nhớ để chừa đầu dây b lòi ra để khi gỡ bế
-dây cho dễ. ¡
+h. Nút thoát thân:
 
-h. Nút thoát thân: SN VÌ
+Có nhiều kiểu nút thoát thân khác
+nhau, sau đây là hai kiểu an toàn nhất.
+¬
 
-Có nhiều kiểu nút thoát thân khác (E3 tN
-nhau, sau đây là hai kiểu an toàn nhất. Ụ lỦ
+Z
+q `:
+bá Nút hoa
 
-s /^Yí8 sẽ
+SN Carich
 
-s Nút hoa sai
-— SN \ Carich ˆ b la
-sọ ¬.<=¬< ử Ä Đô 2
-——==` ÀNGG ụ) Ìử Đ È
-M/ lb
-Nút hoa dây giày : °
-T^ Z Nút hoa trang trí
-L Ũ P ® « : KL Tỷ cếi E©
-
-x J 5® l \/ |
-
-NÓ s6nvnánooenrsmooneễeri
+SNNNNN SA)
+<<
+—=.nYy
+s `.
+Nút hoa trang trí
 
 <!-- Trang PDF 101 -->
 
 Bòi 20
-MẬT THƯ
 
+MẬT THƯ
 NHỮNG KHÁI NIỆM CƠ BẢN:
 
 1) Mật thư:
@@ -3981,92 +3990,107 @@ phá những bí mật của mật mã được gọi chung là giải mã.
 
 2) Một số từ chuyên môn.
 
-Bản văn gốc (bạch văn}: nội dung cần truyền đạt.
+Bản văn gốc (bạch văn): nội dung cần truyền đạt.
 
 Mã hóa (mật thư): chuyển bạch văn sang dạng mật mã.
 
 Giải mã: chuyển mật mã sang bạch văn.
 
 Chìa khóa: dùng để hướng dẫn cách giải mật thư.
+
 THỰC HÀNH
 
 Mật thư là một trong những loại chuyên môn rất hấp dẫn và
 thú vị. Trong các trò chơi lớn, Huynh Trưởng thường phải dùng
 đến mật thư luôn. Các loại mật thư nhiều vô kể, dưới muôn hình
-thức và bằng những ký hiệu quái đị. Vì thế, sau đây chúng tôi
+thức và bằng những ký hiệu quái dị. Vì thế, sau đây chúng tôi
 giới thiệu với bạn một số loại tiêu biểu để các bạn làm quen, rồi
 sau khi đã nhuần nhuyễn các bạn có thể sáng tác những kiểu
 mới góp vào kho tàng chung. Xin mời bạn theo dõi:
 
-Am... Ấ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 102 -->
 
-1. Viết theo vần morse: :
+1. Viết theo vần morse:
 Đồi núi: cao: (-), thấp: (.), gạch ngang: ngắt.
 Bằng số lẻ và chẳn: số lẻ (.); số chẳn (-), số 0: ngắt.
 Ví dụ: 20137109105050372 8503571093
 2. Viết theo quốc ngữ điện tín
 Chữ không dấu: ngayf mai chungs tooi sex ddi.
-Xen kẽ có dấu: KAIBẾCU NDÀEY CGỮHNIG DkỄ.
+Xen kẽ có dấu: KAIBẼCU NDÀEY CGŨHNIG DkẼ.
 Xen kẽ những chữ nhất định (Ví dụ: Hi Sinh)
 Mỗi chữ thêm vào một vần của khẩu hiệu: hi sinh
-CHHUNGS TIA CSUNGF DIDI VNEEE THRAIJ VHAF
-SIUWAZ SSOANJ CIUOOC] CNHOWI LHOWNS.
-. hưu ý: Tìm bỏ hai tiếng hy sinh trước rồi đọc sau.
+CHHƯUNGS TIA CSUNGE DIDI VNEEE THRAIJ VHAEF
+SIUWAZ SSOANI CIUOOC]J CNHOWI LHOWNS.
+. Lưu ý: Tìm bỏ hai tiếng hy sinh trước rồi đọc sau.
 3. Kiểu Napoleon: (Đã được đơn giản hóa)
 Ví dụ: "Mời bạn tối nay tới dự cuộc vui với chúng tôi - hân
-hoan đón mời - Gấu. MẠIT ƯỰCVH TÂAN .G
+hoan đón mời - Gấu. MẠIT ƯỰCVH TÂAN G
 ỜNNỚ CVỚÚ ÔNNM Ấ
 ITAI UUIN IHĐỜ U
-BỐYD ỘICG HOÓI
+BỐYD ỘICG HOÁÓI
+
 Người nhận sẽ xếp lại theo hàng dọc mà đọc ngang
+
 Đổi khóa: Người gửi và người nhận đều phải có một
 bản mâu tự.
-A BC ằDEEFEGHI j K L..
-1 2 3 4 5 6 7 8 9 10 11 12...
+
+A B CD E EFGHlI J KL...
+
+1 2 3 4 5 6 Z7 8 9 10 11 12...
+
 - Mật thư được gửi đi với một con số làm chìa khóa với ý
 nghĩa: các chữ được viết trệch đi một khoảng bằng con số đó.
+
 Ví dụ: Với chìa khóa 3 (chữ C)
+
 . Thay vì viết A sẽ viết C
-B............D
-DO _sốnvnovivivnoranmoaocii
 
 <!-- Trang PDF 103 -->
 
-Chẳng hạn: “Ta ca” sẽ viết “VC EC”
+Chắng hạn: “Ta ca” sẽ viết “VC_ EC”
 “Cho anh” sẽ viết “EKQ CPK”
+
 - Người nhận sẽ xếp một bản mẫu tự với các số tiếp theo của
 khóa. Trường hợp trên (khóa 3) sẽ có:
-ABCDEEGH..
-34 56 780910.....
+
+ABCDEFEFGRH...
+
+34 56 789110......
+
 Sau đó đối chiếu hai bản mẫu tự với số làm liên lạc sẽ
 có chữ đúng:
-Ví dụ: EKQ CPK
+
+Ví dụ: EKO CPK
+
 E trên bảng I mang số 5, so sang bảng II, số 5 là chữ C, tuy
 mất công một chút nhưng kiểu này có vẻ trí thức lắm.
-". Để trò chơi thêm hào hứng, người ta không cho chìa khóa
+
+> Để trò chơi thêm hào hứng, người ta không cho chìa khóa
+
 bằng số nữa, nhưng bằng một chữ ám hiệu nào đó.
-Ví dụ đầu mật thư sẽ đề: “Cần thơ ngày...” có nghĩa là mật
-thư đánh bằng chìa khóa C(3).
+
+Ví dụ đầu mật thư sẽ đề: “Cần thơ ngày...“ có nghĩa là mật
+thư đánh băng chìa khóa C(3).
+
 4. Vẽ hình
+
 Hình chấm góc
+
 Vị trí những chữ hình dung bằng những đường thẳng ghép
 lại kèm theo một chấm (.) để chỉ chữ bên phải, không chấm hình
 thang chấm góc bên trái.
-AB CD EF ` ST, >Th - Vĩ -
-GHI KL UV%XWX 'NG-NH>< CH-PH
-MNoPqR “` _ KH
+
+AB CD EF ` ST „ NN | Th -VÌ |
+GH IJ KL UV%XXWX 'NG-NH><CH-PH
+MxoPoR “` L KH `
+
 Hình thang chấm góc Hình thay cho số
-AIBIC L \K/L STÌU ⁄ ý|‡
-D.Đ.E MÌÀN O V/X\Y 9à 2]3
-FIGIH P/Q\H
-7|5 Z
-Am... Ẩ
 
 <!-- Trang PDF 104 -->
 
-VAO SA MẠC
+VÀO SA MẠC
 
 Sa mạc hay hoang địa thường được biết tới như những nơi
 cằn côi, khí hậu khắc nghiệt, thiếu nước uống, không bóng mát
@@ -4101,7 +4125,7 @@ không sống nguyên bởi bánh, từ đó nhận ra Chúa chính là chỗ
 dựa duy nhất mà con người có thể có, nếu họ muốn tồn tại và
 được cứu.
 
-DO sốnvnovivivnoranmoosocii
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 105 -->
 
@@ -4113,7 +4137,7 @@ với con người. Thiên Chúa không muốn dân Ngài ở mãi trong
 sa mạc, nhưng muốn họ phải vượt qua sa mạc để vào đất hứa.
 
 Khởi đầu sứ vụ, Chúa Giêsu đã được Thiên Thần đưa vào sa
-mạc để chịu cám đỗ. Ba chước cám đỗ nổi tiếng Chúa Giêsu đã
+mạc để chịu cám dỗ. Ba chước cám dỗ nổi tiếng Chúa Giêsu đã
 trải qua mà thánh Luca kể lại (Lc 4,1-4) cho thấy không khác gì
 với dân Israel xưa, nhưng Ngài đã thắng tất cả: Ngài đã trọng Lời
 Chúa hơn cơm bánh, chuộng lòng trông cậy hơn phép lạ nhiệm
@@ -4126,20 +4150,20 @@ thành dân đích thực của Ngài.
 
 Hiểu “sa mạc” là nơi, là tình trạng “trung chuyển” cần thiết
 con người phải vượt qua, con người phải đối mặt với thử thách,
-chấp nhận để cho Chúa dạy đỗ, thanh luyện để bước vào đời tự
+chấp nhận để cho Chúa dạy dõ, thanh luyện để bước vào đời tự
 do của con cái trong đất hứa; Giáo Hội tự nhận là Giáo hội đang
 lữ hành, mà chúng ta là thành phần, ý thức mình đang trải qua
-sa mạc, đang được Chúa Giêsu chăm sóc, đạy đỗ, thanh luyện
+sa mạc, đang được Chúa Giêsu chăm sóc, dạy dỗ, thanh luyện
 trên đường tiến về đất hứa. Điều giống với Israel xưa là con cái
 Giáo hội vẫn còn sa ngã, thất trung, phản nghịch, dù có điều
 khác là Giáo hội ngày nay không ăn mana hay hư nát nhưng
 được nuôi dưỡng bằng Bánh trường sinh và Lời Hằng Sống của
 Thiên Chúa là chính Chúa Giêsu; không chỉ thanh tẩy bằng nước
-nhưng được thanh tẩy bằng Thánh Thần để trở thành đân mới,
+nhưng được thanh tẩy bằng Thánh Thần để trở thành dân mới,
 sống trong niềm tin đang khi tiến về đất hứa vĩnh cửu vào ngày
-Chúa Kitô đến lại trong vinh quang, chấm dút thế lực của satan.
+Chúa Kitô đến lại trong vinh quang, chấm dứt thế lực của satan.
 
-y y
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 106 -->
 
@@ -4156,9 +4180,10 @@ như một phương thế huấn luyện thành viên các cấp của mình.
 
 Huynh trưởng Thiếu Nhi Thánh Thể hay ai đó đã chọn thiếu
 nhi làm đối tượng phục vụ của mình cũng phải chấp nhận “vào
-sa mạc” để tìm gặp Chúa, để được Chúa dạy đỗ, dẫn đắt, nuôi
+sa mạc” để tìm gặp Chúa, để được Chúa dạy dỗ, dẫn dắt, nuôi
 dưỡng trong bầu khí thánh thiêng, học với tỉnh thần vâng phục,
 để rồi được Chúa sai đi
+
 1.SA MẠC HUẤN LUYỆN LÀ GÌ?
 
 Huấn luyện Thiếu nhi nên những con người kiện toàn và
@@ -4177,7 +4202,8 @@ quả của Phong trào Thiếu nhi Thánh Thể.
 
 Có thể nói nôm na Sa mạc Huấn luyện là một cuộc cắm
 trại được tổ chức giữa thiên nhiên với mục đích đưa sa mạc
-DO _sônvnovivivnoranmooeocii
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 107 -->
 
@@ -4197,10 +4223,11 @@ chức: Có những Sa mạc ngắn ngày (ví dụ: 2 ngày, 1 đêm; hoặc m�
 cuối tuần, từ chiều thứ 6 đến chiều Chúa nhật), thường dùng để
 huấn luyện Thiếu nhi, Nghĩa sĩ, Đội trưởng, Dự trưởng, Huynh
 trưởng Cấp 1; Có những Sa mạc dài ngày hoặc nhiều đợt (ví
-dụ: 4-5 ngày, hoặc 1 tuần lễ, thường được tổ chức vào kỳ hè, để
+dụ: 4-5 ngày, hoặc 1 tưần lễ, thường được tổ chức vào kỳ hè, để
 huấn luyện Huynh trưởng Cấp 2, 3... Cũng có những cuộc trại
 một ngày, thường được gọi là Xuất du, dành cho các em Ấu nhị,
 Thiếu nhi nhằm mục đích sinh hoạt vui chơi, du khảo, giao lưu...
+
 2. KHUNG CẢNH SA MẠC
 
 Sa mạc được tổ chức giữa khung cảnh thiên nhiên. Núi rừng,
@@ -4216,11 +4243,11 @@ Vào sa mạc của Thiếu Nhi Thánh Thể không phải một buổi
 họp bạn, giải trí vui nhộn; hay lửa trại thân hữu, cũng không
 phải một cuộc hành xác; nhưng là một trại huấn luyện trong đó
 
-Am... Ẩ
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 108 -->
 
-cầu nguyện, hy sinh, học tập và vưi chơi theo sự phối hợp hài
+cầu nguyện, hy sinh, học tập và vui chơi theo sự phối hợp hài
 hòa giữa tinh thần sa mạc và quy luật tâm lý giáo dục. Như vậy,
 vào sa mạc, các sa mạc sinh phải mặc lấy tâm tình của dân Do
 thái xưa: phó thác, cậy trông, tin tưởng vào sự dẫn dắt, chở che
@@ -4228,7 +4255,7 @@ của Thiên Chúa, thông qua sự hướng dẫn của các Thủ lãnh. Như
 Môsen được diện kiến Giavê nơi bụi gai cháy bùng trong hoang
 địa, Sa mạc là nơi sa mạc sinh gặp gỡ Thiên Chúa để được chiêm
 ngắm, trò chuyện, và lắng nghe Người. Sa mạc cũng là nơi gặp
-gỡ anh chị em, bạn bè cùng lý tưởng để chung sống, học hỏi, trao
+øỡ anh chị em, bạn bè cùng lý tưởng để chung sống, học hỏi, trao
 đổi kinh nghiệm và giúp nhau thăng tiến.
 
 3. TỔ CHỨC SA MẠC HUẤN LUYỆN.
@@ -4247,7 +4274,7 @@ chung tại sa mạc.
 Sau đây là một số chỉ dẫn đại cương cho việc tổ chức một sa
 mạc mặc dù vẫn còn là lý thuyết. Dần dà kinh nghiệm mới chỉ
 cho các bạn những “chiêu” thực hành. Đó là vấn đề của thời gian
-và tùy thuộc vào sự đấn thân kiên trì của mỗi người.
+và tùy thuộc vào sự dấn thân kiên trì của mỗi người.
 
 Trước hết, Liên Đoàn sẽ ra Thông báo chung về thời gian
 tổ chức Sa mạc đồng thời bổ nhiệm Tuyên úy Sa mạc, Sa mạc
@@ -4255,11 +4282,14 @@ Trưởng và Sa mạc Phó (Khi huấn luyện nhiều Ngành trong cùng
 một Sa mạc, mỗi Ngành có một Sa mạc Phó)
 
 a. Quý Cha Tuyên Úy Sa mạc, Sa mạc Trưởng và Sa
-mạc Phó hội ý đề:
+mạc Phó hội ý để:
 
 - Ra Thông Báo gửi đến các Đoàn, Hiệp đoàn về chi tiết Sa
 mạc như: Thời gian và địa điểm (tổ chức đọt 1, đợt 2, đợt 3...);
-DO _số vu vbvuovvendoaoễeUi
+
+HẠ
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 109 -->
 
@@ -4295,14 +4325,16 @@ tiểu ban điều động
 (Bản Phân nhiệm Điều hành trong Sa mạc Huấn luyện HT
 đã được phổ biến; và đối với Sa mạc Huấn luyện cấp I tại các
 Hiệp đoàn, xin xem trong SỔ TAY HUẤN LUYỆN HUYNH
-TRƯỞNG CẤP ]).
+TRƯỞNG CẤP J).
 
 b. Chuẩn bị Chương trình: Chương trình Sa mạc phải được
 ban Điều hành xây dựng cách chu đáo, kỹ càng, bố trí thời gian
 biểu hợp lý, sao cho đạt được mục đích của Sa mạc, tránh lãng
 phí thời gian, gây nhàm chán hoặc căng thẳng nơi sa mạc sinh.
 
-Am...
+@s
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 110 -->
 
@@ -4316,13 +4348,13 @@ càng. Nội dung bài khóa phải được trình Sa mạc trưởng trước
 khi bắt đầu Sa mạc.
 
 Ngoài các bài khóa (đối với Sa mạc Huấn luyện) hoặc các nội
-dung chính được xây dựng theo mục đích của Sa mạc, chương
+dung chính được xây dựng theo mục đích của 5a mạc, chương
 trình chung của Sa mạc thường bao gồm những phần cơ bản sau:
 
 . Khai mạc (chào cờ, câu chuyện dưới cờ, để khai mạc Sa mạc
 và bắt đầu mỗi ngày sinh hoạt)
 
-. Bế mạc (đúc kết, chào cờ)
+. Bế mạc (đúc kết, chào cò)
 
 . Lãnh nhận Lời Chúa
 
@@ -4330,7 +4362,7 @@ và bắt đầu mỗi ngày sinh hoạt)
 
 . Giờ Thánh (Chầu Thánh Thể)
 
-. Các giò thiêng liêng chung và riêng (viếng Thánh Thể, sưởi
+. Các giờ thiêng liêng chung và riêng (viếng Thánh Thể, sưởi
 Thánh Thể, canh thức, lần hạt, xưng tội...)
 
 . Lửa thiêng Thánh Thể (lửa trại)
@@ -4345,7 +4377,7 @@ Ban Điều hành sa mạc mời các Trưởng tham gia các tiểu ban
 phù hợp với năng lực, chuyên môn và phân công phân nhiệm
 rõ ràng các công tác.
 
-DO êẽẼŸẽẼẽẼnêno.
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 111 -->
 
@@ -4354,21 +4386,21 @@ mà ban Điều hành cần quan tâm đặc biệt. Vì thế, việc lựa ch�
 các Huấn luyện đứng khóa phải được Sa mạc trưởng, Sa mạc
 phó cân nhắc kỹ lưỡng.
 
-Sau khi phân công phân nhiệm, Sa mạc trưởng, Sa mạc phó
+Sau khi phân công phân nhiệm, 5a mạc trưởng, Sa mạc phó
 theo dõi việc chuẩn bị Sa mạc thông qua các Trưởng ban và hỗ
 trợ các Ban kịp thời nếu cần. Phải có các cuộc họp giữa Sa mạc
 trưởng, Sa mạc phó, Tuyên úy, Trợ úy và các Trưởng ban để
 chuẩn bị xa và gần cho Sa mạc.
 
-đd. Công tác điều hành: Khi chương trình đã được xây dựng
+d. Công tác điều hành: Khi chương trình đã được xây dựng
 hợp lý và công tác chuẩn bị trước Sa mạc được thực hiện một
 cách chu đáo, thì việc điều hành Sa mạc sẽ dễ dàng và hiệu quả.
 
 * Sa mạc Trưởng là người có trách nhiệm và quyền hạn cao
 nhất trong Sa mạc, là người điều phối chung toàn bộ chương
 trình Sa mạc, với sự trợ giúp của Tuyên Úy Sa Mạc, Sa mạc Phó
-và các Tiểu ban, cùng với sự nâng đỡ tỉnh thần của các Tuyên úy
-và Trợ úy. Sa mạc trưởng quan tâm đến bầu khí tinh thần chung
+và các Tiểu ban, cùng với sự nâng đỡ tinh thần của các Tuyên úy
+và Trợ úy. Sa mạc trưởng quan tâm đến bầu khí tỉnh thần chung
 của Sa mạc, lo liệu sao cho Sa mạc đạt được mục tiêu đã đề ra,
 và khi đúng đường lối của Phong trào.
 
@@ -4380,19 +4412,19 @@ nhàng, phối hợp ăn ý.
 * Trưởng trực: Trong một Sa mạc dài ngày, các thành viên của
 Tiểu ban Trực nhật, Kỷ luật, Vệ sinh, Thi đua thay phiên nhau
 giữ vai trò này. Trưởng trực là người trực tiếp điều hành mọi
-sinh hoạt Sa mạc theo đúng chương trình và thực hiện các chỉ
-thị của Sa mạc trưởng, Sa mạc phó. Trưởng trực lo liệu sao cho
+sinh hoạt 5a mạc theo đúng chương trình và thực hiện các chỉ
+thị của Sa mạc trưởng, 5a mạc phó. Trưởng trực lo liệu sao cho
 mọi sinh hoạt diễn ra đúng giờ giấc, đúng nơi chốn, đúng cách
 thức (nhất là đối với các Nghi thức trong Sa mạc và nghiêm tập).
 
-TT mưuurbummrarmmsnaciei._ ,EẾU
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 112 -->
 
 Trưởng trực bảo đảm các quy định về kỷ luật, trật tự, vệ sinh
 trong Sa mạc được tuân thủ nghiêm túc.
 
-*# Trưởng trong các Tiểu ban: Theo phần vụ của mình và
+* Trưởng trong các Tiểu ban: Theo phần vụ của mình và
 chương trình Sa mạc, tiến hành nhiệm vụ được phân công dưới
 sự chỉ đạo của Trưởng ban và của Ban Điều hành.
 
@@ -4406,34 +4438,20 @@ tổ chức việc phong nhậm, thăng cấp, tuyên hứa, cấp chứng chỉ
 
 Các Tiểu ban lo liệu để hoàn thành các công tác thuộc trách
 nhiệm của Ban mình đến nơi, đến chốn, giải quyết các vấn đề
-tồn đọng. Các Trưởng ban Hành chánh, Quản lý gửi báo cáo về
+tôn đọng. Các Trưởng ban Hành chánh, Quản lý gửi báo cáo về
 tình hình sổ sách, tài chánh cho Sa mạc Trưởng.
 
 Ban Điều hành và các Huấn luyện viên nên có cuộc họp hậu
+
 Sa mạc để đúc kết, rút kinh nghiệm.
-
-F ....
-MNLTI LL
-Ph. 4á : "` lJ 1S
-~= - 7 ` - \
-
-VƑ~ ý ¬ = “` `
-
-*À % \ í / bả s.
-
-4 %e<> " ca:
-) = ¬
-| 2014 "T1
-
-VN sõnvnoenoenonnmooe
 
 <!-- Trang PDF 113 -->
 
 LANH NHẠN LƠI CHUA
 
 Lãnh Nhận Lời Chúa khác với học hỏi lời Chúa, hay chia sẻ
-lòi Chúa. Lãnh Nhận Lời Chúa là cách áp dụng Lời Chúa vào
-đời sống qua việc nghe, hiểu, suy gâm, cảm nhận Lời Chúa và
+lời Chúa. Lãnh Nhận Lời Chúa là cách áp dụng Lời Chúa vào
+đời sống qua việc nghe, hiểu, suy gẫm, cảm nhận Lời Chúa và
 chia sẻ cho nhau những suy nghĩ, cảm nhận mình có được với
 lời Chúa. Để rồi mỗi người sẽ rút ra và tìm cách đáp trả tiếng
 Chúa trong hoàn cảnh riêng của mình. Nhờ nói lên những cảm
@@ -4444,7 +4462,7 @@ họp, các cuộc họp bạn. Theo truyền thống Thiếu Nhi Thánh Thể,
 trong Sa Mạc Huấn Luyện việc Lãnh Nhận Lời Chúa thường được
 thực hiện trước bữa cơm trưa, với mục đích nhắc nhở chúng ta
 rằng: “Người ta không chỉ sống nhờ cơm bánh, nhưng còn nhờ
-mọi lời miệng Thiên Chúa phán ra” (Mt 44).
+mọi lời miệng Thiên Chúa phán ra” (Mt 4,4).
 
 Tiến trình như sau:
 
@@ -4462,16 +4480,18 @@ người. Sau đó, Đội trưởng mời mọi người chia sẻ:
 tôi được đánh động về...
 
 + Lời Chúa hôm nay khiến tôi nhớ lại biến cố.... Chúa hiện
-diện trong quá khứ đời tôi.
+điện trong quá khứ đời tôi.
 
-+ Tôi phải làm gì để đáp trả tiếng Chúa .v.v...
++ Tôi phải làm gì để đáp trả tiếng Chúa.v.v...
 
 (Không buộc theo đúng 3 mục này. Cứ để cho Lời Chúa
 tác động)
 
 - Cảm tạ Chúa (bằng lời nguyện, lời kinh, hoặc bài hát chung).
 
-Am... m
+án
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 114 -->
 
@@ -4509,518 +4529,733 @@ Gợi ý:
 
 - Cám ơn, ca ngợi Chúa...
 
-A ì }=
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 115 -->
 
-^~“ ^ `
-THIEU NHI TAN HANH CA
-4=. GB N. ˆLƯOIAEEBSn Nam NnWwzmkbNWớử: NnnNẵẳỗẳibiớm ẵGGẲẴGẶGG:GGHhẰăã=nsänmaE-N-an
+THIẾU NHI TÂN HÀNH CA
+
+# — 5=——
+LƒJ 9)% | | F— =smngi | | | |
+. x J—_————= | |! | Ị | | | | r2 |
+IR] | _— 1 | | | J | PPi ø Ă — |
+LẠ Í Í Ỉ PPI _— — à„“ê huuế? _—i |
+ø ø lLưá L4 Ï
 Thiếu nhi Việt Nam đứng lên trong giai đoạn mới.
-Thiếu nhỉ Việt Nam quyết tâm trong giai đoạn mới.
-NV ổôð/ ẻ8ổpg 7 | Í II p KT. Tố 8 ẽ gøœ | TỰ Ì
-—=—_= “SỰ „
+Thiếu nhi Việt Nam quyết tâm trong giai đoạn mới.
+Ad —
+J1? >> | |
+(——®—® e ' ' s.—g ị | ị
+x§ IEi IE) II PPi PPị = ø- PP Ị
+7U = ° ° —==-
 Theo tiếng Giáo Hội và tiếng quê hương kêu mời.
-Thánh hóa môi trường rèn những khả năng phi thường
-CC ————s' ———  —._ -.  — .ẶŸ 7Ÿ _
-`
+T Thánh hóa môi trường rèn những khả năng phi thường
+Pu K—s ——— | † | —— 2
+® Đ——— =ss mi ị hi j Ta
+e) =. z ” e. ø e = ø †
 Được trang bị dũng mạnh bằng tỉnh thần mới
 Bằng nguyện cầu hy sinh và một bầu khí mới
-h —
-===--
+0# |
+ý ĩ† >> - | | | _——. |
+) ÿỸ ————==—=
+P,— ø sTJ..
 Tuổi trẻ Việt Nam hăng hái xây thế hệ ngày mai.
-Tuổi trẻ Việt Nam đem Chúa cho giới trẻ mọi nơi.
-=8
-f_— )ạt&,——— | TT Ịýy |— | —— | | T | | [ † œ@°®—— |
-Nà e2
+ã„ữ Tuổi trẻ Việt Nam đem Chúa cho giới trẻ mọi nơi.
+“1 | b | kK#—] s Iu§
+Fav „Mi mi ñ Ị 7 e PP | IAW/ | e L}
+== | Ằø@° w FZÌ 7 Ă | r
+e) ø >ế%— 2
 Cùng đi hỡi các Thiếu Nhi! Cùng đi với
-0#
-§ EEEE
+0ð #
+#—®—z—kEa =."= l„= lš mm mare e =
+La | Ƒ l4 lai j= | r | | | =6
+hư | | | J7 l: Mi M | |
+P \ | | F | l Ị
 Chúa Ki - tô. Nguồn sống Thánh Thể chan hòa.
-====-==-=--=
-LS_ —__ j7 rx CC, CC |; |, ở#ð |, 6@ «6  &œ
-ĐC —h  =—.... ẽ. ae... ha... .nằŸẰễ=—-
-Là lý tưởng của người Thiếu Nhỉ hôm nay.
-SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1 “2 5
+0# r2 À
+'M¿i | IàY | | |
+P e ị ø—=—z = Pi
+7 | | Ằ@° SxcÍ —2 =
+e) r ẻ Ỉ xá
+Là lý tưởng của người Thiếu Nhi hôm nay.
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 116 -->
 
-^ z?
 CHIẾN CON (TUỔI THƠ CA)
-Vũ Nguyên Linh
-E=E—=
-®—=Z—°-F-.—————„z—s——”——
-Em là tuổithd một đời trong trắng Chắp cánh Thiên
-h
-<,==—————>š_=--_-—————=-_--ẼẺ_-\_\N
-Thần vui hát tung tăng. Vâng lời mẹ cha, yêu
-h
-=E=======
-S.E== =—=.— ==.=
-bạn, thương trưởng Giống Chúa Hài Đổng rạng rõ Phong
-==
-`  ——C — _—# —_-_-_——nEEẼEẼẼ==ễẽẼễẼễẽềằẳŠẽ>
-trào. Là tuổi thơ luôn sống đơn sơ nụ cười
-(—?—a ”.r.  . YÝY m8 8 ẨY "q ———z——s——————_'
-@—.s_.s= 88“ #8 g ø 2 ¿ g |
-tươi luôn nở trên môi. Chiếc khăn hổng ý nghĩa đời em.
-AU NHI CA
-ô Lan —
-ND-'Ă——®————————g g8 —— 8 ——— 8đ ——T đ — đ—— j7 |
-Như những nụ hoa xuân xinh, em Ấu nhỉ luôn hiển hòa,
-=======-
-CÐ——____——__—g _€  đ_— đc, ø 7 đ
+
+Ví Nguyên Linh
+À Á À
+
+
+cP— —— n=)—
+_&®—#À —= | l †
+D “ $...sXẫằẦ «e:
+Em là tuổitnơ một đời tong trắng Chắp cánh Thiên
+Ị ị † k
+(SP. l-á. 3 PˆrU k K K † s
+Ì | = = J1) —= ` I | k„-‹ổ
+Ð k | °ss. *
+Thần vui hát tung tăng. Vâng lờ mẹ cha, yêu
+A n Ị À À À Ị n
+ý Ị] | | IN IàY IN | |
+®——< 2—.g—.g 8ø À —z °
+se. -
+bạn, thương trưởng Giống húa Hài Đồng rạng rõ Phong
+A À À
+VỊ lÍ R IàY J} - I———= |
+“` b] N ° | =ể | |
+ệc ""“—=—————-
+trào. Là tuổ thơ luôn sống đơn sơ nụ cười
+
+] | | | | - | | | Ị Ị Ñ
+$ ————===—==l
+tươi luôn nở trên môi. Chiếc khăn hồng ý nghĩa đời em
+ẤU NHI CA
+0 — T—]† † T BS | † T—- ñ |
+Á$$É =<sS——Z=—==—=*== +
+e) \ró =n x v
+
+Như những nụ hoa xuân xinh, em Âu nhi luôn hiển hòa,
+ñ '
+
+—— T Í Í Í N | l l † ¡Í |
+
+:——_— CO z=—=—=-ÈL ——>—-
+`8 s#.. 8S
+
 luôn vui cười tươi như hoa. Đời em nguyện luôn
-F)
-®———————=°—=_r_
+
+Ị |
+
+F “—==——__
+e) † † _—— —
+
 chăm ngoan, noi theo gương Chúa Hài Đổng, em yêu đời mến
-ŒB—#—#_—_—e#_—_Ÿ "———#_— | k—*_ |
+
+— | — | n
+lí PPỊ PPỊ }] PP F2 PP lÍ ˆ,, |, e© |
+= — Ì s = —< |] | _—_1
+v e †
 mọi người và sống mãi tuổi ngây thơ.
-b \ SỔ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 117 -->
 
 THIẾU NHI CA
-SÊm THỂU HH áp mắC TÁM An TỪ vớ
-: — = bưổi rạng đồng đấn mang ngin hd ấm. Em
-tr, nụ rH trấn môi xố mm màn u HH. Em
-Thu nhỉ đi, wn đập nhứư hơa hướng đưng, tưi
-Thu HhÍ d mm là chứa í Phúc Ẩm, già
-: du nhữư hơi gũ mũn đưn văn vú dđấn mön người.
-khổ, nguy khú chế nao, vu mang Phúa dấn chư người.
-DAN THAN CA
-. Lê Bít Hing
-l.xn dẩn tin ru mm dưng = g
-2.Va|  sất vả ẩn côn đường Chữa mũi.
-F J.Mm bước nhanh trên con đường chúng minh.
-Xn m& cha cho con ngữ1é tình thương.
-Ta dấn tin cho cuộc đãi — đổi mới.
-: Ta có nhu äš không còn lễ loi.
-ề Mang trong lm nìh dòng T, kiên cường.
-Mang trên vi mình: nặng ginh yêu thương.
-Khăng = ” ñ lắm ùn bước anh am.
-Ta VNẸ BưỚớ KHÔng để lông Vấn vương  Dấn
-Ta dấn bước thứ ÿự thâm Lá tuy.
-Ƒ Tạ vững bước trọng niềm tn oi
-= xửy ciỐc Dấn tần ~ E: vfm 1H. Dấn
-E để phục = Diến = lâm mhứng nhân
-“
+
++ T T mi
+s lị JJ
+
+1Em Thu nhỉ d, như n ta nn h
+
+# Em Thu nhỉ đ, mắt L.a tím vĩ he
+
+
+hỗn, ra Bi lạng đồng đến mang ngưn hd ấm. Em
+trời mãi
+=
+
+nụ pười trần xa im màn ln HH Em
+z ——— L—
+† †——] —= = m==i =: =
+Thu nhÌ 4, wn đập như hơa hưởng đựng, tư
+Thấu Nh dd mn là chia Phúc Ẩm, gix
+T '—=: ¬ T | N ^HHI I 1 =
++? + † = = # # 1. † +L
+
+đu như hữ gủ mãn đưna yên vú dấn muön người.
+khổ, nguy khú chẽ nao, vu mang Phúa dấn chủ người.
+
+” ấu
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 118 -->
 
-Vui ca lên Nghĩa Sĩ đời đẩy diễm phúc Hồn thanh
-—======-=-=-=----=
-#S?® —s—=—*_—s—<e—ẽ—-—==
-====-===_.._--.-s sẽ —._
+NGHĨA SĨCA
 
-xuân say niểm lý tưởng cao xa Vì Nghĩa ra đi là đi chỉnh
-0 =
-====-_--..--
-“J.====:.—======—=_=-.—-
+$ ị ị ø—: _: E: E e
+Vưi ca lên Nghĩa Sĩ đời đẩy diễm phúc Hồn thanh
+A N l====Ì F I n
+W—T] _ IàY E E =: s- Ầ ———=—
+D = g8
+xuân say niềm lý tưởng cao xa Vì Nghĩa ra đi là đi chỉnh
+ñ —Z Ị h
+JJ—T ==: l5 = Í T Í FƯƯÈẺc
 phục, đường xa bóng Chúa đang chờ đợi ta Một đời
-f5 °—“—————=ễễ=ễ
-5= ——_=ễẽẻ__.._.
-trẻ trung thành nổng hậu sức thiêng, hùng
-E=—====—=—=
-S=—== —x._——_DDnz_—-=-___D›
-dũng, trong sạch, mạnh mẽ đức tin. Tình bằng
-®——————;s—_—z——————-=—
-ỳ =—==
+== & F ⁄
+—“ằ-...—
+trẻ — trung thành nồng hậu sức thiêng, hùng
+A Ị h
+W_—] | ' = Ị 3, =
+P ø:) † } = }
+Ko) c S: hi.— ø: ø—
+dũng trong sạch, mạnh mẽ đức tin. Tình bằng
+A À
+_——£' = ị =—z° l:
+L⁄4 Ì l„é e
+====#®—z—z—= =—=+—x—=—=
 hữu trung thành một dạ vững kiên, tôn quý trách
-@-—T—E®#— se —z2——\`_—T—==—g j :
+0 T † | | T n |
+E====—-.-.--...=
+s s | «Ồ -= ẻ<S -
 nhiệm, sống gương hy sinh. Nghĩa sĩ Việt Nam sẵn sàng hùng
-=====..-...-=
-@œ-=z—*g——z—zs—s———;
+#—T—] R — | T † † À | =
+p †.. TN † † + † I 3# ¿ c °
+DJ == -
 tráng, trong sạch, hăng hái và quyết tiến bước Lửa thần nung
-6 —®—>—z———>_
+0 ị
+==—==—=: ¬. —...n=
+= ị e° g g "===—==
 náu tâm can không ngừng mầm thiêng ta gieo khắp nơi xa
-_——————==
-=“====—-_--=
-gẩn. Lý tưởng siêu nhiên thành tâm yêu mến, danh Cha cả
-======-
-6® —®—>z—sz——”;——————
-sáng Nước 0ha trị đến. Noi gương nhiệt thành của Thánh Phao
-====-==—=-=_-=--.—
-==z===_====ễễšäs=ễ=šẽš:-=j
+h) h Ị
+Xã: T † † R
+..Ằ~ẽ....ẽs —
+gần. Lý tưởng siêu nhiên thành tâm yêu mến, danh Cha cả
+s ¬...nnnĩẳna ren +
+PP —*_—s— — x—*—z
+e) | | I z.. e ø |
+sáng Nước ha trị đến. Noi gương nhiệt thành của Thánh Phao
+0 | † | T
+=. s”———,
+®) ° „ k e -
+
 Lô, xông pha lên đường làm chứng Phúc Âm.
-bè \ SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
+
+3% SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 119 -->
 
-^ `
-HIẸP HANH CA l
-° Dom Vũ Quang Minh
-=========
-c®>—©4t*“—"_—z_—><#*._
+HIỆP HÀNH CA - |
+° Dom Ví Quang Minh
+——— T FƯ
 
-Dưới bóng cờ nêu gương người Hiệp Sĩ trung kiên Vì yêu
-==._- =
--—_—*"-»>——_—_-=-ằẶGE=.-
+” ”}—=g——mx—8—z—x 8S
+nêu gương người Hiệp Sĩ trung kiên. Vì yêu
 
-Chúa ta nguyện dấn thân. Mang đức tin chiếu
+:
 
-dọi vào đỉnh - trời Mang mến yêu thắm gội vào lòng
-—===
-8 —============
+$I||
 
+Dưới bóng c
+lï
+
+le'
+
+P | |
+
+n thân. Mang đức tin chiếu
+—=== ị ị ® se s$
+dọi vào đỉnh trời Mang mến yêu thắm gội vào lòng
+
+| e
+Chúa ta nguyện
+
+@*x>
+
+X>©ÂẦ
+
+=Ễ
+gi)lJ| S
+
+9
+9
+6
+
+tì
+tlind
+
+† T
+
+† | lnữg Iat Ầ ¬ |
+
+E man —— 4
 người Người hiệp sĩ sống gương anh hào.
-/T====—_ _-.==——-—-_ _
-=======__.-._
-==
 
-Là Hiệp Sĩ cố gắng chiến đấu, cho nhà đức
-lạ) ¬-‹ ———=
-—“““ ...=..
-SJ——T_—————_———————TL_ |, _———_
 
-== === K=
+ma = —
+Là Hệp Sĩ cố gắng chiến đâu, cho nhà đức
+
+] e-
+
 
 tin nêu gương cao trung, ta nguyện hiến thân cho Giáo
+1 |
 
-Hội trường sinh. Là Hiệp Sĩ cố gắng chiến
-ñ F1 —
- >z————_;- _—==—=-=_~——
-'=====
+mm —=—=——=—=————-
 
-=——_= _—-= _—= =—=
+ội trường sinh. Là Hiệp Sĩ cố gắng chiến
+
+0 F7 caangSf
+
+TA.: nà m— 7 = z—=
 
 đấu, đem nguồn ủi an đi tô non sông, công bình khắp
-VÔ |; FEZEZ7Ô ).j....-.. “mm. -
+
+S====_: Ị › _- ị
+
+¬
 
 nơi cho nước Việt trường tổn. Dưới bóng cờ noi
-_———=E——===
-— — 6=. —
 
-S® —»——== —_ —_
+| _——=e | |
+
+.—e ”—
+.—. “2 |
+
 gương Mẹ Ma -ri a, và các Thánh Tử
 
-f) _—
+“.
+im mmww
 
-=—==--
+Đạo nước Nam. ho giáo dân sống đạo nhiệt
 
-=——=E——=
-Đạo nước Nam. Cho giáo dân sống đạo nhiệt
+> S®@%x> S©
 
-thành ho Quốc dân thái bình và thịnh
+ø—
 
-ñ
+l ®E
+II
+II
+rR
 
-` ==“.--==nnnnai—===—=— == —=_ n ==.=mm==mn=——= mm
-VƯỢn. Người Hiệp Sĩ xứng danh anh hùng.
+IIIÌ
+NỈ)
 
-SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1 áo
+h
+Ị
+Ị
+P“H
+œ
+
+®%%3*> ®É
+
+T_1
+
+^\
+lLìn 4
+
+®@%5%> el
+
+†
+II
+"II
+II)
+
+=
+e»
+=
+=
+LP)
+Eạ
+S
+2)
+=
+¬
+S
+=
+ĐH
+=
+Eq
+"liêl| m II
+=
+=a
+==
+s
+Eq
+=5 +
+=
+
+TaÌ
+-Š
+e)
+A
+-&
+e)
 
 <!-- Trang PDF 120 -->
 
-` ^ ^ »¬
-LƠỚI NGUYEN TÔNG ĐÔ
+LỜI NGUYỆN TÔNG ĐỒ
+
 bình ca
+===== +—==_—mx —ẤẰ
+` — e | |.ˆ
 Lạy Chúa, Chúa đã gọi
-?———k——*——c————————————~—
-==
->`—_ _ n.._-nr.e.-.=.-.ẻectsceỐ
-con giúp việc Tông Đổ của Chúa Xin giúp con
-=======-_- -
-ŒẰ———-+————#®ẻz—
-—— ‹
+b IRI h À h R h † h J lÍ lÍ
+~ ø ÿ¿ ¬ } IŸ IB] ¬ } mị ø =
+v e ° =
+
+con giúp việc Tông Đồ của Chúa Xin giúp con
+
+b R, k k À † | K |
+
+@ D—>z—z—c La s D
+
+e) kó. “ ` `= ° 3
 nhi tâm lo cho trách Vụ hoàn thành
-EE==—===
-Ằ ——®——_——_p_—D_____rTt‡ .—ẽ— øœ s7
-_—= lu
-Lạy Chúa con không kể nhọc phiển, không màng
-—=——= 22
-“PP .Q) H„lẽố Q7; g9 ẩ số 5 .„ g
-chỉ danh giá. 0on xin hiến dâng đời con để
-Ủ——m==—————————=
-`V——— ẩ —— ®Ð se — ®——ø———*S————— TY
+
+eS%>>
+N
+ITIè
+*ếề®
+kr»®
+NHHệ
+L®
+®ỊL
+| TẾ
+_ 58
+H4
+
+— = ~ rẻ r. ^ `
+Lạy Chúa con không kế nhọc phiền, không màng
+'E.=== =.=
+=
+chỉ danh giá on xin hiến dâng đờ con để
+=Ẵaỡi |
+-Š ———— —_—>—>— P'———
+~ `_—> Y ú r r
 phụng sự Chúa luôn. Lạy Chúa, con ước ao cho
-SU——————_—ÿy —x mg —— mg ®— 8 — 8 — 8đ —j
-danh Ghúa càng ngày càng sáng, cho muôn dân được
-@)——e—⁄4 Tanmmrmen.wwx_ "———_—_—zx <5]
-=- = é
+— k 1 * 1
+ị e© e À À —) ——È—`À h
+
+— L D) 7/
+¬——ề;
+
+danh Chúa càng ngày càng sáng, cho muôn dân được
+
+ĩ | | K—kR | —=_= —
+De — | |
+H..e..—®#—e—g ø
 biết được yêu húa được sống đời — đời.
-là \ SỔ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 121 -->
 
 ?
-KINH HUYNH TRƯỜNG
-h À
-—“—=....
-€4 —z——_—__—_* 3 j pc. T8 j
-Lạy Dhúa Giê - su Huynh trưởng tối cao, xin dạy
-` =—
+
+KINH HUYNH TRƯƠNG
+À \ h Ñ |
+Lạy Chúa Giê - su Huynh trưởng - tối cao xin dạy
+Ị À Á
+@®—¬ y IPA S B.: Ễ | IBI ổ I2 L)
+¬m"m ụ rY Y F | Y v l4
 con biết hy sinh cao thượng, phụng sự Chúa và giúp ích mọi
- —————— —_—ỀẼễ `
-S——======—___—ă-_._— -=ễ=.,=-.==:)
+Ô Ị Ị À Ị À Á
+j] | N R] N }
+-f —2——eø—eˆ à) F” #8———£®#—®#®——g——®#—
+X`ƯỰ s_ˆ I2 181 L) IBI
+e) - r J2 ¬+¿ Y
 người. Xn dạy con biết hy sinh không cẩn báo
-==—-ễ
-Œ@———}—y —py—y —Ÿ|—py —+k-— $3 ÿy
+ô
+5m:, Y: Y
 đáp, luôn xông pha không ngại bão táp đẹp ý
-SÙ——2—————————g—————————————} |} ——— €—]
-Cha trên trời, trong tình thương yêu hết mọi người
-` , x/“
-LƠI HƯA THIÊU NHI
-== __-_-_-_--
-nGc Y.GCGCCEỐỐỐỐỐốŠốP C57 0P YEh 8p 8Ð tổ 8
+j E——==—= ==
+' =8 —===S=
+DMx Y ° r Y
+ha trên trờ, trong tình thương yêu hết mọi người
+` Ø _s
+LƠI HƯA THIEU NHI
+e) uự Lc lá L4 lá l4
 Đôi bàn tay trời ban cho em Đây ngón
-'===== --= ----
-@$—®}—y_X*#  # 'TẰT`->.ầ.LưỮ7Ĩ7Ỷz.T. KF._.), ø
-trổ em hứa NGUYỆN 0ẦU Ba ngón sau em nguyện HY
-Ủ————-
-Ự Ự
+, = | E————*—c—
+'(—*—j—D—#..—z K=
+e) l4 l Y ` ư
+trổ em hứa NGUYỆN CẤU Ba ngón sauem nguyện HY
+4) \ À On h
+DJ " - ‹ r Ẹ PM
 SINH (nè) RƯỚC LỄ (nè) LÀM VIỆC TÔNG ĐỔ chuyên
-" . _ kXk =.. ẽ_— -  —_ 7
-chăm. Với bốn ngón tay xếp đểu em quyết
-J———À——*——k——zc=—=====een
+Ệ
+e. e© ——..... h¬
+Ệ ị: y lA ===“===.' e° =
+e! h m4
+chăm. Với bốn ngón tay xếp đu em quyết
+h) À À n
+Ê *s. ¿7.... 9 ⁄ Ì
+se?” = z | r
 giữ lời chào Thiếu nhỉ HY SINH
-SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1 “.
 
 <!-- Trang PDF 122 -->
 
-` Lả ^
-CHẢO LỬA THIÊNG
-J ø#——=———————————_—_—_———
-⁄—}?—#——z———z———_——<—z<.—_—
-1ố  Ô ô ồ 2Ố ô ô ồ.
-3.0m - tay nhau quay vòng bên lửa mới 4Lửa bốc
-cháy tâm hồn †a hăng hái 5.Đón ánh lửa
-ñ
-——===
-thiêng 6.Đây đoàn ta chung lời ca 7bên lửa  bập
-lạ)
-®=====—-=
+CHÀO LỬA THIÊNG
+
+Ôn: `:
+$°——=_ E z E Ể z
+e) Ị | $ = ụ |:
+1.Ổ ô ô là 2Ô ô ô ỗ.
+Ê
+—] T | — T † | T 2
+@$—} h ¬ † ——s z2
+D=: øØ ø ” e „..° LÀ
+3.0Ẫm - tay nhau quay vòng bên lửa mới 4Lửa bốc
+Ô | = ĩ Ị
+Enằ.:cc::: nở t_n
+cháy tâm hồn ta hăng hái 5Đón ánh lửa
+h) Ị
+_& b = | —] † — | | T T
+hoi e ø e z=—z—# s = 3
+thiêng. 6/Đây đoàn ta chung lời ca 7bên lửa bập
+0
+-Ấ P Ÿ † † † | Ì ị
+Q g—ø =) s s ø X ” ø—
 bùng 8Bập bập bùng Lửa Thiêng reo vui, nhạc trầm
-A——--.———.
-m—=
-trầm hòa ca chơi vơi, lửa rực sáng chiếu đêm âm
-áo ——ẻẽẽn n ẽnẽn mm“... —==—=—=—=
-MS ——=————== - - - #8. - - - 8... - -_P_. -ẴỞ
-9u Anh em ơi ‡†a cùng nhau lên tiếng ca rằng“**
+1 | Ị
+= ———y——?®——D—Pr*—=-
+e) ø L4 —
+
+tầm hòa ca chơi vơi, lửa rực sáng chiếu đêm âm
+
+Iri | | | T | T >
+=.—=. Ø zø—z—s ' s =› z =› E—-‡£
+e 2.
+9.u. Anh em ơi ta cùng nhau lên tiếng ca rằng***
+II ¡
+v) + ø ø Lư: „7s ø
 10Lửa linh thiêng soi màn đêm u tối 11.Lửa cháy
-sáng ấm lòng ai lạnh  lễếo 12.Lửa Thiêng muôn
-6S -z——z—————-<
->————_—_——_——:_————————
-đời  13Ta cùng vui đem Lửa Thiêng 14.soi lòng mọi người.
-6 ——-——---—-—-—-
-1,Ố Ô  Ô ồ. 16Ố - Ô ô ồ
-l \ SỔ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
+= † —== ị i 3 44 [Z) =
+PP PP PP | Jue Ì «4
+5 —== ' | |
+sáng âm lòng ai lạnh lẽo 12.Lửa Thiêng muôn
+ô
++ —= —=“—==—— | E———
+e) F ấ h2. `. `
+đờ 13.Ia cùng vui đem Lửa Thiêng 14.soi lòng mọi người.
+ậ¬— Ị 5
+E==: Z 2? 2 z— |
+Dan | | |
+1,Ố Ô Ô ồ. l6Ố - Ô ô ồ
+lô)
 
 <!-- Trang PDF 123 -->
 
-kả ^
-GỌI LỰA THIÊNG
+GỌI LỬA THIÊNG
+
+=. F Ẹ ————"* <“=.=====c
+= e
 Lửa Thiêng di hãy đến bừng sáng lên trong đêm âm
-€Ð—®#——~——ÀN —<—<———<
-u soi đời tăm tối bao nhiêu âu lo, Lửa  Thiêng
-đi hãy đến bừng cháy lên, mang cho
-đời ngàn ánh vinh quang vui hân hoan
-> `¬~
-MANG LỬA VE TIM
-Màn đêm buông - lơi theo ánh lửa dân tàn. Tình
-anh em †a theo ánh lửa tràn lan, tim ta đây còn khắc
-ghỉ bao nhiêu mối tình mặn nồng. Lửa đêm nay
-—“—“  =
-tan nhưng lửa tm còn cháy âm thẩm ngàn
-đời. Biệt ly muôn phương ta nguyện đem Lửa Thiêng rải
+=
+u so đời tầm tối bao nhiêu âu lo, Lửa Thiêng
+0
+.=—=—=- ====-= F ——
+e) | Ĩ ` Ĩ =——_
+di hãy đến bừng cháy lên, mang cho
+hà) Ị '
+k4 † Í] l l II e
+e) | Ĩ —— |
+đời ngàn ánh - vinh quang vui hân hoan
+rà h¬~
+MANG LƯA VE TIM
+la) Ị Ị Ị ñ À À
+
+Màn đêm buông lơi theo ánh lửa dần tàn. Tình
+]
+== ==.--- I=—--.—.
+e°): r |: Y
+anh em ta theo ánh lửa tràn lan, tim ta đây còn khắc
+1 1 | | |
+^) L r Y r xí
+
+ghi bao nhiêu mối tình mặn nồng. Lửa đêm nay
+|
+
+E===-= | |
+` = = = ° e
+Ạ tan nhưng lửa tim còn cháy âm thầm ngàn
+
+À
+
+e). " F ụ F: F
+
+đờ. Biệ ly muôn phương ta nguyện đem Lửa Thiêng rải
+0
+== E Ẽ pE==.: = * H
+`} lï T ỊI r r Í I2 Ƒ
+.:: lá
+
 rác khắp chốn, mong mai sau ngọn Lửa
+
+| | 1
+
+«: rY 4 r
+
 Thiêng cháy lên đốt lòng mọi người.
-SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1 '@=
 
 <!-- Trang PDF 124 -->
 
-, ~ -
-KINH TRƯƠC BỮA ĂN
+KINH TRƯỚC BỮA ĂN
+
+0 T—# T Bi | T k
+SE CEEC—==———=
+s - |:
 Nguyện xin nguyện xin Chúa cả mở
-2; ———‡>>
-.—=.-.-..... .. rẻ...
+A Ị `
+e) | |: Y |
 tay chúc phúc, cho chúng con dùng nên,
-9J—————z——————~-—————*>—————————n
-¬'. ẻ=$ _} |, N8... cốc... Mh —_ CC — —— ÌÌ
+Ô h À:
 cho chúng con dùng nên các thực phẩm này
-KINH SAU BỮA ĂN SH ======
-ĐỘC ơn Chú đời
-h
-'=“==
-\Ñ———Z——k_——_—_ __ Ý m—¬.==—==_ˆ `" øe——g ——”“—#
-đời mạch sống Đã nuôi chúng con hồn xác hôm
-SP? —z=———c——zs——”—e 2e“
-` ` —— TH —EễễễễẼẼ=ễễ
-nay. Nguyệt danh Chúa đời đời cả sáng.
-—=—————————————————
+Ữ x T—®% T †
+KINH SAU BỮA ĂN 5
+e) - ị |
+ĐỘC ơn Chúa đời
+Ô Ị Ị La Ị
+$===E=======—=====
+đời mạch sống Đã nuôi chúng con hôn xác hôm
+— =: 2 “—= ———
+@$—z —z — < rể
+e) - | | l Ú
+nay Nguyệế danh Chúa đời đời cả — sáng
+Ê Ị \ Ị Ị
+'== E— == | |
+$ | e s.s“—e s..®“—e =:
 Xuống cho mọi - loài ơn lộc n0 đây.
-^ `
 DANG NGAY
-ÿỦ —a———_—_—____ 5
-Ngày nay con dâng cho Chúa. Xin Chúa thương
-Ủ———k—————D_—_Ừ_—_
-@-—Z—z—#®—®z——-—z—z——z—®——®—g—
+0
+Z⁄bỆ _.- ". _....
+S Kì E————
+Ngày nay, con dâng cho Chúa Xin Chúa thương
+ñ
+e) - |
 nhận hồn xác chúng con. Mọi cơn gian nan nguy khó, chúng
-Ủ ——|———————
+0 ị:
+t3ƒ = E) b4 Co. S beá
+
 con xin cầu theo ý Đức Giáo Hoàng sớm hôm.
- \ SỔ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 125 -->
 
-KINH TOƠI
-Ủ —ø#——————————
-'==——==
-Trời đã xế chiểu,  Giê- su di, con nhờ
-J—————____———————————L———K——————
-tay Mẹ Ma-ri- a  ” mà dâng lên Chúa. Dâng chút
-J——Ƒ FC ———.x—"=
-—e—®—z——s—z—.—e#“-————-.,——
+KINH TỔI
+
+`
+b2 h) E====
+9 Bồ...—s—s =.
+Trờ đã xế chiểu Giê- su di, con nhờ
+K k | † †
+-f=—P ị] | | † N h = =E ” ø—®—
+cỳ s”—.s s—ẽ d2 — ø 8ø
+
+ly Mẹ Ma-r- a 7 mà dâng lên Chúa Dâng chút
+
+@
+q1!
+L‡
+L2
+$i
+s
+
 lờ cám ơn, dâng trót cả xác hồn, các việc con
-làm— các lời con xin, cùng với mọi khó nguy con
-@S“—®*®——)*»—=————^z—¬————
-chị trối một ngày qua Cùng với bóng chiểu tà Giê su
-SP ——————ỪD————————Ừ_—_mỪỪ_————°›
-Ma - ri - a, con hòa 0a, dâng về nơi bao
-la. Ghúa ban phép lành, một đêm ngủ aầ—”
-= hồn trong xác tươi xinh
--xgấ Sẽ Bà ®% [pm eyltrrE2En ¬ KhÀ: Kv `. nh hệ ki)
-Ms có đi P à,. . bu ouA b0 Muo: NA CO | Chì
-ni VN àc kở
-N À4 X ‹ d
-- % Ử 1¿ \
+lá) — lộ%
+j.ẻỊ IS IS] l=—~” l R IN IS
+y ‹ p N IàY † lÍ z IàY øˆ IRI li.
+kh | ¬.——y—.—# Pj ”ˆ e——g—
 
-E TA NT ] |; MU . 8 - IV
-.llllÑ-+y ”„, ` „II lật +40.) :/@\-: |
-l xày: lj@€£ % n.Đ ) Mà
+làm—Z các lời con xin, cùng với mọi khó nguy con
+s= R h\ S% | IS hì Bì IS | Ƒ T
+=S=*t can.” ——=—=-=..
 
-)ì.X: , ` ŸÝ bếp ĐA. BÀ =>
+chịu trói một ngày qua Cùng với bóng chiểu tà Giê su
+0
+P.4 b 1 | SE..=====: l R R H\
+@— ị ị ' ị lộ ——) bi
+Ồ) 2 s..—w z = 2. TƯƠNG: ø——
 
-= , hề: N Sœ>b.1⁄È 46 Lúa J7 12
-TN “. 58. Nệộ ^^°à Ấ Đœ 1u. #-- = B4 =
+Ma - ri - a, con hòa ca, dâng về nơi bao
 
-SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1 '@=
+J lÍ ke J l Ì l _}—
+e) XS.:: _ _ k: «.e
+
+la. Chúa ban phép lành, một đêm ngủ an
+
+] l ñ
+
+t? —== ị † † hb
+e) Ƒ =s. `
+
+bìẩh, hồn trong xác tươi xinh
 
 <!-- Trang PDF 126 -->
 
-^ *, ^
-ANRE PHU YEN
+ANRÊ PHÚ YÊN
+
 Lm. Trương Đình Hiền
 
-U-ÿŸm®ø———————————_—mmm
+>
+tứ
 
-===--=
-
-` _—*#——y————_,T=— _—— —=®# |}
-
+'(—1—$ e e «.——s—=. s
+e) Y —” âõ | =
 1. 0ó những trái tim không bao giờ mục
-
-2.06 những bước chân đã đi vào tuyệt
-
+2. 0ó những bước chân đã đi vào tuyệt
 3. 0ó những phút giây đã đi vào lịch
--————
-
-nát. Œó những cánh hoa không một lần úa
-
-đối. Có những tiếng ca mãi vang vọng muôn
-
-SĨ. Œó những tháng năm đã trở thành bất
-J-ÿ‡Ÿ——————_—————
-
-tắn———— Gó những ánh sao chưa đêm nào lịm
-
+lAÌ Ỷ | | —_ l—== {
+Š #†.ằ— | | 3 s 4 —— 3
+e) e ø: e
+nát. (ó những cánh hoa không một lần úa
+đối. Œó những tiếng ca mãi vang vọng muôn
+SỬ. ó6 những tháng năm đã trở thành bất
+^A # —
+la lï I — = ị ¬ T Si \
+ĐC g man cơ ng 0n HÀ 0
+tàn———” Gó những ánh sao chưa đêm nào lim
 đời. Gó những ý thơ không bao giờ cạn
-
 diệt. Gó những ước mơ không bao giờ cạn
-
-U-£———^"—— >> —————.——
-
-W =_—__  #  eœ `. 8 8® c
-tắt. 0ó những con người sống mãi không thôi.
-tứ. 0ó những cung đàn reo mãi không ngơi.
-lối. 0ó những con đường dẫn - tới VÔ biên.
-
-AN - RÊ PHÚ VYÊN giữa trời Nam anh
-S====ễ=ẽ
-
+# \ =_— — Ị
+S—=—————======ễ
+s—. ° =: « g
+tắt. Œó những con người sông mãi không thôi.
+tứ. ó những cung đàn reo mãi không ngưi.
+lối. ó6 những con đường dẫn tới Vô biên.
+Ệ — ——
+—=S =————=———:
+D x.-: = x | |
+AN - RE PHÙ YEN giữa trời Nam anh
+0 ‡, = ˆ Ị Ñ
+ð Ï _ 4 — r-
 rực sáng. Sống chứng nhân tình yêu, chết
-
-im =======_=-=-== E——_————- Em
-
-s3——— ———.— _—-———
-
-£ -_NGHGÊI `——
-
-l dâng toàn thiêu. Muôn năm trên đất
-'—===--:
-KÐ————z=———<—<————————“._
-
-Ý..
-
-Việ, gương hy sinh bất diệt Ô0òn rực sáng - lên,
-nh
-—————z—®—z———
-
+Ệ À † h T T, = T =——
+D — - —=— —
+lÊ dâng toàn thiêu. Muôn năm trên đât
+Ụ
+_: D =: | | Ï E £
+Di v::: SINH. e s.z ị
+Việt, gương hy sinh bất diệt. (Còn rực sáng - lên,
+ñ
+s.===- "—®—s—
+tJ = e e e
 sáng lên Thánh ân tuyệt vời.
-® SỔ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
 
 <!-- Trang PDF 127 -->
 
 ƒ
-...á TRUNG QUỐC
-HÀ NỘI 8h S
-hái Bình x
-\— Bùi Chú 2
-: đnTU5
-LÀO át Diệm
+TRUNG QUỐC
+=
+š— Bùi Chu ¿
+` Phát Diệ
+LAO ~
 HẢI NAM
-HUẾ và
-: QUẦN ĐẢO
-: HOÀNG SA
-THÁI LAN
-Nhơn
-Đ `_ Nha Trang
-CAMPUCHIA ,
-j Phú ï :
-- `. hiết :
-ong Me, Bà Rịa - Vũng Tàu ñ xã
-TH v = *ŠŠ Hộ Cu ai QUẦN ĐẢO *:
-..._ Vĩnh Long TRƯỜNG SA
-ẫ ~ Côn Đảo l
-#á„ Đà #7 đuáa 7/ậu (âu¿ uáa “ltệt 7Íadi
-SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1 Ấ127
+QUẦN ĐẢO
+„ HOÀNG SA
+"THAI LAN
+` Nha Trang
+CAMPUCHIA P.6
+sÒ UẦN ĐẢO
+Phú Quốc Q:
+TRƯỜNG SA
+Côn Đảo
 
 <!-- Trang PDF 128 -->
 
-_P
-% ` X~ ÑO LÝ VIÊN
-.£@” ÍẮằ.. ~
-"- , ¿«& YẾU y,
-1< m`.' “Hư;
-.Í . + vÊ ` ƠNg
-bó š \ TH mau
-- ` 2003 §
-5 7 QVAu.. ậ j :; ,/|,
-... WN TT mai tt 3
-CÝ‹ à ““ ` ị
-. E1 tt ”..:
-7T y !
-: W16119112193018311 0311110U11.A.VII 'EHT:
-H.- “áo cTiaf Giải cm
-ý Í TEEN Ô 7 6s (1/2/02 THẾGlỚi
-' FT HC 0/777 170 0P Mếet GIÁO TÍNH SÀI GÔM
-lÚ! “ : l( » LỆ CF mg tt hận the nưn TH |
-fE: —. Ả=.- nhà
-\ + ƒ Ld *h s“fA “®= # xế mm.
-\ ?? L4 c^ .v* T4 FHnafnh ly< 'THã TY NN
-+" ----/' `) La E2)f,« lo TT TR)
-, ⁄ "| ĐÀ điy— gS————— _.—
-Ầ TRỤC TƯ YM.
-: F 6e 0 QC CN
-M. xí XL ng Ÿ.—ỷ.ỷ„n....
-_l “\m tia. ft |
-Lự KTS cay Ê lÁ|
-k 4011410171712. ,5 0h14
-. Ñ Ẳ (2V. NIN., A\f) 2Ý, 1 afÐØ š.%.
-: TẾ (À0 20 00 AÁI VÀ: | Á24ˆ
-” 2 7/ˆ5z2.wx 929 a0 «2ˆ ¡a ` Vơy  , Š
-364102300 02/4145 Á
-á5 3X Na =VEk~ ÄŸ% +itŸ1\ JBI S`. bụi 3 Xi \à È s.SŠ \ @
-lự \ —: TP! 7t AU | | 4 2Á  >ế
-4
-`
-AN SỔ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
+DẠI HỘIGIOÝMÊN - „
+GIÁO PHẬN Tp'HỔ GHÍ MINH
+.~
+
+IH†IiEgII11Tf7RNTI
+«¿áo cTir/£ cỗ
+
+~ÍTs ##u trwy tin rguiời Ín nận biết xinh: se L4 rah1 § Thữg
+tả #38 BẸI J4Si 761718 BEäđ ° 1
+Msxsj
+
+SỐ TAY HUẤN LUYỆN HUYNH TRƯỞNG CẤP 1
