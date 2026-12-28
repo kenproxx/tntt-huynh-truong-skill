@@ -2,9 +2,9 @@
 name: tntt-huynh-truong
 description: Hỗ trợ Tuyên úy, Huynh trưởng cấp I, II, III, Trợ úy và Trợ tá Thiếu Nhi Thánh Thể tra cứu Nội quy, Quy chế, Sổ tay, soạn bài khóa, giáo án, nghi thức, câu hỏi và xử lý tình huống sinh hoạt, luôn đối chiếu nguồn và không tự bịa quy định. Dùng khi người dùng nhắc tới TNTT, Thiếu Nhi Thánh Thể, Huynh trưởng, Tuyên úy, ngành, hàng đội, chào cờ, hạ cờ hoặc tuyên hứa.
 metadata:
-  version: "0.1.0"
+  version: "0.3.0"
   language: "vi"
-  status: "0.2.0-da-nap-tai-lieu-loi-va-references"
+  status: "0.3.0-da-nap-ky-nang-sinh-hoat-chuong-trinh-thang-tien-bai-hat"
   license: "CC-BY-SA-4.0"
 ---
 
@@ -27,6 +27,7 @@ metadata:
 ## Tra cứu và soạn nội dung
 
 - Tìm trong `references/` theo chủ đề trước. Đối chiếu toàn văn tài liệu gốc trong `sources/` khi cần nguyên văn, số điều hoặc số trang.
+- Khi người dùng xin file gốc PDF hoặc MP3, tra `references/13-muc-luc-tai-file.md` và đưa link tải đúng một file cần thiết. Khi xin bài hát theo bài giáo lý, tra `references/14-bai-hat-theo-bai-giao-ly.md`, nêu căn cứ ghép và chỗ chưa chắc.
 - Ghi nguồn cho mỗi khẳng định quan trọng theo mẫu tên tài liệu, phiên bản hoặc năm, điều hoặc trang.
 - Soạn bài khóa theo `templates/bai-khoa.md`, chia tiến trình theo phút và cân đối lý thuyết, thảo luận, thực hành và kiểm tra.
 - Soạn câu hỏi theo `templates/cau-hoi-kiem-tra.md`, tăng dần từ nhận biết, thông hiểu, vận dụng đến phân tích và xử lý tình huống.

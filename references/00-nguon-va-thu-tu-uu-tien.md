@@ -14,7 +14,7 @@ Quy định địa phương quyết định cách áp dụng tại chỗ. Nếu 
 
 ## Sổ đăng ký nguồn
 
-Mỗi tài liệu nạp vào `sources/` phải có một dòng trong bảng này trước khi được dùng để kết luận.
+Mỗi tài liệu nạp vào `sources/` phải có một dòng trong bảng này trước khi được dùng để kết luận. Lưu ý: repo GitHub chỉ chứa bản text Markdown trong `sources/`; cột "File gốc" ghi tên file gốc để đối chiếu, file PDF/MP3 gốc không nằm trong repo mà tải riêng từng file qua link Drive ở `references/13-muc-luc-tai-file.md`.
 
 | Mã nguồn | Tên tài liệu | Cấp ban hành | Năm hoặc phiên bản | Phạm vi áp dụng | File gốc | Trạng thái |
 |---|---|---|---|---|---|---|
@@ -27,6 +27,11 @@ Mỗi tài liệu nạp vào `sources/` phải có một dòng trong bảng này
 | ST-3 | Sổ tay Huấn luyện Huynh trưởng cấp III | Thiếu Nhi Thánh Thể Việt Nam | Bìa 2008, tái bản 2021 cập nhật Nội quy/Quy chế 2019 | Huynh trưởng cấp III | sources/so-tay-cap-3/ST-3_so-tay-huan-luyen-huynh-truong-cap-3_2008.pdf | Đã tải, 288 trang quét ảnh, đã OCR Markdown cùng tên, chưa hiệu đính toàn văn |
 | NT-01 | Nghi thức TNTT Việt Nam | Thiếu Nhi Thánh Thể Việt Nam | 2025 theo tên file | Nghi thức toàn Phong trào | sources/nghi-thuc/NT-01_nghi-thuc_2025.pdf | Đã tải, 48 trang PDF 2 trang sách mỗi trang, đã OCR Markdown cùng tên, chưa hiệu đính toàn văn |
 | SM-01 | Tài liệu hướng dẫn tổ chức sa mạc | Chưa rõ | Chưa rõ | Sa mạc huấn luyện | sources/sa-mac/SM-01_huong-dan-to-chuc-sa-mac.pptx | Đã tải, 43 slide, đã trích text |
+
+| KN-01 đến KN-09 | Kỹ Năng Sinh Hoạt: bài hát chủ đề sa mạc, bài ca chính thức, bài ca ý lực, Ấu nhi ca, Thiếu nhi ca, Nghĩa Hiệp ca, băng reo và trò chơi, mini vũ, hành trình sa mạc | Thiếu Nhi Thánh Thể Việt Nam | Chưa rõ năm từng cuốn | Sinh hoạt các ngành và sa mạc | sources/ky-nang-sinh-hoat/ | Đã tải 9 PDF, 752 trang, đã OCR Markdown, chưa hiệu đính; chi tiết từng cuốn ở PHIEU-NAP-TAI-LIEU.md |
+| SGK-01 đến SGK-12 | Chương Trình Thăng Tiến, Sách Giáo Khoa 12 cấp Khai tâm đến Vào đời | Giáo Lý Thánh Kinh, SGK-01 chuẩn ấn Tổng Giáo phận TP. Hồ Chí Minh 2016 | Theo từng cuốn | Giáo lý đoàn sinh theo ngành và cấp | sources/chuong-trinh-thang-tien/sach-giao-khoa/ | Đã tải 12 PDF, 1.360 trang; đã OCR đủ 12/12 cuốn thành Markdown, chưa hiệu đính toàn văn, chi tiết ở PHIEU-NAP-TAI-LIEU.md |
+| SGA-01 đến SGA-12 | Chương Trình Thăng Tiến, Sách Giáo Án 12 cấp | Nhóm biên soạn giáo án, SGA-08 là Nhóm Chia Sẻ Giáo Lý La San 2004, sửa 2006 | Theo từng cuốn | Gợi ý cho giáo lý viên, không phải quy định | sources/chuong-trinh-thang-tien/sach-giao-an/ | Đã tải 12 PDF, 1.670 trang; đã OCR đủ 12/12 cuốn thành Markdown, chưa hiệu đính toàn văn |
+| BHGL | Bài hát Giáo Lý 307 MP3 theo 12 cấp | Chưa rõ | Chưa rõ | Bài hát theo bài giáo lý từng cấp | sources/bai-hat-giao-ly/ | Đã tải đủ 307 file, catalog và link tải từng bài ở references/13 và 14 |
 
 ## Quy ước trích nguồn
 

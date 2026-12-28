@@ -12,7 +12,7 @@ Ba mức nội dung:
 - **Hướng dẫn Sổ tay**: cách tổ chức trong ST-1, ST-2, ST-3, ST-TU.
 - **Gợi ý sư phạm/thực hành**: SM-01 và các mẫu chương trình trong Sổ tay. SM-01 chưa rõ cấp ban hành nên chỉ dùng như gợi ý tổ chức, không nâng thành quy định; chỗ nào SM-01 khác QC-01 thì QC-01 thắng và phải nêu khác biệt.
 
-**Chưa có trong nguồn đã nạp**: toàn văn *Chương Trình Thăng Tiến* và *Kỹ Năng Sinh Hoạt*. Vì vậy file này không liệt kê bài học từng tuần của từng ngành, không chép kho trò chơi/bài hát/băng reo cụ thể; phần đó phải lấy từ hai tài liệu trên khi đã nạp hoặc từ chương trình giáo phận/Liên đoàn.
+**Đã nạp đợt 2 ngày 26/12/2026**: *Chương Trình Thăng Tiến* 12 Sách Giáo Khoa và 12 Sách Giáo Án, *Kỹ Năng Sinh Hoạt* 9 cuốn và 307 bài hát Giáo Lý. Bản đồ kho và cấu trúc chương trình ở `11-chuong-trinh-thang-tien.md` và `12-ky-nang-sinh-hoat.md`; bài hát theo bài học ở `14-bai-hat-theo-bai-giao-ly.md`. File này giữ phần hệ thống tổ chức, không chép lại kho cụ thể.
 
 ## Nội dung chính
 
@@ -73,11 +73,11 @@ ST-2 liệt kê: soạn chương trình kỹ đến chi tiết nhỏ, ghi nhận
 - **Sinh hoạt trong giờ giáo lý**: chủ đích là giúp các em hiểu sâu, ghi khắc, thấm nhuần Lời Chúa và tập đời sống cộng đoàn Hội Thánh, không nhằm giải trí; tránh biến giờ giáo lý thành buổi sinh hoạt vui nhộn lấn át nội dung đức tin. Sinh hoạt phải liên hệ mật thiết với bài, động viên toàn thể khả năng của trẻ, cho các em sáng kiến, chú trọng ý nghĩa hơn thẩm mỹ, luôn có ý hướng thiêng liêng theo chủ hướng bài học [ST-2, trang PDF 51–52].
 - Kể chuyện là phương thế dẫn tới Tin Mừng trong giờ giáo lý; chuyện Kinh Thánh được ưu tiên khi soạn bài giáo lý vì chuyển sang áp dụng tự nhiên, mạch lạc [ST-2, trang PDF 61–62]. QC-01 đưa "Sinh hoạt trong giờ Giáo lý" và "Nghệ thuật kể chuyện cho thiếu nhi" vào thực hành cấp II [QC-01, trang PDF 8].
 
-**Khung giáo án rút ra để dùng ngay** (gợi ý sư phạm, không phải mẫu quy định): đối tượng ngành/tuổi — mục tiêu (kiến thức, tâm tình, việc thực hành) — ý chính — chuẩn bị học cụ/sinh hoạt — tiến trình theo phút (khởi động/khai mạc, dẫn nhập, nội dung, sinh hoạt minh họa, câu hỏi kiểm tra, kết luận thực hành, dặn dò) — đánh giá sau bài. Mẫu chính thức của skill nằm ở `templates/bai-khoa.md` nếu có; nội dung bài học cụ thể lấy từ Chương trình giáo lý giáo phận/Thăng Tiến, hiện chưa nạp toàn văn.
+**Khung giáo án rút ra để dùng ngay** (gợi ý sư phạm, không phải mẫu quy định): đối tượng ngành/tuổi — mục tiêu (kiến thức, tâm tình, việc thực hành) — ý chính — chuẩn bị học cụ/sinh hoạt — tiến trình theo phút (khởi động/khai mạc, dẫn nhập, nội dung, sinh hoạt minh họa, câu hỏi kiểm tra, kết luận thực hành, dặn dò) — đánh giá sau bài. Mẫu chính thức của skill nằm ở `templates/bai-khoa.md` nếu có; nội dung bài học cụ thể lấy từ Chương trình giáo lý giáo phận và bộ SGK, SGA đã nạp, xem file 11.
 
 ### 3. Trò chơi, bài hát, băng reo — hệ thống
 
-Nguyên tắc chung: ưu tiên trò chơi, bài hát, băng reo có nội dung Thánh Kinh và Giáo lý [ST-TU, trang PDF 58, trích Nội quy Điều 12]. Kho cụ thể thuộc *Kỹ Năng Sinh Hoạt* chưa nạp; dưới đây chỉ là hệ thống chọn, tổ chức và phân loại theo Sổ tay, không chép lời bài hát dài.
+Nguyên tắc chung: ưu tiên trò chơi, bài hát, băng reo có nội dung Thánh Kinh và Giáo lý [ST-TU, trang PDF 58, trích Nội quy Điều 12]. Kho cụ thể thuộc *Kỹ Năng Sinh Hoạt* KN-01 đến KN-09, bản đồ tra kho ở `12-ky-nang-sinh-hoat.md`; dưới đây là hệ thống chọn, tổ chức và phân loại theo Sổ tay, không chép lời bài hát dài.
 
 #### 3.1. Trò chơi
 
@@ -98,7 +98,7 @@ Nguyên tắc chung: ưu tiên trò chơi, bài hát, băng reo có nội dung T
 
 - Băng reo gồm âm thanh, khẩu hiệu, cử điệu, bài hát ngắn, tiếng động thiên nhiên; bốn tiêu chuẩn để thành công: giản dị, dễ làm, vui mạnh, ý nghĩa [ST-2, trang PDF 57–58].
 - Phân loại theo công dụng: đón rước/chào mừng/hoan hô, nhấn mạnh chủ đề hoặc chiến dịch, thay đổi bầu khí xua mỏi mệt, kích thích tinh thần, khích lệ tán thưởng, nâng cao đoàn kết [ST-2, trang PDF 58–59]. Sáng tác ngắn gọn, mạnh mẽ, có ý nghĩa, kèm cử điệu diễn tả lời reo; trưởng cần nắm bộ cử chỉ quy ước như vui mừng, cầu nguyện, chối từ, giận, buồn, thân tình, lắng nghe [ST-2, trang PDF 58–60]. ST-3 cũng dặn băng reo ngắn gọn, sát chủ đề bài hát hay bài giảng [ST-3, trang PDF 93].
-- **Gợi ý sư phạm**: mỗi giáo án chỉ cần ghi tên/chức năng băng reo và điểm rơi trong tiến trình (khai mạc, chuyển phần, đúc kết, khen thưởng); lời reo cụ thể lấy từ Kỹ Năng Sinh Hoạt khi đã nạp hoặc sáng tác tại chỗ theo bốn tiêu chuẩn trên, không trình bày lời tự sáng tác thành băng reo chính thức.
+- **Gợi ý sư phạm**: mỗi giáo án chỉ cần ghi tên/chức năng băng reo và điểm rơi trong tiến trình (khai mạc, chuyển phần, đúc kết, khen thưởng); lời reo cụ thể lấy từ KN-07 Băng reo hoặc sáng tác tại chỗ theo bốn tiêu chuẩn trên, không trình bày lời tự sáng tác thành băng reo chính thức.
 
 ### 4. Trại và sa mạc huấn luyện
 
@@ -132,7 +132,7 @@ SM-01 trình bày quy trình và phân nhiệm theo ba giai đoạn trước —
 ### 5. Chương trình năm và thăng tiến
 
 - **Chương trình sinh hoạt dài hạn cho đoàn** [ST-2, trang PDF 110–112]: ngắn hạn 1–3 tháng, dài hạn một năm hoặc nhiệm kỳ hai ba năm; bài ST-2 chọn chương trình một năm. Soạn chương trình là nhiệm vụ Ban chấp hành, nhất là đoàn trưởng: xác định thời gian, mục tiêu thực tế và mốc chính, yếu tố bên ngoài (chương trình giáo xứ, giáo hạt, đoàn thể khác, mùa thi), nhân sự và khả năng người đảm trách, hoàn cảnh giáo xứ/xã hội, sự ưng thuận của cha xứ và Cha Tuyên úy. Chương trình chỉ thi hành khi Cha Tuyên úy đã duyệt, nên gửi cha xứ và Hội đồng mục vụ; chia giai đoạn với mục tiêu từng giai đoạn, chi tiết hóa bằng chương trình ngắn hạn, tiên liệu bất trắc và kế hoạch dự phòng, phối hợp chương trình Hiệp đoàn/Liên đoàn để tránh trùng hợp. QC-01 đưa "Chương trình dài hạn cho đoàn" vào thực hành cấp II và "Chương trình dài hạn" vào cấp III [QC-01, trang PDF 8–9]. ST-3 cũng có bài chương trình sinh hoạt dài hạn, gồm tổng kết, khen thưởng cuối chương trình [ST-3, trang PDF 167–170].
-- **Chương trình Thăng Tiến**: khung bốn phần Giáo lý, nhân bản, Phong trào, kỹ năng chuyên môn; tiệm tiến theo tuổi, phân bố theo buổi họp [ST-1, trang PDF 18 và 41–42; ST-2, trang PDF 39]. **Quy định**: phần Giáo lý theo Chương trình Giáo lý Giáo phận [ST-TU, trang PDF 59, trích Nội quy Điều 16]. **Chưa có trong nguồn đã nạp**: toàn văn Chương Trình Thăng Tiến, nên không lập lịch bài học từng tuần, không khẳng định số bài chính thức hiện hành từ file này. Con số khoảng 20 bài/năm cho Nghĩa–Hiệp, 30 bài/năm cho Ấu–Thiếu trong 3 năm là mô tả của ST-1 [ST-1, trang PDF 42], phải đối chiếu chương trình hiện hành và giáo phận trước khi dùng.
+- **Chương trình Thăng Tiến**: khung bốn phần Giáo lý, nhân bản, Phong trào, kỹ năng chuyên môn; tiệm tiến theo tuổi, phân bố theo buổi họp [ST-1, trang PDF 18 và 41–42; ST-2, trang PDF 39]. **Quy định**: phần Giáo lý theo Chương trình Giáo lý Giáo phận [ST-TU, trang PDF 59, trích Nội quy Điều 16]. Bộ sách đã nạp gồm 12 cấp Khai tâm đến Vào đời, mỗi cấp một Sách Giáo Khoa và một Sách Giáo Án, cấu trúc và cách xếp lịch ở `11-chuong-trinh-thang-tien.md`. Con số khoảng 20 bài/năm cho Nghĩa–Hiệp, 30 bài/năm cho Ấu–Thiếu trong 3 năm là mô tả của ST-1 [ST-1, trang PDF 42], phải đối chiếu chương trình hiện hành và giáo phận trước khi dùng.
 - **Gợi ý sư phạm lập chương trình năm**: đặt trục năm phụng vụ và lịch giáo xứ trước, rồi mới xếp bài Thăng Tiến/giáo lý, chiến dịch thi đua theo quý, trại/sa mạc, lễ tuyên hứa và tổng kết; chừa tuần dự phòng cho mùa thi, lễ lớn và bất trắc. Ví dụ chia quý thi đua (kỷ luật/nghiêm tập, hoa thiêng/Thánh lễ, đóng góp đoàn quán/thư viện, bài ca sinh hoạt) là ví dụ của ST-2, không phải lịch bắt buộc [ST-2, trang PDF 115].
 
 ### 6. Kiểm tra và đánh giá huấn luyện theo QC-01
@@ -154,13 +154,13 @@ QC-01 không đặt một thang điểm chung cho mọi cấp; đánh giá gắn
 - **Điểm thi đua đội không phải điểm tốt nghiệp.** Lượng giá đội và điểm thi đua hằng ngày phục vụ sinh hoạt sa mạc [QC-01, trang PDF 17]; tốt nghiệp căn cứ chuyên cần, sổ khóa, bài đạt điểm, thực tập và nhận xét Tuyên úy theo từng cấp [QC-01, trang PDF 7–9].
 - **Chương trình mẫu trong Sổ tay không phải nghi thức bắt buộc từng chi tiết.** ST-1 cho phép linh động chi tiết phụ theo hoàn cảnh [ST-1, trang PDF 56]; nhưng phần nghi thức (chào cờ, hạ cờ, tuyên hứa, sai đi, bế mạc) phải theo sách nghi thức hiện hành.
 - **Bài ca địa phương không thành quy định chung**, ví dụ bài André Phú Yên của Liên đoàn Sài Gòn [ST-1, trang PDF 62]. Tương tự, nhận xét chọn bài hát theo phái tính là gợi ý của Sổ tay, không phải tiêu chuẩn cứng [ST-2, trang PDF 56].
-- **Chương Trình Thăng Tiến và Kỹ Năng Sinh Hoạt chưa nạp.** Không bịa lịch bài học, kho trò chơi, lời bài hát, băng reo hay kỹ năng từng cấp từ file này; ghi rõ chỗ cần hai tài liệu đó.
+- **Tra kho cụ thể ở file 11, 12 và 14.** Không bịa lịch bài học chính thức của giáo phận hay lời bài hát, băng reo ngoài nguồn; cuốn nào OCR chưa xong thì ghi rõ chưa trích được, đối chiếu PDF gốc qua mục lục 13.
 - **Thời lượng trong Sổ tay là hướng dẫn**: họp đội không nên quá 90 phút [ST-1, trang PDF 55], giờ chầu 15–30/30–45 phút theo ngành [ST-2, trang PDF 24]. Điều chỉnh theo tuổi, hoàn cảnh và chỉ đạo địa phương, nhưng giữ đúng giờ bắt đầu/kết thúc đã công bố.
 
 ## Khi nào đối chiếu bản gốc
 
 - Khi mở sa mạc, bổ nhiệm nhân sự, xét tốt nghiệp, cấp chứng chỉ hoặc tuyên hứa: đối chiếu QC-01 gốc và văn bản của cấp có thẩm quyền; file này chỉ tóm tắt, không thay quyết định.
 - Khi dùng trình tự nghi thức khai mạc, chào cờ, hạ cờ, Lửa thiêng, sai đi, bế mạc, tuyên hứa: đối chiếu sách nghi thức hiện hành và hướng dẫn Cha Tuyên úy.
-- Khi cần bài học từng tuần, kỹ năng sinh hoạt, lời bài hát/băng reo/trò chơi cụ thể: chờ Chương Trình Thăng Tiến và Kỹ Năng Sinh Hoạt được nạp, hoặc dùng chương trình giáo phận/Liên đoàn và ghi rõ nguồn.
+- Khi cần bài học từng tuần, kỹ năng sinh hoạt, lời bài hát/băng reo/trò chơi cụ thể: tra file 11, 12, 14 và toàn văn SGK, SGA, KN trong `sources/`; lịch chính thức theo chương trình giáo phận/Liên đoàn và ghi rõ nguồn.
 - Khi SM-01 khác QC-01 hoặc Sổ tay khác Nội quy 2019: áp dụng thứ tự ưu tiên ở `00-nguon-va-thu-tu-uu-tien.md`, nêu cả hai chỗ khác nhau, không tự chọn im lặng.
 - Khi chương trình đoàn liên quan giáo xứ, phụ huynh, an toàn trại, y tế và bảo vệ trẻ em: trình Cha Tuyên úy/cha xứ duyệt và theo quy định hiện hành tại chỗ; an toàn đặt trên tiến độ chương trình.

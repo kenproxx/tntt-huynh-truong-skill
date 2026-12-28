@@ -2,7 +2,7 @@
 
 Skill mở giúp Tuyên úy, Huynh trưởng các cấp, Trợ úy và Trợ tá dùng AI để tra cứu Nội quy, Quy chế, Sổ tay, soạn bài khóa, giáo án, nghi thức, câu hỏi và xử lý tình huống sinh hoạt Thiếu Nhi Thánh Thể, với nguyên tắc luôn đối chiếu nguồn và không tự bịa quy định.
 
-> Trạng thái hiện tại: bản 0.2.0. Tài liệu lõi đã nạp, OCR và chưng cất references 10 chủ đề. Bản OCR chưa hiệu đính toàn văn, khi trích quy định quan trọng phải đối chiếu PDF gốc.
+> Trạng thái hiện tại: bản 0.3.0. Đã nạp tài liệu lõi, Kỹ Năng Sinh Hoạt, Chương Trình Thăng Tiến và 307 bài hát Giáo Lý; references 14 file. Bản OCR chưa hiệu đính toàn văn, khi trích quy định quan trọng phải đối chiếu PDF gốc.
 
 ## Dùng trong 1 phút, không cần biết code
 
@@ -33,7 +33,11 @@ Thêm ví dụ tại `examples/cau-lenh-mau.md`.
 
 ## Tài liệu gốc công khai
 
-Repo công khai toàn văn Nội quy, Quy chế, Sổ tay Tuyên úy, Sổ tay Huynh trưởng các cấp và tài liệu liên quan trong `sources/` để mọi AI đọc và đối chiếu trực tiếp. Mỗi tài liệu giữ bản gốc kèm bản text Markdown cùng tên để AI đọc chính xác, ghi rõ cấp ban hành và năm hoặc phiên bản. Xem `BAN-QUYEN-TAI-LIEU.md` về ghi nguồn.
+Repo công khai bản text Markdown toàn văn Nội quy, Quy chế, Sổ tay Tuyên úy, Sổ tay Huynh trưởng các cấp, Kỹ Năng Sinh Hoạt, Chương Trình Thăng Tiến và tài liệu liên quan trong `sources/` để mọi AI đọc và đối chiếu trực tiếp. File gốc PDF và MP3 tải riêng từng file qua mục lục Drive ở `references/13-muc-luc-tai-file.md`. Xem `BAN-QUYEN-TAI-LIEU.md` về ghi nguồn.
+
+## Tải file gốc PDF và bài hát MP3
+
+File gốc nằm trên Google Drive công khai của người sáng lập, tải riêng từng file đúng nhu cầu: mục lục link xem và tải trực tiếp từng PDF, từng MP3 tại `references/13-muc-luc-tai-file.md`. Bài hát theo bài giáo lý tra tại `references/14-bai-hat-theo-bai-giao-ly.md`.
 
 ## Cấu trúc repo
 
